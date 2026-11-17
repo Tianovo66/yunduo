@@ -47,7 +47,11 @@ async function setup(t,{extra=[],documents=suite.evaluation_corpus.documents}={}
  return {ask,kb,model,histories,states,httpOptions,openHttp,get releases(){return http?http.state.releases:releases;},get writes(){return http?http.state.practiceWrites:writes;},get evidenceReads(){return http?http.state.evidenceReads:0;}};
 }
 const numeric=assertForceResult;
-const unclear=text=>assert.match(text,/缺少|不足|未给|没有|需要|请提供|无法|不能确定|尚无|不包含|未提供/);
+// Evaluator fix 2026-11-17: the former inline list scored a correct F009
+// refusal as fail. Pattern and its pre-fix version now live in a helper so the
+// defect can be replayed offline; see tools/verify_cz010_f009_evaluator.cjs.
+const {INSUFFICIENT_EVIDENCE}=require('./helpers/insufficient-evidence.cjs');
+const unclear=text=>assert.match(text,INSUFFICIENT_EVIDENCE);
 function live(name,fn){test(name,{timeout:7200000},fn);}
 live('[CZ005:F004] live answer calculates 60 N from independent fixture parameters',async t=>{
  const r=await setup(t),v=await r.ask('按隔离简化公式计算：空气密度1.2kg/m³，真空速10m/s，面积2m²，CL=0.5，升力多少牛顿？');numeric(v.text,60);assert.match(v.text,/1[.．]2/);assert.match(v.text,/10/);assert.match(v.text,/0[.．]5/);assert.equal(r.writes,0);

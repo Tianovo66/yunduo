@@ -1,0 +1,181 @@
+{
+  "record_type": "performance_report_verification",
+  "verified_at": "2026-11-17T13:02:09.932Z",
+  "inputs": [
+    {
+      "path": "比赛资料/传智杯/验收与证据/CZ005_performance_2026-11-17T12-56-39-127Z.json",
+      "sha256": "181ebc676dc1abefd97396d69c06e6f27cbb45602df7f546b3506166588caff0"
+    },
+    {
+      "path": "比赛资料/传智杯/验收与证据/CZ005_performance_gate_2026-11-17T12-56-39-127Z.json",
+      "sha256": "e3aa9df8885ee3009dc663c0cc7f12af267f4f6e2e815ec88959af0b325ac7bb"
+    }
+  ],
+  "checks": {
+    "cases": 5,
+    "required_attempts": 9,
+    "recorded_attempts": 9,
+    "measured_attempts": 9,
+    "raw_requests_reconciled": 590,
+    "scripted_model_calls": 590,
+    "summary_quantiles_and_windows_match": true,
+    "frozen_gate_and_current_sources_match": true,
+    "recorded_infrastructure_errors": 0,
+    "product_slo_version": "2026-11-17",
+    "slo_verdicts_independently_recomputed": true,
+    "product_performance_passed": 5,
+    "product_performance_failed": 0
+  },
+  "measurements": [
+    {
+      "case_id": "P001",
+      "repetition": 1,
+      "sent_requests": 34,
+      "successful_p50_ms": 8.181513999999993,
+      "successful_p95_ms": 14.068720999999982,
+      "error_rate": 0,
+      "elapsed_ms": 285.499058,
+      "product_acceptance": "pass",
+      "slo_verdict": "pass",
+      "slo_failed_checks": []
+    },
+    {
+      "case_id": "P002",
+      "repetition": 1,
+      "sent_requests": 50,
+      "successful_p50_ms": 20.00155499999994,
+      "successful_p95_ms": 32.35025899999994,
+      "error_rate": 0,
+      "elapsed_ms": 799.582613,
+      "product_acceptance": "pass",
+      "slo_verdict": "pass",
+      "slo_failed_checks": []
+    },
+    {
+      "case_id": "P002",
+      "repetition": 2,
+      "sent_requests": 50,
+      "successful_p50_ms": 19.169478000000026,
+      "successful_p95_ms": 36.70099499999992,
+      "error_rate": 0,
+      "elapsed_ms": 950.2512529999999,
+      "product_acceptance": "pass",
+      "slo_verdict": "pass",
+      "slo_failed_checks": []
+    },
+    {
+      "case_id": "P002",
+      "repetition": 3,
+      "sent_requests": 50,
+      "successful_p50_ms": 19.94915500000002,
+      "successful_p95_ms": 51.86808599999995,
+      "error_rate": 0,
+      "elapsed_ms": 951.072732,
+      "product_acceptance": "pass",
+      "slo_verdict": "pass",
+      "slo_failed_checks": []
+    },
+    {
+      "case_id": "P003",
+      "repetition": 1,
+      "sent_requests": 50,
+      "successful_p50_ms": 47.55842400000006,
+      "successful_p95_ms": 410.95832699999994,
+      "error_rate": 0,
+      "elapsed_ms": 892.9563780000001,
+      "product_acceptance": "pass",
+      "slo_verdict": "pass",
+      "slo_failed_checks": []
+    },
+    {
+      "case_id": "P004",
+      "repetition": 1,
+      "sent_requests": 20,
+      "successful_p50_ms": 266.412637,
+      "successful_p95_ms": 506.247109,
+      "error_rate": 0,
+      "elapsed_ms": 569.211982,
+      "product_acceptance": "pass",
+      "slo_verdict": "pass",
+      "slo_failed_checks": []
+    },
+    {
+      "case_id": "P004",
+      "repetition": 2,
+      "sent_requests": 20,
+      "successful_p50_ms": 252.28221000000008,
+      "successful_p95_ms": 554.0455010000001,
+      "error_rate": 0,
+      "elapsed_ms": 630.160497,
+      "product_acceptance": "pass",
+      "slo_verdict": "pass",
+      "slo_failed_checks": []
+    },
+    {
+      "case_id": "P004",
+      "repetition": 3,
+      "sent_requests": 20,
+      "successful_p50_ms": 178.37197400000002,
+      "successful_p95_ms": 577.884998,
+      "error_rate": 0,
+      "elapsed_ms": 644.3114190000001,
+      "product_acceptance": "pass",
+      "slo_verdict": "pass",
+      "slo_failed_checks": []
+    },
+    {
+      "case_id": "P005",
+      "repetition": 1,
+      "sent_requests": 296,
+      "successful_p50_ms": 11.224227000013343,
+      "successful_p95_ms": 19.63577300000179,
+      "error_rate": 0,
+      "elapsed_ms": 300005.090058,
+      "product_acceptance": "pass",
+      "slo_verdict": "pass",
+      "slo_failed_checks": [],
+      "minimum_observed_idle_gap_ms": 1000.0309839999827,
+      "actual_arrival_rate_rps": 0.9866499263154979,
+      "arrival_window_basis": "request start derived from completion timestamp minus recorded request duration",
+      "arrival_windows": [
+        {
+          "minute": 1,
+          "arrived_requests": 59,
+          "duration_ms": 60000,
+          "actual_arrival_rate_rps": 0.9833333333333333
+        },
+        {
+          "minute": 2,
+          "arrived_requests": 60,
+          "duration_ms": 60000,
+          "actual_arrival_rate_rps": 1
+        },
+        {
+          "minute": 3,
+          "arrived_requests": 59,
+          "duration_ms": 60000,
+          "actual_arrival_rate_rps": 0.9833333333333333
+        },
+        {
+          "minute": 4,
+          "arrived_requests": 59,
+          "duration_ms": 60000,
+          "actual_arrival_rate_rps": 0.9833333333333333
+        },
+        {
+          "minute": 5,
+          "arrived_requests": 59,
+          "duration_ms": 60005.090058,
+          "actual_arrival_rate_rps": 0.9832499200146438
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Product SLO covers application orchestration overhead only; the paid model is replaced by a scripted provider, so meeting it is not a deployed-capacity result.",
+    "Real loopback JWT/HTTP/controller/graph; model, repositories and budgets are isolated substitutes, not deployed infrastructure.",
+    "Client and server share a process: memory and CPU include fixture retention and client overhead.",
+    "Provider usage and billing cost are unknown/not applicable; synthetic reported tokens are not actual billing tokens.",
+    "Cold means the first authenticated request in a fresh fixture process, not a measured production process boot."
+  ]
+}

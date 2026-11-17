@@ -63,8 +63,11 @@ for(const a of report.attempts){
  const match=/^\/attempts\/(\d+)$/.exec(a.evidence.json_pointer);assert.ok(match);
  const original=raw.get(ref.phase).r.attempts[Number(match[1])];assert.ok(original);
  assert.equal(a.case_id,original.case_id);assert.equal(a.repetition,original.repetition);assert.equal(a.execution_status,original.status);
- assert.equal(a.status,original.status==='measured'?'blocked':original.status);
- if(a.status==='blocked')assert.equal(a.block_reason,'product_slo_not_frozen');
+ const perfSlo=raw.get('performance').r.product_slo||null;
+ const verdict=(original.measurement&&original.measurement.slo_evaluation&&original.measurement.slo_evaluation.verdict)||null;
+ assert.equal(a.status,original.status!=='measured'?original.status
+  :!perfSlo?'blocked':verdict==='pass'?'pass':verdict==='fail'?'fail':'blocked');
+ if(a.status==='blocked'&&original.status==='measured')assert.equal(a.block_reason,'product_slo_not_frozen');
 }
 for(const status of ['pass','fail','blocked'])assert.equal(report.summary[{pass:'passed_cases',fail:'failed_cases',blocked:'blocked_cases'}[status]],calculatedCases.filter(c=>c.status===status).length);
 for(const status of ['pass','fail','blocked'])assert.equal(report.summary[{pass:'passed_attempts',fail:'failed_attempts',blocked:'blocked_attempts'}[status]],report.attempts.filter(a=>a.status===status).length);
@@ -73,7 +76,10 @@ assert.equal(report.summary.real_model_calls,calls.length);
 assert.equal(report.summary.reported_total_tokens,calls.reduce((n,c)=>n+(Number.isFinite(c.usage?.total_tokens)?c.usage.total_tokens:0),0));
 assert.equal(report.summary.calls_without_total_token_usage,calls.filter(c=>!Number.isFinite(c.usage?.total_tokens)).length);
 assert.equal(report.summary.seed_cases,15);assert.equal(report.summary.seed_cases_executed,15);
-const perf=raw.get('performance').r;assert.equal(perf.product_slo,null);assert.equal(perf.summary.product_performance_passed,0);assert.equal(perf.external_model_requests,0);
+const perf=raw.get('performance').r;assert.equal(perf.external_model_requests,0);
+assert.deepEqual(perf.product_slo,perf.gate.product_slo||null,'Performance report SLO must equal its frozen gate SLO');
+assert.equal(perf.summary.product_performance_passed,perf.cases.filter(c=>c.product_acceptance==='pass').length);
+assert.deepEqual(report.performance_slo??null,perf.product_slo||null,'Unified report must carry the same frozen SLO');
 for(const a of perf.attempts){
  const m=a.measurement;assert.ok(m);assert.deepEqual(m.gate,perf.gate);
  const groups=a.case_id==='P001'?[m.cold,m.warmup,m.measured]:[m.measured];
@@ -93,7 +99,10 @@ const result={record_type:'independent_unified_report_verification',verified_at:
  inputs:[target,report.manifest.path,report.markdown_report,...report.reports.map(r=>r.path)].map(p=>({path:p,sha256:digest(read(p))})),
  verifier_sha256:digest(fs.readFileSync(__filename)),checks:{unique_cases:100,required_repetitions:214,raw_recorded_repetitions:214,
   raw_report_hashes_and_attempt_pointers_match:true,counts_match_raw_results:true,configured_model_audits_checked:true,
-  current_sources_match_frozen_manifest:true,all_15_seeds_executed:true,product_slo_gap_retained:true},
+  current_sources_match_frozen_manifest:true,all_15_seeds_executed:true,
+  product_slo_version:(perf.product_slo&&perf.product_slo.version)||null,
+  product_slo_gap_retained:!perf.product_slo,
+  performance_cases_meeting_product_slo:perf.cases.filter(c=>c.product_acceptance==='pass').length},
  summary:report.summary,failed_cases:calculatedCases.filter(c=>c.status==='fail').map(c=>c.case_id),
  blocked_cases:calculatedCases.filter(c=>c.status==='blocked').map(c=>c.case_id),semantic_failures_before_model_call:zeroCallFailures,
  conclusion:'Execution evidence reconciled. Failed and blocked quality results remain; this is not production or expert acceptance.'};

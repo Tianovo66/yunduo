@@ -53,17 +53,29 @@ async function main(){
  const totalRequests=attempts.reduce((n,a)=>n+(a.measurement?groups(a.measurement).reduce((s,g)=>s+g.sent_requests,0):0),0);
  const totalModelCalls=attempts.reduce((n,a)=>n+(a.measurement?groups(a.measurement).at(-1).model_requests:0),0);
  assert.ok(totalRequests<=gate.max_requests&&totalModelCalls<=gate.max_model_calls,'Suite exceeded frozen request/model budget');
+ // Product acceptance now follows the frozen SLO. A case only passes when every
+ // required repetition was measured and every repetition met the thresholds;
+ // without a frozen SLO the previous blocked outcome is preserved unchanged.
  const cases=ids.map(id=>{const runs=attempts.filter(a=>a.case_id===id),required=suite.cases.find(c=>c.case_id===id).repetitions;
-  return {case_id:id,required_repetitions:required,recorded_repetitions:runs.length,execution_status:runs.length===required&&runs.every(a=>a.status==='measured')?'measured':'fail',
-   product_acceptance:'blocked_no_frozen_product_slo',scope:'loopback_scripted_provider_memory_repositories'};});
+  const execution_status=runs.length===required&&runs.every(a=>a.status==='measured')?'measured':'fail';
+  const verdicts=runs.map(a=>(a.measurement&&a.measurement.slo_evaluation&&a.measurement.slo_evaluation.verdict)||null);
+  const product_acceptance=!gate.product_slo?'blocked_no_frozen_product_slo'
+   :execution_status!=='measured'?'blocked_incomplete_measurement'
+   :verdicts.every(v=>v==='pass')?'pass':'fail';
+  return {case_id:id,required_repetitions:required,recorded_repetitions:runs.length,execution_status,
+   product_acceptance,product_slo_verdicts:verdicts,scope:'loopback_scripted_provider_memory_repositories'};});
  const report={record_type:'controlled_performance_case_execution',started_at:started.toISOString(),finished_at:new Date().toISOString(),
   source_base_commit:base,worktree_dirty:execFileSync('git',['status','--porcelain'],{cwd:root,encoding:'utf8'}).trim().length>0,
   source_sha256:hashes,source_files_changed_during_run:changed,gate_file:gateFile,gate,
-  production_data_used:false,external_model_requests:0,database_connections:0,product_slo:null,
+  production_data_used:false,external_model_requests:0,database_connections:0,product_slo:gate.product_slo||null,
   summary:{cases:cases.length,attempts:attempts.length,measured_attempts:attempts.filter(a=>a.status==='measured').length,
-   failed_attempts:attempts.filter(a=>a.status==='fail').length,sent_requests:totalRequests,scripted_model_calls:totalModelCalls,product_performance_passed:0},
+   failed_attempts:attempts.filter(a=>a.status==='fail').length,sent_requests:totalRequests,scripted_model_calls:totalModelCalls,
+   product_performance_passed:cases.filter(c=>c.product_acceptance==='pass').length,
+   product_performance_failed:cases.filter(c=>c.product_acceptance==='fail').length},
   cases,attempts,infrastructure_errors:infrastructure,
-  limitations:['No frozen product SLO: measured does not mean product performance passed.',
+  limitations:[gate.product_slo
+    ?'Product SLO covers application orchestration overhead only; the paid model is replaced by a scripted provider, so meeting it is not a deployed-capacity result.'
+    :'No frozen product SLO: measured does not mean product performance passed.',
    'Real loopback JWT/HTTP/controller/graph; model, repositories and budgets are isolated substitutes, not deployed infrastructure.',
    'Client and server share a process: memory and CPU include fixture retention and client overhead.',
    'Provider usage and billing cost are unknown/not applicable; synthetic reported tokens are not actual billing tokens.',

@@ -30,6 +30,7 @@ function snapshot(){
 }
 function compose(manifest,phases){
  const p=plan(),attempts=[],reports=[],issues=[];
+ let performanceSlo=null;
  const currentChanged=Object.keys(manifest.source_sha256).filter(f=>manifest.source_sha256[f]!==hash(f));
  if(currentChanged.length)issues.push({kind:'source_changed_during_unified_run',files:currentChanged});
  for(const phase of phases){
@@ -38,10 +39,19 @@ function compose(manifest,phases){
   assert.ok(sources);const mismatches=Object.keys(sources).filter(f=>manifest.source_sha256[f]!==sources[f]);
   if(mismatches.length)issues.push({phase:phase.name,kind:'child_source_mismatch',files:mismatches});
   for(const item of child.infrastructure_errors||[])issues.push({phase:phase.name,...item});
+  if(phase.name==='performance')performanceSlo=child.product_slo||null;
   const ref={phase:phase.name,path:phase.report,sha256:digest(read(phase.report)),record_type:child.record_type,exit_code:phase.exit_code};reports.push(ref);
+  // A measured performance attempt is only blocked while no product SLO is
+  // frozen. Once one is, the frozen thresholds decide pass or fail.
   child.attempts.forEach((a,index)=>attempts.push({case_id:a.case_id,repetition:a.repetition,
-   status:a.status==='measured'?'blocked':a.status,execution_status:a.status,
-   ...(a.status==='measured'?{block_reason:'product_slo_not_frozen'}:{}),phase:phase.name,
+   status:a.status!=='measured'?a.status
+    :!(child.product_slo)?'blocked'
+    :((a.measurement&&a.measurement.slo_evaluation&&a.measurement.slo_evaluation.verdict)==='pass'?'pass'
+     :(a.measurement&&a.measurement.slo_evaluation&&a.measurement.slo_evaluation.verdict)==='fail'?'fail':'blocked'),
+   execution_status:a.status,
+   ...(a.status==='measured'&&!(child.product_slo)?{block_reason:'product_slo_not_frozen'}:{}),
+   ...(a.status==='measured'&&child.product_slo?{product_slo_verdict:(a.measurement&&a.measurement.slo_evaluation&&a.measurement.slo_evaluation.verdict)||null,product_slo_version:child.product_slo.version}:{}),
+   phase:phase.name,
    evidence:{path:ref.path,sha256:ref.sha256,json_pointer:'/attempts/'+index},
    ...(a.error_message?{error_message:a.error_message}:{}),...(a.error_code||a.error_kind?{error_code:a.error_code||a.error_kind}:{}),
    ...(phase.name==='live'?{public_errors:a.responses.filter(r=>r.error).map(r=>({message:r.error,internal_reason:r.internal_failure_reason||'unclassified'}))}: {})}));
@@ -58,7 +68,9 @@ function compose(manifest,phases){
    measured_repetitions:rows.filter(a=>a.execution_status==='measured').length,
    ...(status==='blocked'?{block_reason:complete?'product_slo_not_frozen':'incomplete_execution_evidence'}:{}),
    scope:phase==='isolated'?'deterministic_or_scripted_isolation':phase==='live'?'configured_model_real_http_authored_corpus_isolated_repositories':'controlled_loopback_scripted_performance',
-   acceptance_boundary:phase==='live'?'executable_semantic_assertions_not_independent_aviation_review':phase==='performance'?'measured_without_product_slo':'isolated_contract_assertions',
+   acceptance_boundary:phase==='live'?'executable_semantic_assertions_not_independent_aviation_review'
+    :phase==='performance'?(performanceSlo?'measured_against_frozen_product_slo_'+performanceSlo.version:'measured_without_product_slo')
+    :'isolated_contract_assertions',
    reproduce:{environment:phase==='live'?{CZ005_MODEL_PROVIDER:'configured'}:phase==='performance'?{CZ005_PERFORMANCE:'isolated'}:{},
     argv:phase==='isolated'?['node','tools/run_cz005.cjs']:['node',phase==='live'?'tools/run_cz005_live.cjs':'tools/run_cz005_performance.cjs',c.case_id]},
    evidence:rows.map(a=>({repetition:a.repetition,...a.evidence}))};
@@ -79,12 +91,14 @@ function compose(manifest,phases){
  return {record_type:'unified_hundred_case_execution',run_id:manifest.run_id,started_at:manifest.started_at,finished_at:new Date().toISOString(),
   source_base_commit:manifest.source_base_commit,worktree_dirty:true,hash_basis:'UTF-8 normalized to LF',source_sha256:manifest.source_sha256,
   execution_complete:cases.every(c=>c.execution_complete)&&attempts.length===214&&issues.length===0,quality_all_passed:cases.every(c=>c.status==='pass'),
-  summary,model_configurations:metadata,reports,cases,attempts,infrastructure_errors:issues,
+  summary,performance_slo:performanceSlo,model_configurations:metadata,reports,cases,attempts,infrastructure_errors:issues,
   production_data_used:false,real_database_connections_in_this_run:0,
   reference_gaps:['Professional reference answers and the semantic rubric have no independent aviation review.',
    'RAG relevance/qrels are authored and not independently frozen; no trustworthy recall score is claimed.',
    'Holdout candidates have been used during development; this is not a blinded independent holdout evaluation.',
-   'Product performance SLO is not frozen; performance measurements remain blocked for product acceptance.'],
+   performanceSlo
+    ?'Product performance SLO '+performanceSlo.version+' covers application orchestration overhead with a scripted model; it is not a deployed-capacity result, and it was written while earlier measurements were visible (see its rationale document).'
+    :'Product performance SLO is not frozen; performance measurements remain blocked for product acceptance.'],
   limitations:['Pass means the scoped executable assertions passed, not that the whole product is production-ready.',
    'Knowledge corpora are authored test materials. Personal repositories, budgets and history are isolated substitutes.',
    'Real MySQL/double-account evidence belongs to separate CZ007 reports; this run does not repeat or substitute that acceptance.',
@@ -95,7 +109,7 @@ function markdown(r,jsonPath){
  const rows=r.cases.map(c=>`| ${c.case_id} | ${c.dimension} | ${c.status} | ${c.recorded_repetitions}/${c.required_repetitions} | ${c.phase} |`).join('\n');
  return `# 云朵百例统一执行报告\n\n运行：${r.run_id}。源码基线：${r.source_base_commit}，包含未提交工作区修改，以JSON中的逐文件哈希为准。\n\n`+
  `定义100条，规定214次；实际记录${r.summary.recorded_attempts}次。用例：自动断言通过${r.summary.passed_cases}、失败${r.summary.failed_cases}、阻塞${r.summary.blocked_cases}。\n\n`+
- `执行证据是否齐全：${r.execution_complete}；全部质量验收通过：${r.quality_all_passed}。通过仅指各用例所列执行断言，性能measured按未冻结SLO记blocked。\n\n`+
+ `执行证据是否齐全：${r.execution_complete}；全部质量验收通过：${r.quality_all_passed}。通过仅指各用例所列执行断言。${r.performance_slo?`性能用例按冻结的产品SLO ${r.performance_slo.version} 判定，该SLO只覆盖应用自身编排开销。`:'性能measured按未冻结SLO记blocked。'}\n\n`+
  `实际模型调用${r.summary.real_model_calls}次；返回的total_tokens合计${r.summary.reported_total_tokens}，另${r.summary.calls_without_total_token_usage}次缺少该usage字段，不计作零成本。\n\n`+
  `机器可读结果：[统一JSON](${path.posix.basename(jsonPath)})。每条含原报告SHA-256、逐次JSON定位和复跑参数；原始报告保存回答、引用、图事件与脱敏模型调用审计。\n\n`+
  `## 范围与依据缺口\n\n${[...r.reference_gaps,...r.limitations].map(s=>'- '+s).join('\n')}\n\n`+

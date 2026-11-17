@@ -1,0 +1,75 @@
+{
+  "record_type": "version_alignment_audit",
+  "audited_at": "2026-11-17T13:02:10.001Z",
+  "frozen_manifest": {
+    "path": "比赛资料/传智杯/验收与证据/CZ005_all_manifest_2026-11-06T09-45-58-196Z.json",
+    "sha256": "8bab5abe1ad2a45d4c55a66da9082cd0fa1cbe49ab3ad4bb02582beeff71a0e0",
+    "run_id": "CZ005-all-2026-11-06T09-45-58-196Z",
+    "source_base_commit": "96f87bb6db099ef11454edf271c5188b24309904",
+    "started_at": "2026-11-06T09:45:58.196Z"
+  },
+  "current_head": "de3ad783ee8ebc8d2f0292c58e329414a1c9c655",
+  "worktree_dirty": true,
+  "summary": {
+    "frozen_files": 200,
+    "unchanged": 194,
+    "changed": 6,
+    "missing": 0,
+    "unexplained_changes": 0,
+    "new_suite_files": 2
+  },
+  "changed": [
+    {
+      "file": "tools/cz005-tests/helpers/performance-gate.cjs",
+      "frozen_sha256": "07a97f644d28b2be5924de391c21e08b765a1dc585c3c623eba9e61bda20976a",
+      "current_sha256": "3047a61d6bb1408900488d583bc4f1a51725cbc25c20a57d131ae4fc8e0178d6",
+      "explained": true,
+      "reason": "Product SLO 2026-11-17 frozen into the load gate; previously product_slo was null."
+    },
+    {
+      "file": "tools/cz005-tests/live-semantics.test.cjs",
+      "frozen_sha256": "9228762021f3c8380ac88ab35cfde9a8281ffba29a70d9a4a6d06d675b440518",
+      "current_sha256": "e72eed84c5ab5e72a98664bad1727fd535df9f641799546f930cad45fd24d55b",
+      "explained": true,
+      "reason": "E001/E002 evaluator fix: the inline `unclear` list was replaced by the shared insufficient-evidence recogniser."
+    },
+    {
+      "file": "tools/cz005-tests/performance.test.cjs",
+      "frozen_sha256": "64593d9072355d1412332a0f241f7140da69aebbefafed934cbb3e6be4832fa3",
+      "current_sha256": "15d3004ebc70cad21c4ddc7f72f4d6d02aa3f8147f8ad102c1ed7433f870e0fe",
+      "explained": true,
+      "reason": "Emits slo_evaluation beside the raw records so the verifier can recompute the verdict independently."
+    },
+    {
+      "file": "tools/cz005-unified.cjs",
+      "frozen_sha256": "330ddd21348268072a8f4d7b830cc3ca8393e7fb7d6259c049abe0082caaa491",
+      "current_sha256": "79f83ae4ec9c3aa6238a519b812b8470c5b31cced2526cd2b75d5c43f0733770",
+      "explained": true,
+      "reason": "A measured performance attempt is now pass/fail under a frozen SLO, and stays blocked only while none is frozen."
+    },
+    {
+      "file": "tools/run_cz005_performance.cjs",
+      "frozen_sha256": "99edc2265a1ff7ceda59ef1a9c5dced34ce4ff5b7c853c2b9b43ae758e350d84",
+      "current_sha256": "cdc8246987253cb3edc5840c9fd83751867a1478a8ab83a111aa9f1a72e76ddf",
+      "explained": true,
+      "reason": "Derives product_acceptance from the frozen SLO instead of hard-coding blocked_no_frozen_product_slo."
+    },
+    {
+      "file": "比赛资料/传智杯/验收与证据/CZ005_七维测试用例_v1.json",
+      "frozen_sha256": "e6af0c20ab7aa4c7a9927230b38bb18f38e729ec29735726d2d480e6c8bc89d4",
+      "current_sha256": "1f514c2ea3c5551ed8033019b0db5d846d29fe29c5404832c2887aec54922bfa",
+      "explained": true,
+      "reason": "definition_status updated to reflect that the suite has been executed; case definitions themselves are unchanged."
+    }
+  ],
+  "missing": [],
+  "new_suite_files": [
+    "tools/cz005-tests/helpers/insufficient-evidence.cjs",
+    "tools/cz005-tests/helpers/performance-slo.cjs"
+  ],
+  "interpretation": [
+    "The frozen run keeps its recorded results. This audit does not re-score anything.",
+    "A changed file means later work edited it; the frozen hash still identifies the version that produced the recorded evidence.",
+    "Any entry under unexplained_changes must be resolved before the evidence is presented as aligned."
+  ]
+}
