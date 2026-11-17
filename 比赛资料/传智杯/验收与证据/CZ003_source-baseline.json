@@ -1,0 +1,157 @@
+{
+  "captured_at": "2026-10-30T16:27:27.4650990+08:00",
+  "scope": "selected source and executed tests; no credentials or runtime state",
+  "git_commit": null,
+  "files": [
+    {
+      "path": "SkyAsk/package.json",
+      "bytes": 3560,
+      "sha256": "307C822BF91CD5A951DECEDA618E70FDE59C18E93687E01A3B79E1349A2B4B7D"
+    },
+    {
+      "path": "SkyAsk/server/package.json",
+      "bytes": 1188,
+      "sha256": "B07A75F05CFED5CAC58ECFD4CC46D92EA58CD38BB7462C1FCCDAE13E377C9278"
+    },
+    {
+      "path": "SkyAsk/vite.config.ts",
+      "bytes": 943,
+      "sha256": "60559AEA7FBEE0FDC2BB7A517E5F404C3BEC7CA2725F375026BBDB6234414B3A"
+    },
+    {
+      "path": "SkyAsk/src/router/index.tsx",
+      "bytes": 6647,
+      "sha256": "AAE4E5EA7470B31D052FA1BB4EF791E8272D13223D0DA36F0CE69A3F2D2B51C2"
+    },
+    {
+      "path": "SkyAsk/src/pages/CloudChatPage.tsx",
+      "bytes": 25430,
+      "sha256": "027602B0F06D132082C214EE197DA6B058AB426E9E6CB4947E86F353BD516276"
+    },
+    {
+      "path": "SkyAsk/server/index.js",
+      "bytes": 9080,
+      "sha256": "8DCB9A5E132A8B7D7176F23ABA78DD85492B0C768402E752C73BB5FEC826A6AE"
+    },
+    {
+      "path": "SkyAsk/server/routes/ai.js",
+      "bytes": 4171,
+      "sha256": "66163E0A0BA1C9198EE9A6F1E91F9207C11D88B912007CC557AA47EB86C7F0C8"
+    },
+    {
+      "path": "SkyAsk/server/controllers/aiController.js",
+      "bytes": 11899,
+      "sha256": "9EA9C63BF084EF81D1360FBDB7E85368D1AA5804DA71EFA91CBAD27572A976C6"
+    },
+    {
+      "path": "SkyAsk/server/controllers/localAgentController.js",
+      "bytes": 3693,
+      "sha256": "6F69D8F7893788EB78DB8D21B7B68844C823B58D1C5A8C8998A9DCBD3B7A169D"
+    },
+    {
+      "path": "SkyAsk/server/services/localAgent.js",
+      "bytes": 15827,
+      "sha256": "1C45662B13DC567C8A7AE78309D6FD22AD37AC7EE7B3D17C5594FD946DB3D8EB"
+    },
+    {
+      "path": "SkyAsk/server/services/localPractice.js",
+      "bytes": 7730,
+      "sha256": "77A2F03EF3FB800CEE63DEA8FF9560AA899D09E5CFEE3B4BF9618EE1B7D0FEFC"
+    },
+    {
+      "path": "SkyAsk/server/services/localKnowledge.js",
+      "bytes": 6393,
+      "sha256": "3F9348F71582663EF77EA8431B53047AB427DD8BE953B9D5C7DD003000CC5EFA"
+    },
+    {
+      "path": "SkyAsk/server/services/groundedGeneration.js",
+      "bytes": 4253,
+      "sha256": "32D592AA8100D046263D75CBA46F4C8DE073E61490C8E4945AD36366D6221564"
+    },
+    {
+      "path": "SkyAsk/server/services/learningEvidence.js",
+      "bytes": 5980,
+      "sha256": "B1B909AF1A509AE0944B87CB7EAD5097D3BC22A4852553306574D48552AD5AE6"
+    },
+    {
+      "path": "SkyAsk/server/services/nuwaExternalPractice.js",
+      "bytes": 6599,
+      "sha256": "C6D166681EAF13CC9E6AF05C7F46176037953FB7689836CE95CA6705F727AC7E"
+    },
+    {
+      "path": "SkyAsk/server/db/localAgentThreads.js",
+      "bytes": 1399,
+      "sha256": "10C26D5C5DDE9A0E938F46E1763529077D0909DDD63C311B173E61FF1CFE26E7"
+    },
+    {
+      "path": "SkyAsk/server/db/personalLearning.js",
+      "bytes": 9218,
+      "sha256": "132D5AE65E2FA849F8DFFF87517BAA2DBE248AD6ADEEC0F299FB4CD140BFFC21"
+    },
+    {
+      "path": "SkyAsk/server/utils/directModel.js",
+      "bytes": 2718,
+      "sha256": "E01BB65200F84A394BE01C97346D40EA3C498282BB4D5B3F9B985EDB53DCAA57"
+    },
+    {
+      "path": "SkyAsk/server/utils/agentContext.js",
+      "bytes": 3632,
+      "sha256": "14B6BB6B05D62B394A99E30698E96FE423EBF7ECCBB42B58562BA9FAD52029AD"
+    },
+    {
+      "path": "SkyAsk/server/utils/scoring.js",
+      "bytes": 18599,
+      "sha256": "6A23396D61F596F74F0E428D8282E159C3C1B930A982C1AE345660717EE4E1BC"
+    },
+    {
+      "path": "SkyAsk/server/config/env.js",
+      "bytes": 8034,
+      "sha256": "2CC7E71B6272C87AB0D89AED41CDD47E7EE971C377CD6EDEB4B43EF5E45B7A88"
+    },
+    {
+      "path": "SkyAsk/server/routes/aiAttachments.js",
+      "bytes": 5164,
+      "sha256": "5DCFB531CFA2A38F7EF8DF509551EF9A9A173D48656794F136D9C3D005AE5AD8"
+    },
+    {
+      "path": "tools/original-practice-plugin/src/aviation.js",
+      "bytes": 12625,
+      "sha256": "A91E0A05A01D5EF2CC028B43987FD0E990CBFA8529740E3CE2C249D0DCA420A7"
+    },
+    {
+      "path": "tools/original-practice-plugin/src/course.js",
+      "bytes": 5293,
+      "sha256": "9A2B63E8E658465CC91803CD2085E574CBC243AAE6B44231A5FC5DD29D863223"
+    },
+    {
+      "path": "tools/original-practice-plugin/src/semantic.js",
+      "bytes": 4217,
+      "sha256": "FCC59B0394B6AA1E5F465BD605AF63A1D4F045DBB8A10D803B23AB99F6C4BEAE"
+    },
+    {
+      "path": "SkyAsk/server/tests/local-agent.test.js",
+      "bytes": 9693,
+      "sha256": "FA0099DC0C45CF7A4DC9C4F028BFBE98A2362B093B21CB0EB58B58A2A97A6E33"
+    },
+    {
+      "path": "SkyAsk/server/tests/knowledge-refresh.test.js",
+      "bytes": 2377,
+      "sha256": "13B929B206B6B9EA530AF39831E3AC7E9FE349D567D847001EA743314DE19E2F"
+    },
+    {
+      "path": "SkyAsk/server/tests/agent-context.test.js",
+      "bytes": 4263,
+      "sha256": "E049D202C7F389FE2CAE69615A4379321C9B7DB11BB0AAD288C58D40B832F950"
+    },
+    {
+      "path": "SkyAsk/server/tests/direct-model.test.js",
+      "bytes": 4671,
+      "sha256": "CE69CA8782E7667BD49945FC774F89D51AACF801B8E62AEA7BD307CE6EEAD463"
+    },
+    {
+      "path": "tools/original-practice-plugin/test/aviation.test.js",
+      "bytes": 8546,
+      "sha256": "101D9F65A2D7EE10ECF6D114D9A081234AA1B97056DD79D221CCBCB5BBBB5D6B"
+    }
+  ]
+}

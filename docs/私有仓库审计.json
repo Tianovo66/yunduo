@@ -1,0 +1,68 @@
+{
+  "files": 805,
+  "bytes": 35343042,
+  "largest": [
+    [
+      "SkyAsk/src/assets/cloud-ip/cloud-level-3.png",
+      1147817
+    ],
+    [
+      "SkyAsk/src/assets/cloud-ip/cloud-cloudy.png",
+      1145737
+    ],
+    [
+      "SkyAsk/src/assets/cloud-ip/cloud-thinking.png",
+      1133655
+    ],
+    [
+      "SkyAsk/src/assets/cloud-ip/cloud-celebrate.png",
+      1131714
+    ],
+    [
+      "SkyAsk/src/assets/cloud-ip/cloud-comfort.png",
+      1130266
+    ],
+    [
+      "SkyAsk/src/assets/cloud-ip/cloud-level-4.png",
+      1129961
+    ],
+    [
+      "SkyAsk/src/assets/cloud-ip/cloud-thunder.png",
+      1119835
+    ],
+    [
+      "SkyAsk/src/assets/cloud-ip/cloud-level-1.png",
+      1115044
+    ],
+    [
+      "SkyAsk/src/assets/cloud-ip/cloud-level-2.png",
+      1111975
+    ],
+    [
+      "SkyAsk/src/assets/cloud-ip/cloud-sun.png",
+      1097907
+    ],
+    [
+      "SkyAsk/src/assets/cloud-ip/cloud-logo.png",
+      1075626
+    ],
+    [
+      "SkyAsk/src/assets/cloud-ip/cloud-rain.png",
+      1072928
+    ],
+    [
+      "SkyAsk/src/assets/cloud-ip/cloud-encourage.png",
+      1062919
+    ],
+    [
+      "docs/֪ʶ�⸴��_20261013/empty-book-page.png",
+      1026571
+    ],
+    [
+      "docs/֪ʶ������_20261013/empty-book-page.png",
+      1026571
+    ]
+  ],
+  "findings": [],
+  "limitations": "Pattern scan only; not proof that every document is safe to share."
+}

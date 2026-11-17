@@ -1,0 +1,224 @@
+{
+  "pdf_files": 33,
+  "pdf_pages": 4909,
+  "text_pages": 2944,
+  "ocr_or_visual_review_pages": 1965,
+  "word": [
+    {
+      "file": "exam_paper.docx",
+      "paragraphs": 364,
+      "question_starts": 60,
+      "answer_lines": 60,
+      "tables": 0,
+      "embedded_images": 0
+    },
+    {
+      "file": "homework_answers.docx",
+      "paragraphs": 1315,
+      "question_starts": 262,
+      "answer_lines": 246,
+      "tables": 0,
+      "embedded_images": 6
+    }
+  ],
+  "files": [
+    {
+      "file": "2021版课件/2021第3章.pdf",
+      "pages": 83,
+      "text_pages": 0,
+      "ocr_or_visual_review_pages": 83
+    },
+    {
+      "file": "2021版课件/2021第4章.pdf",
+      "pages": 173,
+      "text_pages": 0,
+      "ocr_or_visual_review_pages": 173
+    },
+    {
+      "file": "2021版课件/2021第6章.pdf",
+      "pages": 56,
+      "text_pages": 0,
+      "ocr_or_visual_review_pages": 56
+    },
+    {
+      "file": "2021版课件/2021第8章.pdf",
+      "pages": 168,
+      "text_pages": 0,
+      "ocr_or_visual_review_pages": 168
+    },
+    {
+      "file": "2021版课件/2021绪论.pdf",
+      "pages": 91,
+      "text_pages": 0,
+      "ocr_or_visual_review_pages": 91
+    },
+    {
+      "file": "airplane_flying_handbook.pdf",
+      "pages": 348,
+      "text_pages": 335,
+      "ocr_or_visual_review_pages": 13
+    },
+    {
+      "file": "CCAR-135.pdf",
+      "pages": 133,
+      "text_pages": 133,
+      "ocr_or_visual_review_pages": 0
+    },
+    {
+      "file": "CCAR-91-R2.pdf",
+      "pages": 107,
+      "text_pages": 107,
+      "ocr_or_visual_review_pages": 0
+    },
+    {
+      "file": "交通运输专业空气动力学与飞行原理课件/第1章 2024空气动力学与飞行原理.pdf",
+      "pages": 61,
+      "text_pages": 0,
+      "ocr_or_visual_review_pages": 61
+    },
+    {
+      "file": "交通运输专业空气动力学与飞行原理课件/第5章 2024空气动力学与飞行原理.pdf",
+      "pages": 52,
+      "text_pages": 52,
+      "ocr_or_visual_review_pages": 0
+    },
+    {
+      "file": "交通运输专业空气动力学与飞行原理课件/第7章 2024空气动力学与飞行原理.pdf",
+      "pages": 182,
+      "text_pages": 182,
+      "ocr_or_visual_review_pages": 0
+    },
+    {
+      "file": "地面专业飞行原理与性能课件/第一章  飞机的飞行环境及主要组成部件.pdf",
+      "pages": 108,
+      "text_pages": 103,
+      "ocr_or_visual_review_pages": 5
+    },
+    {
+      "file": "地面专业飞行原理与性能课件/第五章 上升与下降.pdf",
+      "pages": 52,
+      "text_pages": 51,
+      "ocr_or_visual_review_pages": 1
+    },
+    {
+      "file": "执照考试大纲/仪表等级理论考试知识点（飞机、直升机）FS-ATSR-003.pdf",
+      "pages": 235,
+      "text_pages": 235,
+      "ocr_or_visual_review_pages": 0
+    },
+    {
+      "file": "执照考试大纲/商用驾驶员执照理论考试大纲（飞机）.pdf",
+      "pages": 45,
+      "text_pages": 45,
+      "ocr_or_visual_review_pages": 0
+    },
+    {
+      "file": "执照考试大纲/商用驾驶员执照理论考试知识点（飞机）.pdf",
+      "pages": 396,
+      "text_pages": 394,
+      "ocr_or_visual_review_pages": 2
+    },
+    {
+      "file": "执照考试大纲/私用驾驶员执照理论考试大纲（飞机）.pdf",
+      "pages": 34,
+      "text_pages": 34,
+      "ocr_or_visual_review_pages": 0
+    },
+    {
+      "file": "旧版飞行原理/第一部分飞行原理-操纵性和稳定性.pdf",
+      "pages": 134,
+      "text_pages": 0,
+      "ocr_or_visual_review_pages": 134
+    },
+    {
+      "file": "旧版飞行原理/第一部分飞行原理-螺旋桨空气动力.pdf",
+      "pages": 73,
+      "text_pages": 0,
+      "ocr_or_visual_review_pages": 73
+    },
+    {
+      "file": "旧版飞行原理/第二部分 飞行性能计划与载重平衡-性能.pdf",
+      "pages": 209,
+      "text_pages": 0,
+      "ocr_or_visual_review_pages": 209
+    },
+    {
+      "file": "旧版飞行原理/飞行原理第2版完整.pdf",
+      "pages": 277,
+      "text_pages": 0,
+      "ocr_or_visual_review_pages": 277
+    },
+    {
+      "file": "规章/大型飞机公共航空运输承运人运行合格审定规则.pdf CCAR.pdf",
+      "pages": 362,
+      "text_pages": 362,
+      "ocr_or_visual_review_pages": 0
+    },
+    {
+      "file": "规章/空客缩写词典.pdf",
+      "pages": 91,
+      "text_pages": 91,
+      "ocr_or_visual_review_pages": 0
+    },
+    {
+      "file": "规章/运输类飞机适航标准CCAR-25-R4.pdf",
+      "pages": 294,
+      "text_pages": 291,
+      "ocr_or_visual_review_pages": 3
+    },
+    {
+      "file": "规章/飞行原理 专业词汇对照表N.pdf",
+      "pages": 9,
+      "text_pages": 0,
+      "ocr_or_visual_review_pages": 9
+    },
+    {
+      "file": "飞行2022课件/2022 第一章 流体的基本属性.pdf",
+      "pages": 87,
+      "text_pages": 0,
+      "ocr_or_visual_review_pages": 87
+    },
+    {
+      "file": "飞行2022课件/2022 第七章 小型飞机飞行性能.pdf",
+      "pages": 222,
+      "text_pages": 211,
+      "ocr_or_visual_review_pages": 11
+    },
+    {
+      "file": "飞行2022课件/2022 第三章 飞机的低速空气动力.pdf",
+      "pages": 208,
+      "text_pages": 0,
+      "ocr_or_visual_review_pages": 208
+    },
+    {
+      "file": "飞行2022课件/2022 第九章 特殊飞行.pdf",
+      "pages": 177,
+      "text_pages": 157,
+      "ocr_or_visual_review_pages": 20
+    },
+    {
+      "file": "飞行2022课件/2022 第二章 流体静力学与动力学.pdf",
+      "pages": 136,
+      "text_pages": 0,
+      "ocr_or_visual_review_pages": 136
+    },
+    {
+      "file": "飞行2022课件/2022 第八章 基本飞行.pdf",
+      "pages": 200,
+      "text_pages": 161,
+      "ocr_or_visual_review_pages": 39
+    },
+    {
+      "file": "飞行2022课件/2022 绪论.pdf",
+      "pages": 97,
+      "text_pages": 0,
+      "ocr_or_visual_review_pages": 97
+    },
+    {
+      "file": "飞行原理 专业词汇对照表N.pdf",
+      "pages": 9,
+      "text_pages": 0,
+      "ocr_or_visual_review_pages": 9
+    }
+  ]
+}

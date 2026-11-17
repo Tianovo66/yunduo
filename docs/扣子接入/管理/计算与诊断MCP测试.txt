@@ -1,0 +1,260 @@
+2026-10-23 本地隔离测试
+以下为工具返回的执行结果摘录，完整测试范围见扫描与验证记录。
+
+TAP version 13
+# Subtest: 900 km/h and 295 m/s: independent Mach reference, not ground speed
+ok 1 - 900 km/h and 295 m/s: independent Mach reference, not ground speed
+  ---
+  duration_ms: 10.143
+  type: 'test'
+  ...
+# Subtest: knots and mixed units
+ok 2 - knots and mixed units
+  ---
+  duration_ms: 0.8049
+  type: 'test'
+  ...
+# Subtest: zero, sonic and supersonic results
+ok 3 - zero, sonic and supersonic results
+  ---
+  duration_ms: 17.0729
+  type: 'test'
+  ...
+# Subtest: reject missing sound speed
+ok 4 - reject missing sound speed
+  ---
+  duration_ms: 1.6729
+  type: 'test'
+  ...
+# Subtest: reject missing unit
+ok 5 - reject missing unit
+  ---
+  duration_ms: 18.2239
+  type: 'test'
+  ...
+# Subtest: reject zero sound speed
+ok 6 - reject zero sound speed
+  ---
+  duration_ms: 0.5634
+  type: 'test'
+  ...
+# Subtest: reject negative speed
+ok 7 - reject negative speed
+  ---
+  duration_ms: 0.5431
+  type: 'test'
+  ...
+# Subtest: reject string numeric
+ok 8 - reject string numeric
+  ---
+  duration_ms: 1.2656
+  type: 'test'
+  ...
+# Subtest: reject nonfinite numeric
+ok 9 - reject nonfinite numeric
+  ---
+  duration_ms: 1.9177
+  type: 'test'
+  ...
+# Subtest: reject unsupported speed unit
+ok 10 - reject unsupported speed unit
+  ---
+  duration_ms: 1.5258
+  type: 'test'
+  ...
+# Subtest: reject altitude is not sound speed
+ok 11 - reject altitude is not sound speed
+  ---
+  duration_ms: 0.6009
+  type: 'test'
+  ...
+# Subtest: reject ground speed is not TAS
+ok 12 - reject ground speed is not TAS
+  ---
+  duration_ms: 0.3386
+  type: 'test'
+  ...
+# Subtest: lift inverse solve lift_n
+ok 13 - lift inverse solve lift_n
+  ---
+  duration_ms: 1.7515
+  type: 'test'
+  ...
+# Subtest: lift inverse solve density_kg_m3
+ok 14 - lift inverse solve density_kg_m3
+  ---
+  duration_ms: 1.0899
+  type: 'test'
+  ...
+# Subtest: lift inverse solve true_airspeed
+ok 15 - lift inverse solve true_airspeed
+  ---
+  duration_ms: 19.2646
+  type: 'test'
+  ...
+# Subtest: lift inverse solve wing_area_m2
+ok 16 - lift inverse solve wing_area_m2
+  ---
+  duration_ms: 0.7093
+  type: 'test'
+  ...
+# Subtest: lift inverse solve lift_coefficient
+ok 17 - lift inverse solve lift_coefficient
+  ---
+  duration_ms: 0.5289
+  type: 'test'
+  ...
+# Subtest: zero lift valid for zero coefficient; inverse division by zero rejected
+ok 18 - zero lift valid for zero coefficient; inverse division by zero rejected
+  ---
+  duration_ms: 1.128
+  type: 'test'
+  ...
+# Subtest: overdetermined problem rejected instead of silently ignoring given answer
+ok 19 - overdetermined problem rejected instead of silently ignoring given answer
+  ---
+  duration_ms: 0.5624
+  type: 'test'
+  ...
+# Subtest: missing lift parameter rejected
+ok 20 - missing lift parameter rejected
+  ---
+  duration_ms: 0.8554
+  type: 'test'
+  ...
+# Subtest: overflow is an error, never Infinity/null in a result
+ok 21 - overflow is an error, never Infinity/null in a result
+  ---
+  duration_ms: 0.7203
+  type: 'test'
+  ...
+# Subtest: 4g doubles 1g stall speed; kt and SI results agree
+ok 22 - 4g doubles 1g stall speed; kt and SI results agree
+  ---
+  duration_ms: 1.0023
+  type: 'test'
+  ...
+# Subtest: ratio-only calculation does not invent a baseline speed
+ok 23 - ratio-only calculation does not invent a baseline speed
+  ---
+  duration_ms: 0.5021
+  type: 'test'
+  ...
+# Subtest: 1g and positive fractional load factors
+ok 24 - 1g and positive fractional load factors
+  ---
+  duration_ms: 0.3507
+  type: 'test'
+  ...
+# Subtest: stall conditions invalid or incomplete
+ok 25 - stall conditions invalid or incomplete
+  ---
+  duration_ms: 0.9721
+  type: 'test'
+  ...
+# Subtest: extreme values must not silently become zero or JSON null
+ok 26 - extreme values must not silently become zero or JSON null
+  ---
+  duration_ms: 0.9559
+  type: 'test'
+  ...
+# Subtest: sparse evidence stays unclassified even at 100 percent
+ok 27 - sparse evidence stays unclassified even at 100 percent
+  ---
+  duration_ms: 6.4134
+  type: 'test'
+  ...
+# Subtest: rule boundaries and priority with exact budget
+ok 28 - rule boundaries and priority with exact budget
+  ---
+  duration_ms: 5.8816
+  type: 'test'
+  ...
+# Subtest: small budget explicitly leaves lower priorities unassigned
+ok 29 - small budget explicitly leaves lower priorities unassigned
+  ---
+  duration_ms: 2.1828
+  type: 'test'
+  ...
+# Subtest: reject invalid, duplicate, inconsistent and extra identifying data
+ok 30 - reject invalid, duplicate, inconsistent and extra identifying data
+  ---
+  duration_ms: 3.0386
+  type: 'test'
+  ...
+# Subtest: independent registries reject cross-service calls, including batches
+ok 31 - independent registries reject cross-service calls, including batches
+  ---
+  duration_ms: 4.3588
+  type: 'test'
+  ...
+# Subtest: independent HTTP instances keep discovery and plugin dispatch isolated
+ok 32 - independent HTTP instances keep discovery and plugin dispatch isolated
+  ---
+  duration_ms: 200.9325
+  type: 'test'
+  ...
+# Subtest: both standalone stdio entrypoints expose only their own tools
+ok 33 - both standalone stdio entrypoints expose only their own tools
+  ---
+  duration_ms: 640.0708
+  type: 'test'
+  ...
+# Subtest: protocol negotiation, tool list, tool errors and JSON-RPC validation
+ok 34 - protocol negotiation, tool list, tool errors and JSON-RPC validation
+  ---
+  duration_ms: 5.0405
+  type: 'test'
+  ...
+# Subtest: real Streamable HTTP initialize → initialized → list → call
+ok 35 - real Streamable HTTP initialize → initialized → list → call
+  ---
+  duration_ms: 208.3258
+  type: 'test'
+  ...
+# Subtest: HTTP authentication, origin validation and transport headers
+ok 36 - HTTP authentication, origin validation and transport headers
+  ---
+  duration_ms: 89.4656
+  type: 'test'
+  ...
+# Subtest: malformed JSON, batch requests, all notifications and body size
+ok 37 - malformed JSON, batch requests, all notifications and body size
+  ---
+  duration_ms: 47.1436
+  type: 'test'
+  ...
+# Subtest: HTTP plugin fallback reuses calculation; OpenAPI describes same four tools
+ok 38 - HTTP plugin fallback reuses calculation; OpenAPI describes same four tools
+  ---
+  duration_ms: 47.6216
+  type: 'test'
+  ...
+# Subtest: legacy SSE delivers initialize and tool call on the correct connection
+ok 39 - legacy SSE delivers initialize and tool call on the correct connection
+  ---
+  duration_ms: 32.2706
+  type: 'test'
+  ...
+# Subtest: real stdio process returns only protocol JSON on stdout
+ok 40 - real stdio process returns only protocol JSON on stdout
+  ---
+  duration_ms: 320.5534
+  type: 'test'
+  ...
+# Subtest: public listening refuses missing authentication before binding
+ok 41 - public listening refuses missing authentication before binding
+  ---
+  duration_ms: 284.7392
+  type: 'test'
+  ...
+1..41
+# tests 41
+# suites 0
+# pass 41
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1866.8958
+

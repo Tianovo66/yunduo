@@ -1,0 +1,23 @@
+%%{init: {'flowchart': {'curve': 'linear'}}}%%
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	dispatch(dispatch)
+	respond(respond)
+	plan(plan)
+	tools(tools)
+	answer(answer)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> dispatch;
+	answer --> __end__;
+	respond --> __end__;
+	dispatch -.-> respond;
+	dispatch -.-> plan;
+	dispatch -.-> answer;
+	plan -.-> tools;
+	plan -.-> answer;
+	tools -.-> plan;
+	tools -.-> answer;
+	tools -. &nbsp;done&nbsp; .-> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2;
+	classDef first fill-opacity:0;
+	classDef last fill:#bfb6fc;

@@ -1,0 +1,125 @@
+{
+  "database": "flyask_test",
+  "missing_before": [
+    "platform_conversation_bindings",
+    "learning_plans",
+    "learning_exercise_sessions",
+    "local_agent_threads"
+  ],
+  "expected_tables": 30,
+  "missing_after": [],
+  "constraints": [
+    {
+      "table_name": "learning_exercise_sessions",
+      "name": "fk_session_plan",
+      "column_name": "plan_id",
+      "position": 1,
+      "parent": "learning_plans"
+    },
+    {
+      "table_name": "learning_exercise_sessions",
+      "name": "fk_session_user",
+      "column_name": "user_id",
+      "position": 1,
+      "parent": "users"
+    },
+    {
+      "table_name": "learning_exercise_sessions",
+      "name": "PRIMARY",
+      "column_name": "id",
+      "position": 1,
+      "parent": null
+    },
+    {
+      "table_name": "learning_exercise_sessions",
+      "name": "uk_plan_task_sequence",
+      "column_name": "user_id",
+      "position": 1,
+      "parent": null
+    },
+    {
+      "table_name": "learning_exercise_sessions",
+      "name": "uk_plan_task_sequence",
+      "column_name": "plan_id",
+      "position": 2,
+      "parent": null
+    },
+    {
+      "table_name": "learning_exercise_sessions",
+      "name": "uk_plan_task_sequence",
+      "column_name": "task_id",
+      "position": 3,
+      "parent": null
+    },
+    {
+      "table_name": "learning_exercise_sessions",
+      "name": "uk_plan_task_sequence",
+      "column_name": "sequence_no",
+      "position": 4,
+      "parent": null
+    },
+    {
+      "table_name": "learning_plans",
+      "name": "fk_plan_user",
+      "column_name": "user_id",
+      "position": 1,
+      "parent": "users"
+    },
+    {
+      "table_name": "learning_plans",
+      "name": "PRIMARY",
+      "column_name": "id",
+      "position": 1,
+      "parent": null
+    },
+    {
+      "table_name": "learning_plans",
+      "name": "uk_plan_request",
+      "column_name": "user_id",
+      "position": 1,
+      "parent": null
+    },
+    {
+      "table_name": "learning_plans",
+      "name": "uk_plan_request",
+      "column_name": "request_key",
+      "position": 2,
+      "parent": null
+    },
+    {
+      "table_name": "local_agent_threads",
+      "name": "fk_local_agent_owner",
+      "column_name": "user_id",
+      "position": 1,
+      "parent": "users"
+    },
+    {
+      "table_name": "local_agent_threads",
+      "name": "PRIMARY",
+      "column_name": "id",
+      "position": 1,
+      "parent": null
+    },
+    {
+      "table_name": "local_agent_threads",
+      "name": "uq_local_agent_owner",
+      "column_name": "user_id",
+      "position": 1,
+      "parent": null
+    },
+    {
+      "table_name": "local_agent_threads",
+      "name": "uq_local_agent_owner",
+      "column_name": "thread_key",
+      "position": 2,
+      "parent": null
+    },
+    {
+      "table_name": "local_agent_threads",
+      "name": "uq_local_agent_owner",
+      "column_name": "mode",
+      "position": 3,
+      "parent": null
+    }
+  ]
+}

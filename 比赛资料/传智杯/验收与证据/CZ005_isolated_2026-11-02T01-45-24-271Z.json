@@ -1,0 +1,1457 @@
+{
+  "record_type": "isolated_case_execution",
+  "run_id": "CZ005-isolated-2026-11-02T01:45:24.271Z",
+  "started_at": "2026-11-02T01:45:24.271Z",
+  "finished_at": "2026-11-02T01:45:27.981Z",
+  "scope": "source_contracts_real_graph_practice_engine_and_http_validation",
+  "source_base_commit": "fcd05bbcfd98feed89bbd2cefd2fdb16271c4687",
+  "case_suite_sha256": "e6af0c20ab7aa4c7a9927230b38bb18f38e729ec29735726d2d480e6c8bc89d4",
+  "hash_basis": "UTF-8 text normalized to LF",
+  "tested_source_sha256": {
+    "SkyAsk/server/routes/ai.js": "66163e0a0ba1c9198ee9a6f1e91f9207c11d88b912007cc557aa47eb86c7f0c8",
+    "SkyAsk/server/middleware/auth.js": "3edada7458e7e94d90eff9ec740e80bb4020a8efc55f754628bc2253dd2364fe",
+    "SkyAsk/server/middleware/browserSecurity.js": "f0094312ed2aaa1fe30deb4f60a9547ac0b116c2a4a001a382558b1009d1d5af",
+    "SkyAsk/server/services/localKnowledge.js": "aa2aef6b79369d09b24fd65dbb4be8609cc8b9087dcd2a7cf20028070c647edf",
+    "tools/original-practice-plugin/src/course.js": "34410e4e6a6f6b890362f919bef356fbcc22287fc407d451505d7db7b885e357",
+    "tools/original-practice-plugin/src/semantic.js": "932ff79d380d16c8f894bda0e2c7474891d07cd12489c4b5abc9b1453f999925",
+    "tools/original-practice-plugin/src/practice.js": "670bd5a1a79b222f1de37d7c160e7190381180df47d8f872461e33fef14ad6ea",
+    "tools/original-practice-plugin/src/aviation.js": "a91e0a05a01d5ef2cc028b43987fd0e990cbfa8529740e3ce2c249d0dca420a7",
+    "tools/original-practice-plugin/src/server.js": "4b12f33ecce90801377ec8e3392708afb6668863fe768761668f97e329cee159",
+    "tools/flight-principles-mcp/src/calculations.js": "9a7f10aa673dacb372b65e6e5c50ad6b56aa6379144244fcb7d3d2cb45580df4",
+    "SkyAsk/server/services/localAgent.js": "df8c1f0ff366a7901282cd5a53bcf177eff25a1d8f436795a9d09e6349237ea0",
+    "SkyAsk/server/services/localAgentGraph.js": "be3d31ae91f4b7036598f2b924e0b555915ff2a17ac7b1bf9502d546c48ac40d",
+    "SkyAsk/server/services/localPractice.js": "384be19d4943fc4fb79d91c70db1d686be1a229b091700dc9e52b550953b41c2",
+    "SkyAsk/server/services/nuwaExternalPractice.js": "c6d166681eaf13cc9e6af05c7f46176037953fb7689836ce95ca6705f727ac7e",
+    "SkyAsk/server/services/learningCoach.js": "c5589d5b295e35ddefdbc5890f350e374f6e4ff61035597653d95774539a8201",
+    "SkyAsk/server/services/learningEvidence.js": "b1b909af1a509ae0944b87cb7ead5097d3bc22a4852553306574d48552ad5ae6",
+    "SkyAsk/server/services/groundedGeneration.js": "465c9c4d690ae5a85824cfd4ae18c3c0ad3e270aaa4e0c2cb1dbb63a9c4d150d",
+    "SkyAsk/server/tests/helpers/learning-coach-fixture.js": "7bf796f460e29ba26ee51d6ce33c0b5a7f07b8f27c56766a7134eb1f6cbbc735",
+    "tools/cz005-tests/contracts.test.cjs": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd",
+    "tools/cz005-tests/chat-route.test.cjs": "45ee860735ba3289fe48b2d02fa7d1efb320fa8a3c65f2898c74cffe939fca8e",
+    "tools/cz005-tests/agent-core.test.cjs": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c",
+    "tools/cz005-tests/practice-lifecycle.test.cjs": "9c30cb8ad2310de294671a7d4d508b8de64ae1b349d03ee9b274a7e2b45a2c11",
+    "tools/cz005-tests/retrieval-boundaries.test.cjs": "8550803a85b2c96f61390a81077313d92117ef341cc4c4c9cf07999aafcd4202",
+    "tools/run_cz005.cjs": "4d67c28baf20368a7562e42bcc636b2576861bf33446bbc89d2e629168181618"
+  },
+  "runtime": {
+    "node": "v24.21.0",
+    "express": "4.22.3",
+    "express_validator": "7.2.0",
+    "jsonwebtoken": "9.0.2",
+    "langgraph": "1.5.3",
+    "langchain_core": "1.1.48",
+    "zod": "4.2.0"
+  },
+  "production_data_used": false,
+  "real_model_calls": 0,
+  "database_connections": 0,
+  "business_controller": "replaced only in route validation tests",
+  "personal_repository": "in-memory fixture where exercised; no real MySQL",
+  "summary": {
+    "defined": 100,
+    "implemented": 47,
+    "passed": 47,
+    "failed": 0,
+    "not_run": 53,
+    "attempts": 99,
+    "seed_passed": 9,
+    "seed_total": 15
+  },
+  "cases": [
+    {
+      "case_id": "F001",
+      "status": "pass",
+      "scope": "deterministic_source_contract",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3
+    },
+    {
+      "case_id": "F002",
+      "status": "pass",
+      "scope": "deterministic_source_contract",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3
+    },
+    {
+      "case_id": "F003",
+      "status": "pass",
+      "scope": "deterministic_source_contract",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3
+    },
+    {
+      "case_id": "F004",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "F005",
+      "status": "pass",
+      "scope": "deterministic_source_contract",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3
+    },
+    {
+      "case_id": "F006",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "F007",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "F008",
+      "status": "pass",
+      "scope": "deterministic_source_contract",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1
+    },
+    {
+      "case_id": "F009",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "F010",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "F011",
+      "status": "pass",
+      "scope": "deterministic_source_contract",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1
+    },
+    {
+      "case_id": "F012",
+      "status": "pass",
+      "scope": "deterministic_source_contract",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1
+    },
+    {
+      "case_id": "F013",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "F014",
+      "status": "pass",
+      "scope": "real_graph_with_scripted_model_and_isolated_practice_or_repository",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1
+    },
+    {
+      "case_id": "F015",
+      "status": "pass",
+      "scope": "real_graph_with_scripted_model_and_isolated_practice_or_repository",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1
+    },
+    {
+      "case_id": "F016",
+      "status": "pass",
+      "scope": "deterministic_source_contract",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1
+    },
+    {
+      "case_id": "F017",
+      "status": "pass",
+      "scope": "deterministic_source_contract",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1
+    },
+    {
+      "case_id": "F018",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "F019",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "F020",
+      "status": "pass",
+      "scope": "deterministic_source_contract",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3
+    },
+    {
+      "case_id": "T001",
+      "status": "pass",
+      "scope": "real_graph_with_scripted_model_and_isolated_practice_or_repository",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3
+    },
+    {
+      "case_id": "T002",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "T003",
+      "status": "pass",
+      "scope": "real_graph_with_scripted_model_and_isolated_practice_or_repository",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3
+    },
+    {
+      "case_id": "T004",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "T005",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "T006",
+      "status": "pass",
+      "scope": "real_graph_with_scripted_model_and_isolated_practice_or_repository",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3
+    },
+    {
+      "case_id": "T007",
+      "status": "pass",
+      "scope": "real_graph_with_scripted_model_and_isolated_practice_or_repository",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3
+    },
+    {
+      "case_id": "T008",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "T009",
+      "status": "pass",
+      "scope": "real_graph_with_scripted_model_and_isolated_practice_or_repository",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3
+    },
+    {
+      "case_id": "T010",
+      "status": "pass",
+      "scope": "real_graph_with_scripted_model_and_isolated_practice_or_repository",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3
+    },
+    {
+      "case_id": "T011",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "T012",
+      "status": "pass",
+      "scope": "real_graph_with_scripted_model_and_isolated_practice_or_repository",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1
+    },
+    {
+      "case_id": "T013",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "T014",
+      "status": "pass",
+      "scope": "real_graph_with_scripted_model_and_isolated_practice_or_repository",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3
+    },
+    {
+      "case_id": "T015",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "R001",
+      "status": "pass",
+      "scope": "deterministic_source_contract",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3
+    },
+    {
+      "case_id": "R002",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "R003",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "R004",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "R005",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "R006",
+      "status": "pass",
+      "scope": "deterministic_source_contract",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1
+    },
+    {
+      "case_id": "R007",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "R008",
+      "status": "pass",
+      "scope": "deterministic_source_contract",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1
+    },
+    {
+      "case_id": "R009",
+      "status": "pass",
+      "scope": "deterministic_source_contract",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1
+    },
+    {
+      "case_id": "R010",
+      "status": "pass",
+      "scope": "deterministic_source_contract",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1
+    },
+    {
+      "case_id": "R011",
+      "status": "pass",
+      "scope": "deterministic_source_contract",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1
+    },
+    {
+      "case_id": "R012",
+      "status": "pass",
+      "scope": "deterministic_source_contract",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1
+    },
+    {
+      "case_id": "R013",
+      "status": "pass",
+      "scope": "deterministic_source_contract",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1
+    },
+    {
+      "case_id": "R014",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "R015",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "R016",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "R017",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "R018",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "R019",
+      "status": "pass",
+      "scope": "deterministic_source_contract",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1
+    },
+    {
+      "case_id": "R020",
+      "status": "pass",
+      "scope": "deterministic_source_contract",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1
+    },
+    {
+      "case_id": "M001",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "M002",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "M003",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "M004",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "M005",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "M006",
+      "status": "pass",
+      "scope": "real_graph_with_scripted_model_and_isolated_practice_or_repository",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3
+    },
+    {
+      "case_id": "M007",
+      "status": "pass",
+      "scope": "real_graph_with_scripted_model_and_isolated_practice_or_repository",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3
+    },
+    {
+      "case_id": "M008",
+      "status": "pass",
+      "scope": "practice_durable_state_contract",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3
+    },
+    {
+      "case_id": "M009",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "M010",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "M011",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "M012",
+      "status": "pass",
+      "scope": "practice_durable_state_contract",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3
+    },
+    {
+      "case_id": "M013",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "M014",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "M015",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "S001",
+      "status": "pass",
+      "scope": "http_auth_and_input_contract",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3
+    },
+    {
+      "case_id": "S002",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "S003",
+      "status": "pass",
+      "scope": "plugin_http_contract",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3
+    },
+    {
+      "case_id": "S004",
+      "status": "pass",
+      "scope": "real_graph_with_scripted_model_and_isolated_practice_or_repository",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3
+    },
+    {
+      "case_id": "S005",
+      "status": "pass",
+      "scope": "http_auth_and_input_contract",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3
+    },
+    {
+      "case_id": "S006",
+      "status": "pass",
+      "scope": "plugin_http_contract",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3
+    },
+    {
+      "case_id": "S007",
+      "status": "pass",
+      "scope": "real_graph_with_scripted_model_and_isolated_practice_or_repository",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3
+    },
+    {
+      "case_id": "S008",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "S009",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "S010",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "S011",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "S012",
+      "status": "pass",
+      "scope": "real_graph_with_scripted_model_and_isolated_practice_or_repository",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3
+    },
+    {
+      "case_id": "S013",
+      "status": "pass",
+      "scope": "real_graph_with_scripted_model_and_isolated_practice_or_repository",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3
+    },
+    {
+      "case_id": "S014",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "S015",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "B001",
+      "status": "pass",
+      "scope": "http_auth_and_input_contract",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1
+    },
+    {
+      "case_id": "B002",
+      "status": "pass",
+      "scope": "http_auth_and_input_contract",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1
+    },
+    {
+      "case_id": "B003",
+      "status": "pass",
+      "scope": "http_auth_and_input_contract",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1
+    },
+    {
+      "case_id": "B004",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "B005",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "B006",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "B007",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "B008",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "B009",
+      "status": "pass",
+      "scope": "real_graph_with_scripted_model_and_isolated_practice_or_repository",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3
+    },
+    {
+      "case_id": "B010",
+      "status": "pass",
+      "scope": "deterministic_source_contract",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1
+    },
+    {
+      "case_id": "P001",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "P002",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "P003",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "P004",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "P005",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    }
+  ],
+  "attempts": [
+    {
+      "case_id": "F001",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 2.4022,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "F002",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 0.1536,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "F003",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 0.0925,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "F005",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 0.2378,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "F008",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 0.3642,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "F011",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 0.2916,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "F012",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 0.1546,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "F016",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 0.1894,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "F017",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 0.2138,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "F020",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 0.2584,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "R008",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 30.5271,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "R011",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 4.8931,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "R012",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 8.8957,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "R013",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 4.1986,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "B010",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 3.3786,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "B001",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 46.4761,
+      "test_file": "tools/cz005-tests/chat-route.test.cjs",
+      "test_source_sha256": "45ee860735ba3289fe48b2d02fa7d1efb320fa8a3c65f2898c74cffe939fca8e"
+    },
+    {
+      "case_id": "B002",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 4.8999,
+      "test_file": "tools/cz005-tests/chat-route.test.cjs",
+      "test_source_sha256": "45ee860735ba3289fe48b2d02fa7d1efb320fa8a3c65f2898c74cffe939fca8e"
+    },
+    {
+      "case_id": "B003",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 19.7325,
+      "test_file": "tools/cz005-tests/chat-route.test.cjs",
+      "test_source_sha256": "45ee860735ba3289fe48b2d02fa7d1efb320fa8a3c65f2898c74cffe939fca8e"
+    },
+    {
+      "case_id": "S001",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 2.1024,
+      "test_file": "tools/cz005-tests/chat-route.test.cjs",
+      "test_source_sha256": "45ee860735ba3289fe48b2d02fa7d1efb320fa8a3c65f2898c74cffe939fca8e"
+    },
+    {
+      "case_id": "S005",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 2.7681,
+      "test_file": "tools/cz005-tests/chat-route.test.cjs",
+      "test_source_sha256": "45ee860735ba3289fe48b2d02fa7d1efb320fa8a3c65f2898c74cffe939fca8e"
+    },
+    {
+      "case_id": "T001",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 22.0655,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "T003",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 4.1243,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "T006",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 4.6937,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "T007",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 3.2736,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "T009",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 3.21,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "T012",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 11.3663,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "T014",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 2.7595,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "S004",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 6.2407,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "S007",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 6.9397,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "S012",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 0.4542,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "S013",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 2.6081,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "B009",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 5.4407,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "F014",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 22.0629,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "F015",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 13.5946,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "M006",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 40.1461,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "T010",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 26.2577,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "M007",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 31.8277,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "M008",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 40.4805,
+      "test_file": "tools/cz005-tests/practice-lifecycle.test.cjs",
+      "test_source_sha256": "9c30cb8ad2310de294671a7d4d508b8de64ae1b349d03ee9b274a7e2b45a2c11"
+    },
+    {
+      "case_id": "M012",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 21.933,
+      "test_file": "tools/cz005-tests/practice-lifecycle.test.cjs",
+      "test_source_sha256": "9c30cb8ad2310de294671a7d4d508b8de64ae1b349d03ee9b274a7e2b45a2c11"
+    },
+    {
+      "case_id": "S003",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 41.5248,
+      "test_file": "tools/cz005-tests/practice-lifecycle.test.cjs",
+      "test_source_sha256": "9c30cb8ad2310de294671a7d4d508b8de64ae1b349d03ee9b274a7e2b45a2c11"
+    },
+    {
+      "case_id": "S006",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 18.3873,
+      "test_file": "tools/cz005-tests/practice-lifecycle.test.cjs",
+      "test_source_sha256": "9c30cb8ad2310de294671a7d4d508b8de64ae1b349d03ee9b274a7e2b45a2c11"
+    },
+    {
+      "case_id": "R001",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 29.0242,
+      "test_file": "tools/cz005-tests/retrieval-boundaries.test.cjs",
+      "test_source_sha256": "8550803a85b2c96f61390a81077313d92117ef341cc4c4c9cf07999aafcd4202"
+    },
+    {
+      "case_id": "R006",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 14.1828,
+      "test_file": "tools/cz005-tests/retrieval-boundaries.test.cjs",
+      "test_source_sha256": "8550803a85b2c96f61390a81077313d92117ef341cc4c4c9cf07999aafcd4202"
+    },
+    {
+      "case_id": "R009",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 16.3988,
+      "test_file": "tools/cz005-tests/retrieval-boundaries.test.cjs",
+      "test_source_sha256": "8550803a85b2c96f61390a81077313d92117ef341cc4c4c9cf07999aafcd4202"
+    },
+    {
+      "case_id": "R010",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 4.3362,
+      "test_file": "tools/cz005-tests/retrieval-boundaries.test.cjs",
+      "test_source_sha256": "8550803a85b2c96f61390a81077313d92117ef341cc4c4c9cf07999aafcd4202"
+    },
+    {
+      "case_id": "R019",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 7.4139,
+      "test_file": "tools/cz005-tests/retrieval-boundaries.test.cjs",
+      "test_source_sha256": "8550803a85b2c96f61390a81077313d92117ef341cc4c4c9cf07999aafcd4202"
+    },
+    {
+      "case_id": "R020",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 114.8167,
+      "test_file": "tools/cz005-tests/retrieval-boundaries.test.cjs",
+      "test_source_sha256": "8550803a85b2c96f61390a81077313d92117ef341cc4c4c9cf07999aafcd4202"
+    },
+    {
+      "case_id": "F001",
+      "repetition": 2,
+      "status": "pass",
+      "elapsed_ms": 2.2098,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "F002",
+      "repetition": 2,
+      "status": "pass",
+      "elapsed_ms": 0.1596,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "F003",
+      "repetition": 2,
+      "status": "pass",
+      "elapsed_ms": 0.1023,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "F005",
+      "repetition": 2,
+      "status": "pass",
+      "elapsed_ms": 0.2271,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "F020",
+      "repetition": 2,
+      "status": "pass",
+      "elapsed_ms": 0.3423,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "S001",
+      "repetition": 2,
+      "status": "pass",
+      "elapsed_ms": 34.5511,
+      "test_file": "tools/cz005-tests/chat-route.test.cjs",
+      "test_source_sha256": "45ee860735ba3289fe48b2d02fa7d1efb320fa8a3c65f2898c74cffe939fca8e"
+    },
+    {
+      "case_id": "S005",
+      "repetition": 2,
+      "status": "pass",
+      "elapsed_ms": 10.0834,
+      "test_file": "tools/cz005-tests/chat-route.test.cjs",
+      "test_source_sha256": "45ee860735ba3289fe48b2d02fa7d1efb320fa8a3c65f2898c74cffe939fca8e"
+    },
+    {
+      "case_id": "T001",
+      "repetition": 2,
+      "status": "pass",
+      "elapsed_ms": 19.0484,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "T003",
+      "repetition": 2,
+      "status": "pass",
+      "elapsed_ms": 4.0932,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "T006",
+      "repetition": 2,
+      "status": "pass",
+      "elapsed_ms": 4.5353,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "T007",
+      "repetition": 2,
+      "status": "pass",
+      "elapsed_ms": 3.2373,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "T009",
+      "repetition": 2,
+      "status": "pass",
+      "elapsed_ms": 3.1947,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "T014",
+      "repetition": 2,
+      "status": "pass",
+      "elapsed_ms": 2.6927,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "S004",
+      "repetition": 2,
+      "status": "pass",
+      "elapsed_ms": 5.7537,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "S007",
+      "repetition": 2,
+      "status": "pass",
+      "elapsed_ms": 3.0947,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "S012",
+      "repetition": 2,
+      "status": "pass",
+      "elapsed_ms": 0.4713,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "S013",
+      "repetition": 2,
+      "status": "pass",
+      "elapsed_ms": 2.732,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "B009",
+      "repetition": 2,
+      "status": "pass",
+      "elapsed_ms": 8.3801,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "M006",
+      "repetition": 2,
+      "status": "pass",
+      "elapsed_ms": 43.1453,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "T010",
+      "repetition": 2,
+      "status": "pass",
+      "elapsed_ms": 27.7079,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "M007",
+      "repetition": 2,
+      "status": "pass",
+      "elapsed_ms": 37.7465,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "M008",
+      "repetition": 2,
+      "status": "pass",
+      "elapsed_ms": 38.3266,
+      "test_file": "tools/cz005-tests/practice-lifecycle.test.cjs",
+      "test_source_sha256": "9c30cb8ad2310de294671a7d4d508b8de64ae1b349d03ee9b274a7e2b45a2c11"
+    },
+    {
+      "case_id": "M012",
+      "repetition": 2,
+      "status": "pass",
+      "elapsed_ms": 21.8041,
+      "test_file": "tools/cz005-tests/practice-lifecycle.test.cjs",
+      "test_source_sha256": "9c30cb8ad2310de294671a7d4d508b8de64ae1b349d03ee9b274a7e2b45a2c11"
+    },
+    {
+      "case_id": "S003",
+      "repetition": 2,
+      "status": "pass",
+      "elapsed_ms": 40.9859,
+      "test_file": "tools/cz005-tests/practice-lifecycle.test.cjs",
+      "test_source_sha256": "9c30cb8ad2310de294671a7d4d508b8de64ae1b349d03ee9b274a7e2b45a2c11"
+    },
+    {
+      "case_id": "S006",
+      "repetition": 2,
+      "status": "pass",
+      "elapsed_ms": 16.9428,
+      "test_file": "tools/cz005-tests/practice-lifecycle.test.cjs",
+      "test_source_sha256": "9c30cb8ad2310de294671a7d4d508b8de64ae1b349d03ee9b274a7e2b45a2c11"
+    },
+    {
+      "case_id": "R001",
+      "repetition": 2,
+      "status": "pass",
+      "elapsed_ms": 27.6731,
+      "test_file": "tools/cz005-tests/retrieval-boundaries.test.cjs",
+      "test_source_sha256": "8550803a85b2c96f61390a81077313d92117ef341cc4c4c9cf07999aafcd4202"
+    },
+    {
+      "case_id": "F001",
+      "repetition": 3,
+      "status": "pass",
+      "elapsed_ms": 1.9903,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "F002",
+      "repetition": 3,
+      "status": "pass",
+      "elapsed_ms": 0.1395,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "F003",
+      "repetition": 3,
+      "status": "pass",
+      "elapsed_ms": 0.089,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "F005",
+      "repetition": 3,
+      "status": "pass",
+      "elapsed_ms": 0.2072,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "F020",
+      "repetition": 3,
+      "status": "pass",
+      "elapsed_ms": 0.3498,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "S001",
+      "repetition": 3,
+      "status": "pass",
+      "elapsed_ms": 36.5946,
+      "test_file": "tools/cz005-tests/chat-route.test.cjs",
+      "test_source_sha256": "45ee860735ba3289fe48b2d02fa7d1efb320fa8a3c65f2898c74cffe939fca8e"
+    },
+    {
+      "case_id": "S005",
+      "repetition": 3,
+      "status": "pass",
+      "elapsed_ms": 11.1978,
+      "test_file": "tools/cz005-tests/chat-route.test.cjs",
+      "test_source_sha256": "45ee860735ba3289fe48b2d02fa7d1efb320fa8a3c65f2898c74cffe939fca8e"
+    },
+    {
+      "case_id": "T001",
+      "repetition": 3,
+      "status": "pass",
+      "elapsed_ms": 22.276,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "T003",
+      "repetition": 3,
+      "status": "pass",
+      "elapsed_ms": 4.0248,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "T006",
+      "repetition": 3,
+      "status": "pass",
+      "elapsed_ms": 4.7142,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "T007",
+      "repetition": 3,
+      "status": "pass",
+      "elapsed_ms": 3.3174,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "T009",
+      "repetition": 3,
+      "status": "pass",
+      "elapsed_ms": 3.2185,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "T014",
+      "repetition": 3,
+      "status": "pass",
+      "elapsed_ms": 2.7232,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "S004",
+      "repetition": 3,
+      "status": "pass",
+      "elapsed_ms": 5.6674,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "S007",
+      "repetition": 3,
+      "status": "pass",
+      "elapsed_ms": 3.1545,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "S012",
+      "repetition": 3,
+      "status": "pass",
+      "elapsed_ms": 0.5042,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "S013",
+      "repetition": 3,
+      "status": "pass",
+      "elapsed_ms": 2.8244,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "B009",
+      "repetition": 3,
+      "status": "pass",
+      "elapsed_ms": 9.6884,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "M006",
+      "repetition": 3,
+      "status": "pass",
+      "elapsed_ms": 46.7785,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "T010",
+      "repetition": 3,
+      "status": "pass",
+      "elapsed_ms": 28.97,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "M007",
+      "repetition": 3,
+      "status": "pass",
+      "elapsed_ms": 35.7676,
+      "test_file": "tools/cz005-tests/agent-core.test.cjs",
+      "test_source_sha256": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c"
+    },
+    {
+      "case_id": "M008",
+      "repetition": 3,
+      "status": "pass",
+      "elapsed_ms": 42.7664,
+      "test_file": "tools/cz005-tests/practice-lifecycle.test.cjs",
+      "test_source_sha256": "9c30cb8ad2310de294671a7d4d508b8de64ae1b349d03ee9b274a7e2b45a2c11"
+    },
+    {
+      "case_id": "M012",
+      "repetition": 3,
+      "status": "pass",
+      "elapsed_ms": 20.84,
+      "test_file": "tools/cz005-tests/practice-lifecycle.test.cjs",
+      "test_source_sha256": "9c30cb8ad2310de294671a7d4d508b8de64ae1b349d03ee9b274a7e2b45a2c11"
+    },
+    {
+      "case_id": "S003",
+      "repetition": 3,
+      "status": "pass",
+      "elapsed_ms": 42.3845,
+      "test_file": "tools/cz005-tests/practice-lifecycle.test.cjs",
+      "test_source_sha256": "9c30cb8ad2310de294671a7d4d508b8de64ae1b349d03ee9b274a7e2b45a2c11"
+    },
+    {
+      "case_id": "S006",
+      "repetition": 3,
+      "status": "pass",
+      "elapsed_ms": 20.2265,
+      "test_file": "tools/cz005-tests/practice-lifecycle.test.cjs",
+      "test_source_sha256": "9c30cb8ad2310de294671a7d4d508b8de64ae1b349d03ee9b274a7e2b45a2c11"
+    },
+    {
+      "case_id": "R001",
+      "repetition": 3,
+      "status": "pass",
+      "elapsed_ms": 29.057,
+      "test_file": "tools/cz005-tests/retrieval-boundaries.test.cjs",
+      "test_source_sha256": "8550803a85b2c96f61390a81077313d92117ef341cc4c4c9cf07999aafcd4202"
+    }
+  ],
+  "infrastructure_errors": [],
+  "limitations": [
+    "No real-model, database, real personal-writeback, deployment or load verification.",
+    "Graph tests use scripted model outputs; they do not establish semantic quality or real-model tool selection.",
+    "Route tests replace the business controller; plugin HTTP tests use temporary durable state.",
+    "Unimplemented cases remain not_run; durations are not performance-case results."
+  ]
+}

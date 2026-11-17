@@ -1,0 +1,11 @@
+{
+  "database": "flyask_test",
+  "statuses": {
+    "owner_read": 200,
+    "other_read": 404,
+    "other_write": 404,
+    "other_confirm": 404
+  },
+  "owner_state_unchanged": true,
+  "temporary_accounts_removed": true
+}

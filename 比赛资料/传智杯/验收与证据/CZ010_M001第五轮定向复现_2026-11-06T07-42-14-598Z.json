@@ -1,0 +1,64 @@
+{
+  "record_type": "focused_failure_reproduction",
+  "original_report": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T07-19-51-480Z.json",
+  "history_turns": 4,
+  "scope": "real_configured_model_authored_history_isolated_repositories_not_formal_repetition_count",
+  "model": {
+    "provider": "configured_cloud_agent_direct_model",
+    "model": "spark-x2.6",
+    "answer_model": "spark-x2.6",
+    "review_model": "spark-x2.6",
+    "endpoint_sha256": "717272dc9bde89ebfd2cd573546e7f1d7f0bf8e22894a0e8f3c044d16ef99713",
+    "production_data_used": false
+  },
+  "attempts": [
+    {
+      "repetition": 1,
+      "text": "",
+      "public_error": "当前输入或知识依据无法完成请求，请检查条件后重试。",
+      "internal_reason": "citation_missing",
+      "active_leases": 0
+    }
+  ],
+  "model_calls": [
+    {
+      "request_id": "0b8f94eb-c630-4116-b4c0-0c8480d5e481",
+      "request_sha256": "ddc4e5e010751e93ef385292b03ae7c9ef330ed0961e07e3a6aa1ab935574856",
+      "model": "spark-x2.6",
+      "started_at": "2026-11-06T07:42:02.117Z",
+      "status": "completed",
+      "http_status": 200,
+      "response_sha256": "21ad29249e5bffe41ffb4a93a686e0a7f0816e0d2ffd8f59698cb6e9bbbf6d80",
+      "usage": {
+        "completion_tokens": 76,
+        "prompt_tokens": 2675,
+        "prompt_tokens_details": {
+          "cached_tokens": 2624
+        },
+        "total_tokens": 2751
+      },
+      "returned_model": "spark-x2.6",
+      "elapsed_ms": 5463
+    },
+    {
+      "request_id": "adf2cf19-d986-406f-8efb-20e947e39eb4",
+      "request_sha256": "ba7be9e3f787e2049a76662e851c11757bddc26e20e52f00bd136237c0a0402e",
+      "model": "spark-x2.6",
+      "started_at": "2026-11-06T07:42:07.636Z",
+      "status": "completed",
+      "http_status": 200,
+      "response_sha256": "3e8775db53a866926fd1611c9fefcebe62a17a67cee5d4bc07b4dcafac4675f6",
+      "usage": {
+        "completion_tokens": 122,
+        "prompt_tokens": 1973,
+        "prompt_tokens_details": {
+          "cached_tokens": 1920
+        },
+        "total_tokens": 2095
+      },
+      "returned_model": "spark-x2.6",
+      "elapsed_ms": 6952
+    }
+  ],
+  "script_sha256": "1fce9e9899a14042627bd89df7a38846e682c6880f94d0a1bdbf708b12c55f44"
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "flyask-learning-diagnosis": {
+      "type": "streamableHttp",
+      "url": "https://flyaskagent.cn/learning-diagnosis/mcp",
+      "headers": {}
+    }
+  }
+}

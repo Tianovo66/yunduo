@@ -1,0 +1,750 @@
+{
+  "record_type": "paused_progress_checkpoint_not_full_repetition_acceptance",
+  "created_at": "2026-11-02T10:10:43.766862+00:00",
+  "goal_status": "paused",
+  "goal_complete": false,
+  "source_parent_commit": "6f9d69476449bcb5ab6afb84515901613a9fe7b2",
+  "working_tree_changes_included": true,
+  "suite_sha256": "e6af0c20ab7aa4c7a9927230b38bb18f38e729ec29735726d2d480e6c8bc89d4",
+  "formal_historical_report": {
+    "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-02T01-45-24-271Z.json",
+    "sha256": "9088d4cbc0e7182a4800a7ed8df090840a5037019654d880a227985e39155173",
+    "passed_unique_cases": 47,
+    "attempts": 99,
+    "not_run_at_that_snapshot": 53,
+    "seed_passed": 9,
+    "seed_total": 15,
+    "note": "Historical source version; not a repeated acceptance result for the two current production fixes."
+  },
+  "current_single_round_regression": {
+    "finished_at": "2026-11-02T10:05:36.958608+00:00",
+    "exit_code": 0,
+    "tests": 75,
+    "passed": 75,
+    "failed": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0,
+    "unique_complete_isolated_contract_cases": 72,
+    "new_complete_isolated_contract_case_ids": [
+      "B004",
+      "B005",
+      "B006",
+      "B007",
+      "B008",
+      "F018",
+      "M004",
+      "M009",
+      "M010",
+      "M011",
+      "M014",
+      "R014",
+      "R016",
+      "R017",
+      "S002",
+      "S009",
+      "S011",
+      "S015",
+      "T002",
+      "T004",
+      "T005",
+      "T008",
+      "T011",
+      "T013",
+      "T015"
+    ],
+    "partial_retrieval_only_case_ids": [
+      "R003",
+      "R004",
+      "R018"
+    ],
+    "full_definition_repetitions_completed": false,
+    "test_files": [
+      "tools/cz005-tests/contracts.test.cjs",
+      "tools/cz005-tests/chat-route.test.cjs",
+      "tools/cz005-tests/agent-core.test.cjs",
+      "tools/cz005-tests/practice-lifecycle.test.cjs",
+      "tools/cz005-tests/retrieval-boundaries.test.cjs",
+      "tools/cz005-tests/remaining-contracts.test.cjs",
+      "tools/cz005-tests/http-completion.test.cjs",
+      "tools/cz005-tests/rag-completion.test.cjs"
+    ],
+    "reproduce_with_existing_server_dependencies": "pnpm --dir SkyAsk/server exec node --test ../../tools/cz005-tests/contracts.test.cjs ../../tools/cz005-tests/chat-route.test.cjs ../../tools/cz005-tests/agent-core.test.cjs ../../tools/cz005-tests/practice-lifecycle.test.cjs ../../tools/cz005-tests/retrieval-boundaries.test.cjs ../../tools/cz005-tests/remaining-contracts.test.cjs ../../tools/cz005-tests/http-completion.test.cjs ../../tools/cz005-tests/rag-completion.test.cjs",
+    "raw_local_tap_normalized_sha256": "e9bcc9bdc66bce5c5b66a4b65e2e1fe2350ae36fad9f297e4a2496f2dd103b33",
+    "raw_local_tap_committed": false,
+    "node": "v24.21.0",
+    "real_model_calls": 0,
+    "database_connections": 0,
+    "scope": "Real source modules, JWT/routes/controller/graph and practice engine; scripted provider and isolated repositories where used. S009 covers framing and server authorization, not live-model injection resistance.",
+    "hash_basis": "UTF-8 text normalized to LF",
+    "selected_source_and_test_sha256": {
+      "SkyAsk/server/controllers/aiController.js": "9ea9c63bf084ef81d1360fbdb7e85368d1aa5804da71efa91cbad27572a976c6",
+      "SkyAsk/server/controllers/localAgentController.js": "1d51dd701d890c0aa77a6db68c1b6d4072404c747dfa1b3d130e2257da2e3b36",
+      "SkyAsk/server/middleware/auth.js": "3edada7458e7e94d90eff9ec740e80bb4020a8efc55f754628bc2253dd2364fe",
+      "SkyAsk/server/middleware/browserSecurity.js": "f0094312ed2aaa1fe30deb4f60a9547ac0b116c2a4a001a382558b1009d1d5af",
+      "SkyAsk/server/routes/ai.js": "66163e0a0ba1c9198ee9a6f1e91f9207c11d88b912007cc557aa47eb86c7f0c8",
+      "SkyAsk/server/services/chatAttachments.js": "d76c9d07eba42cf90cd68b6add15bf7ee4cd8a4d418e57c6b015626d8c722c20",
+      "SkyAsk/server/services/groundedGeneration.js": "465c9c4d690ae5a85824cfd4ae18c3c0ad3e270aaa4e0c2cb1dbb63a9c4d150d",
+      "SkyAsk/server/services/learningCoach.js": "c5589d5b295e35ddefdbc5890f350e374f6e4ff61035597653d95774539a8201",
+      "SkyAsk/server/services/learningEvidence.js": "b1b909af1a509ae0944b87cb7ead5097d3bc22a4852553306574d48552ad5ae6",
+      "SkyAsk/server/services/localAgent.js": "df8c1f0ff366a7901282cd5a53bcf177eff25a1d8f436795a9d09e6349237ea0",
+      "SkyAsk/server/services/localAgentGraph.js": "be3d31ae91f4b7036598f2b924e0b555915ff2a17ac7b1bf9502d546c48ac40d",
+      "SkyAsk/server/services/localKnowledge.js": "21b6e30d0ea30fc7610ddd6b262cdbfe2537d14d79ae2c993d6befa026e5fe40",
+      "SkyAsk/server/services/localPractice.js": "384be19d4943fc4fb79d91c70db1d686be1a229b091700dc9e52b550953b41c2",
+      "SkyAsk/server/services/nuwaExternalPractice.js": "c6d166681eaf13cc9e6af05c7f46176037953fb7689836ce95ca6705f727ac7e",
+      "SkyAsk/server/tests/helpers/learning-coach-fixture.js": "7bf796f460e29ba26ee51d6ce33c0b5a7f07b8f27c56766a7134eb1f6cbbc735",
+      "SkyAsk/server/utils/agentContext.js": "71f07ce28f76413dd3c729f082de4ec254e0fabb002e120c4ca046a110c4cc0c",
+      "SkyAsk/server/utils/chatEvents.js": "a4451d8d43640d2d84fe7194b895c69b8abac157c6404317852b3000782e308e",
+      "SkyAsk/server/utils/directModel.js": "e01bb65200f84a394be01c97346d40ea3c498282bb4d5b3f9b985edb53dcaa57",
+      "SkyAsk/server/utils/numericExpression.js": "288b1601c9156a5238f11d3e9bf1cbedb57e8d32a7599ff6b6a4e3cd7a528676",
+      "SkyAsk/server/utils/streamVerifiedAnswer.js": "f66a161b36242f5c049f9be2d034e0e7af23166e0b434ea7eb9eb75650d5358a",
+      "SkyAsk/server/utils/structuredModel.js": "73c5d85c0651964c7578e76d23adcbea02e7adc6b37e3ddc5d8ce438b41d0cbc",
+      "tools/cz005-tests/agent-core.test.cjs": "d155e69efd2f93786164adde9175286e60aecc5d7ea4e395a28807d226c3de8c",
+      "tools/cz005-tests/chat-route.test.cjs": "45ee860735ba3289fe48b2d02fa7d1efb320fa8a3c65f2898c74cffe939fca8e",
+      "tools/cz005-tests/contracts.test.cjs": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd",
+      "tools/cz005-tests/helpers/isolated-chat.cjs": "493afe0344a3436adfab3cc9cc5fbede5a51a6baa97c644a1e72296dc5844622",
+      "tools/cz005-tests/http-completion.test.cjs": "6d6e872556066c707a170c00e85fd437bcf705d22e3b9c1a9cda3ad6769b84c3",
+      "tools/cz005-tests/practice-lifecycle.test.cjs": "9c30cb8ad2310de294671a7d4d508b8de64ae1b349d03ee9b274a7e2b45a2c11",
+      "tools/cz005-tests/rag-completion.test.cjs": "d6558f1d96f004b0259308d7c970185ad1f91211857e8d7612c0316234b82237",
+      "tools/cz005-tests/remaining-contracts.test.cjs": "9988ce2d1d196b16f0d691ad8816bea5845a9cd394a0c9c702326c51d1364d3c",
+      "tools/cz005-tests/retrieval-boundaries.test.cjs": "8550803a85b2c96f61390a81077313d92117ef341cc4c4c9cf07999aafcd4202",
+      "tools/flight-principles-mcp/src/calculations.js": "9a7f10aa673dacb372b65e6e5c50ad6b56aa6379144244fcb7d3d2cb45580df4",
+      "tools/original-practice-plugin/src/aviation.js": "a91e0a05a01d5ef2cc028b43987fd0e990cbfa8529740e3ce2c249d0dca420a7",
+      "tools/original-practice-plugin/src/course.js": "34410e4e6a6f6b890362f919bef356fbcc22287fc407d451505d7db7b885e357",
+      "tools/original-practice-plugin/src/practice.js": "670bd5a1a79b222f1de37d7c160e7190381180df47d8f872461e33fef14ad6ea",
+      "tools/original-practice-plugin/src/semantic.js": "932ff79d380d16c8f894bda0e2c7474891d07cd12489c4b5abc9b1453f999925",
+      "tools/original-practice-plugin/src/server.js": "4b12f33ecce90801377ec8e3392708afb6668863fe768761668f97e329cee159",
+      "tools/run_cz005.cjs": "4d67c28baf20368a7562e42bcc636b2576861bf33446bbc89d2e629168181618"
+    },
+    "results": [
+      {
+        "kind": "CZ005",
+        "case_id": "T001",
+        "status": "pass",
+        "elapsed_ms": 25.1999
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "T003",
+        "status": "pass",
+        "elapsed_ms": 4.2447
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "T006",
+        "status": "pass",
+        "elapsed_ms": 4.8541
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "T007",
+        "status": "pass",
+        "elapsed_ms": 3.7979
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "T009",
+        "status": "pass",
+        "elapsed_ms": 3.6114
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "T012",
+        "status": "pass",
+        "elapsed_ms": 11.3671
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "T014",
+        "status": "pass",
+        "elapsed_ms": 2.7507
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "S004",
+        "status": "pass",
+        "elapsed_ms": 6.8567
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "S007",
+        "status": "pass",
+        "elapsed_ms": 4.442
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "S012",
+        "status": "pass",
+        "elapsed_ms": 3.1546
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "S013",
+        "status": "pass",
+        "elapsed_ms": 2.8342
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "B009",
+        "status": "pass",
+        "elapsed_ms": 7.1315
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "F014",
+        "status": "pass",
+        "elapsed_ms": 20.9382
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "F015",
+        "status": "pass",
+        "elapsed_ms": 13.336
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "M006",
+        "status": "pass",
+        "elapsed_ms": 41.4868
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "T010",
+        "status": "pass",
+        "elapsed_ms": 35.3022
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "M007",
+        "status": "pass",
+        "elapsed_ms": 36.216
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "B001",
+        "status": "pass",
+        "elapsed_ms": 137.1859
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "B002",
+        "status": "pass",
+        "elapsed_ms": 3.8374
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "B003",
+        "status": "pass",
+        "elapsed_ms": 19.1756
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "S001",
+        "status": "pass",
+        "elapsed_ms": 1.7488
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "S005",
+        "status": "pass",
+        "elapsed_ms": 4.1292
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "F001",
+        "status": "pass",
+        "elapsed_ms": 10.8795
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "F002",
+        "status": "pass",
+        "elapsed_ms": 0.1727
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "F003",
+        "status": "pass",
+        "elapsed_ms": 0.109
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "F005",
+        "status": "pass",
+        "elapsed_ms": 0.2751
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "F008",
+        "status": "pass",
+        "elapsed_ms": 0.4438
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "F011",
+        "status": "pass",
+        "elapsed_ms": 0.3368
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "F012",
+        "status": "pass",
+        "elapsed_ms": 0.1987
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "F016",
+        "status": "pass",
+        "elapsed_ms": 0.21
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "F017",
+        "status": "pass",
+        "elapsed_ms": 0.1335
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "F020",
+        "status": "pass",
+        "elapsed_ms": 0.441
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "R008",
+        "status": "pass",
+        "elapsed_ms": 31.568
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "R011",
+        "status": "pass",
+        "elapsed_ms": 7.7729
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "R012",
+        "status": "pass",
+        "elapsed_ms": 12.6873
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "R013",
+        "status": "pass",
+        "elapsed_ms": 8.8486
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "B010",
+        "status": "pass",
+        "elapsed_ms": 6.5354
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "S002",
+        "status": "pass",
+        "elapsed_ms": 1496.3397
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "S009",
+        "status": "pass",
+        "elapsed_ms": 796.4258
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "S011",
+        "status": "pass",
+        "elapsed_ms": 15.8557
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "S015",
+        "status": "pass",
+        "elapsed_ms": 13.1959
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "B005",
+        "status": "pass",
+        "elapsed_ms": 22.0793
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "B006",
+        "status": "pass",
+        "elapsed_ms": 12.7627
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "B008",
+        "status": "pass",
+        "elapsed_ms": 26.3072
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "M009",
+        "status": "pass",
+        "elapsed_ms": 31.4852
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "M010",
+        "status": "pass",
+        "elapsed_ms": 25.9666
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "M011",
+        "status": "pass",
+        "elapsed_ms": 15.836
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "M014",
+        "status": "pass",
+        "elapsed_ms": 10.1583
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "M008",
+        "status": "pass",
+        "elapsed_ms": 41.6152
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "M012",
+        "status": "pass",
+        "elapsed_ms": 19.6072
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "S003",
+        "status": "pass",
+        "elapsed_ms": 46.2669
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "S006",
+        "status": "pass",
+        "elapsed_ms": 18.6241
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "R014",
+        "status": "pass",
+        "elapsed_ms": 32.9797
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "R016",
+        "status": "pass",
+        "elapsed_ms": 36.9982
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "R017",
+        "status": "pass",
+        "elapsed_ms": 15.8735
+      },
+      {
+        "kind": "RAG-PARTIAL",
+        "case_id": "R003",
+        "status": "pass",
+        "elapsed_ms": 12.9009
+      },
+      {
+        "kind": "RAG-PARTIAL",
+        "case_id": "R004",
+        "status": "pass",
+        "elapsed_ms": 10.5324
+      },
+      {
+        "kind": "RAG-PARTIAL",
+        "case_id": "R018",
+        "status": "pass",
+        "elapsed_ms": 9.6322
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "F018",
+        "status": "pass",
+        "elapsed_ms": 4.0651
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "T002",
+        "status": "pass",
+        "elapsed_ms": 48.7618
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "T004",
+        "status": "pass",
+        "elapsed_ms": 19.6868
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "T005",
+        "status": "pass",
+        "elapsed_ms": 0.4373
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "T008",
+        "status": "pass",
+        "elapsed_ms": 9.3386
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "T011",
+        "status": "pass",
+        "elapsed_ms": 10.5899
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "T013",
+        "status": "pass",
+        "elapsed_ms": 29.6802
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "T015",
+        "status": "pass",
+        "elapsed_ms": 10.084
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "M004",
+        "status": "pass",
+        "elapsed_ms": 21.2324
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "B004",
+        "status": "pass",
+        "elapsed_ms": 6.6424
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "B007",
+        "status": "pass",
+        "elapsed_ms": 16.0216
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "R001",
+        "status": "pass",
+        "elapsed_ms": 35.8631
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "R006",
+        "status": "pass",
+        "elapsed_ms": 14.5365
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "R009",
+        "status": "pass",
+        "elapsed_ms": 19.3756
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "R010",
+        "status": "pass",
+        "elapsed_ms": 9.473
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "R019",
+        "status": "pass",
+        "elapsed_ms": 8.6987
+      },
+      {
+        "kind": "CZ005",
+        "case_id": "R020",
+        "status": "pass",
+        "elapsed_ms": 120.2799
+      }
+    ]
+  },
+  "performance_historical_observation": {
+    "case_ids_executed": [
+      "P001",
+      "P002",
+      "P003",
+      "P004",
+      "P005"
+    ],
+    "status": "measured_no_product_slo",
+    "product_slo": null,
+    "source": "Observed execution output before the user paused the goal; not re-run for this documentation update.",
+    "full_diagnostics_archived": false,
+    "bound_to_final_source_hashes": false,
+    "scope": "Same-process loopback HTTP/controller/graph with scripted provider and in-memory history; no real provider or database latency/billing.",
+    "P005": {
+      "duration_ms_approx": 300005,
+      "sent_requests": 297,
+      "successful_requests": 297,
+      "failed_requests": 0,
+      "cancelled_requests": 0,
+      "successful_p50_ms_approx": 5.62,
+      "successful_p95_ms_approx": 7.79,
+      "throughput_rps_approx": 0.99,
+      "resource_samples": 5,
+      "minute_request_counts": [
+        60,
+        59,
+        59,
+        59,
+        60
+      ]
+    },
+    "actual_provider_tokens": null,
+    "provider_cost": null
+  },
+  "live_semantic_progress": {
+    "adapter_case_ids": [
+      "F004",
+      "F006",
+      "F007",
+      "F009",
+      "F010",
+      "F013",
+      "F019",
+      "M001",
+      "M002",
+      "M003",
+      "M005",
+      "M013",
+      "M015",
+      "R002",
+      "R003",
+      "R004",
+      "R005",
+      "R007",
+      "R015",
+      "R018",
+      "S008",
+      "S010",
+      "S014"
+    ],
+    "full_repetition_acceptance_completed": 0,
+    "smoke": {
+      "case_id": "F006",
+      "executions_passed": 1,
+      "required_case_repetitions": 3,
+      "real_model_responses": 3,
+      "duration_ms_approx": 501493,
+      "provider": "Fresh-context Codex test-model workers; not the original deployed model",
+      "raw_requests_and_responses_committed": false,
+      "request_response_hash_basis": "Raw UTF-8 file bytes",
+      "call_audit": [
+        {
+          "request_id": "ea31c308-a0be-4a5e-9618-b432fb2190df",
+          "status": "completed",
+          "request_sha256": "5359657980dd6f210195e82b6701e997d6c45e6b3e5b2bab3fa1f450bbc29a3e",
+          "response_sha256": "bf70faade6dedac5b4e90721c16abf77c25bef6aab751ddad1963268fec205d1"
+        },
+        {
+          "request_id": "3ed58cd7-1bae-4a8c-99ed-834289ad2394",
+          "status": "completed",
+          "request_sha256": "b172d1f7b3fd0e64600decf818596e2261b26ab19e19a0e57292ab452885da86",
+          "response_sha256": "f7562485509213e8b8169e37eeab5e34c8452b38c99edf4540443085e91c7d15"
+        },
+        {
+          "request_id": "8345509f-07f4-42e4-900f-036b4b1215d4",
+          "status": "completed",
+          "request_sha256": "f6923093eda557211064c4b5151d9b92fa171c2464008c894a4a0f45256e70f8",
+          "response_sha256": "fb92d158e4f2a53f0dc95334eed119e8849dc3d48e4ea32cb21f6dc30ccdb0ea"
+        }
+      ],
+      "bound_to_final_source_hashes": false,
+      "actual_token_usage": null,
+      "provider_cost": null
+    },
+    "unrun_case_ids": [
+      "F004",
+      "F007",
+      "F009",
+      "F010",
+      "F013",
+      "F019",
+      "M001",
+      "M002",
+      "M003",
+      "M005",
+      "M013",
+      "M015",
+      "R002",
+      "R003",
+      "R004",
+      "R005",
+      "R007",
+      "R015",
+      "R018",
+      "S008",
+      "S010",
+      "S014"
+    ],
+    "blockers": [
+      "No authorized original deployed test-model configuration available locally.",
+      "The replacement model service hit the account usage limit after the F006 smoke.",
+      "User paused the goal; no further model/load execution started for this update."
+    ],
+    "worker_committed": false,
+    "bridge_helper_is_only_file_ipc": true
+  },
+  "other_checks": {
+    "definition_validation": {
+      "checks_passed": 682,
+      "source_references": 23,
+      "relative_links": 47,
+      "scope": "Definitions and links only; not product acceptance."
+    },
+    "unexecuted_script_syntax": "node --check passed for live-semantics, live-model and performance.",
+    "frontend_check": {
+      "command": "pnpm --dir SkyAsk check",
+      "exit_code": 1,
+      "status": "unavailable_before_check_start",
+      "reason": "Sparse checkout does not include the frontend package.json; frontend files were not modified."
+    }
+  },
+  "production_fixes": [
+    {
+      "file": "SkyAsk/server/controllers/localAgentController.js",
+      "case_id": "S011",
+      "before": "Errors with status/statusCode exposed arbitrary internal message text through SSE.",
+      "after": "Only fixed public error text is sent; plain, 503 and 422 random-canary regressions pass.",
+      "deployed": false
+    },
+    {
+      "file": "SkyAsk/server/services/localKnowledge.js",
+      "case_id": "R004",
+      "before": "The raw speed-doubling query omitted the formula from the first three retrieval results.",
+      "after": "Targeted query expansion retrieves both formula and fixed-parameter conditions; complete live answer remains unverified.",
+      "deployed": false
+    }
+  ],
+  "fixture_correction_not_product_defect": "T013 uses the same request intent with a complete message rather than triggering the short active-exercise reply guard.",
+  "runner_state": {
+    "file": "tools/run_cz005.cjs",
+    "inventory_cases": 47,
+    "new_files_integrated": false,
+    "next": "Integrate new adapters, repetitions, scopes and measured status after resumption; do not auto-run live/load files via a glob."
+  },
+  "resume_steps": [
+    "Pull latest changes and reclaim released file ownership.",
+    "Verify independent references/qrels, model authorization/configuration and budget.",
+    "Complete actual semantic repetitions and agree performance SLOs.",
+    "Integrate and run the full suite with truthful scope/status/usage evidence.",
+    "Keep real MySQL, personal-writeback and deployment acceptance under CZ-007."
+  ],
+  "limitations": [
+    "Not a 100-case completion report; no coverage totals are added across snapshots.",
+    "The 72 complete isolated tests ran once; three partial retrieval checks do not complete semantic cases.",
+    "Performance measurements and one live smoke do not establish product SLO or original-model quality.",
+    "No deployment, real MySQL, real student data or real personal-writeback acceptance."
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "record_type": "actual_isolated_browser_capture",
+  "archived_at": "2026-11-17T10:43:13.309638+00:00",
+  "application_commit": "cc0ea93254f5609523b370ef1fc3996d94da3c61",
+  "scope": "synthetic_test_identity_and_bank_memory_repository_real_learning_router_browser_ui",
+  "model_calls": 0,
+  "real_database_used": false,
+  "production_data_used": false,
+  "source_script": "SkyAsk/scripts/verify-learning-coach.cjs",
+  "source_script_sha256": "3079316733d99bca681baf3bff6c797fe4be5dc9c313dcee7402d347ac25bbb7",
+  "assets": [
+    {
+      "file": "plan-desktop.png",
+      "bytes": 74202,
+      "sha256": "894adf3e2a0020596add316564642e5e37503a557800b4380698ef21069ef94a"
+    },
+    {
+      "file": "plan-phone.png",
+      "bytes": 66939,
+      "sha256": "359da8c3203bf4dea91e46a543ff96714671980f339b23fcdc85fad7c7c71df0"
+    },
+    {
+      "file": "feedback-desktop.png",
+      "bytes": 32326,
+      "sha256": "5965fce110ac1b7f4e3b768d11a77a860203a697c5bf0cfb97a8f25b98bbd090"
+    },
+    {
+      "file": "feedback-phone.png",
+      "bytes": 26946,
+      "sha256": "1d7fdb1873fda289e14648b51502fe576c91b8c6f4bea9e9c53630bfa24c46ab"
+    },
+    {
+      "file": "ui-report.json",
+      "bytes": 417,
+      "sha256": "88d2a49511438e1c5c6a301dbe88eb28d83995229ba44fc8039dd368e957f481"
+    }
+  ],
+  "visual_review": "Four screenshots inspected; fixture names and dates are synthetic, not actual learner achievements. Tall plan region captures include the fixed navigation; retain as raw evidence, not polished video frames.",
+  "limitations": [
+    "Not real model or production database acceptance.",
+    "No chat RAG or parameter correction verified in this browser run.",
+    "No video recorded or published."
+  ],
+  "additional_source_sha256": {
+    "SkyAsk/src/components/LearningCoachPanel.tsx": "dd7df52fe3a6974958008d3e754fe0210cbe053f18116459c42bd12df8211914",
+    "SkyAsk/server/routes/learningCoach.js": "56cbb86268493c18628e54d17b4e39143b365fb9b566cf9cf10920319334f70b",
+    "SkyAsk/server/services/learningCoach.js": "9604ed32f7cf98044e287bd6d733eef07ce774fb1ea452ced938d189c61927a4",
+    "SkyAsk/server/tests/helpers/learning-coach-fixture.js": "33c27bdbc0017ed8d91cd7313f0638dbbe78a2545a35977ff76fe0ce9b90e0ef"
+  }
+}

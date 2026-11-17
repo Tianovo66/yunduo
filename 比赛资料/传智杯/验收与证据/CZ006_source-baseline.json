@@ -1,0 +1,31 @@
+{
+  "captured_at": "2026-10-30T22:46:07.3621985+08:00",
+  "task": "CZ-006",
+  "scope": "local implementation; isolated tests; not production deployment",
+  "files": [
+    {
+      "path": "SkyAsk/server/services/localAgent.js",
+      "sha256": "18B08B9FF5C2C61A7874840E88F5BD5207A5787E06CE0FA44A3633E5B1CAA688"
+    },
+    {
+      "path": "SkyAsk/server/services/localAgentGraph.js",
+      "sha256": "BE3D31AE91F4B7036598F2B924E0B555915FF2A17AC7B1BF9502D546C48AC40D"
+    },
+    {
+      "path": "SkyAsk/server/tests/local-agent-graph.test.js",
+      "sha256": "35A7E45F77F2AB4895145920AFA935DE4E48D889ABE283215BAE364776931A01"
+    },
+    {
+      "path": "SkyAsk/server/tests/local-agent-http.test.js",
+      "sha256": "747F80B81CFCD2C5AA6E1D1D91E076F85E3C2038FB07F93014983FC110B1B98A"
+    },
+    {
+      "path": "SkyAsk/server/package.json",
+      "sha256": "6E394AEE2B1E5D49BDE9BB02CB3F2FFBA129F9AB125D76DE767A91D490410719"
+    },
+    {
+      "path": "SkyAsk/server/pnpm-lock.yaml",
+      "sha256": "8E9ED869FC8F89E8D9EC6B5AA2D2BFA710B97A2B149A6172B15CA14B10F96ECB"
+    }
+  ]
+}

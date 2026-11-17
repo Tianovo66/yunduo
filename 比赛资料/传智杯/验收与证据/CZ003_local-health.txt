@@ -1,0 +1,5 @@
+Observed 2026-10-30 Asia/Shanghai; GET only; no login/model call.
+http://127.0.0.1:8080/api/health -> HTTP 200, status running
+http://127.0.0.1:5173/api/health -> HTTP 200, status running (Vite proxy)
+http://127.0.0.1:3456/api/health -> unavailable
+Health success does not verify DB/model/learning workflow.

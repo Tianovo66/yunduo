@@ -1,0 +1,497 @@
+$ node --test tests/local-agent.test.js tests/local-agent-graph.test.js tests/local-agent-http.test.js tests/knowledge-refresh.test.js tests/agent-context.test.js tests/direct-model.test.js tests/learning-coach.test.js tests/learning-coach-http.test.js tests/learning-coach-repository.test.js tests/learning-records.test.js tests/nuwa-practice-sync.test.js tests/native-chat-http.test.js tests/published-chat.test.js tests/security-auth.test.js tests/security-budgets.test.js tests/security-http.test.js
+TAP version 13
+# Subtest: history removes unrelated turns and repeated source footers, preserving the current input verbatim
+ok 1 - history removes unrelated turns and repeated source footers, preserving the current input verbatim
+  ---
+  duration_ms: 4.6235
+  type: 'test'
+  ...
+# Subtest: short follow-ups retain the recent turn, and source questions retain its document name
+ok 2 - short follow-ups retain the recent turn, and source questions retain its document name
+  ---
+  duration_ms: 1.0432
+  type: 'test'
+  ...
+# Subtest: budget fitting drops old complete turns without splitting a live tool exchange or current input
+ok 3 - budget fitting drops old complete turns without splitting a live tool exchange or current input
+  ---
+  duration_ms: 2.1282
+  type: 'test'
+  ...
+# Subtest: structured evidence and the latest turn remain intact; available output budget can be used
+ok 4 - structured evidence and the latest turn remain intact; available output budget can be used
+  ---
+  duration_ms: 3.2803
+  type: 'test'
+  ...
+# Subtest: structured trimming preserves the latest full exchange before an enriched current input
+ok 5 - structured trimming preserves the latest full exchange before an enriched current input
+  ---
+  duration_ms: 0.7292
+  type: 'test'
+  ...
+# Subtest: independent numeric evaluator handles power, units-free arithmetic and rejects code or nonfinite values
+ok 6 - independent numeric evaluator handles power, units-free arithmetic and rejects code or nonfinite values
+  ---
+  duration_ms: 6.0548
+  type: 'test'
+  ...
+# Subtest: direct model uses given Chat endpoint and strips private reasoning from results
+ok 7 - direct model uses given Chat endpoint and strips private reasoning from results
+  ---
+  duration_ms: 67.8826
+  type: 'test'
+  ...
+# Subtest: 402 and truncated results never become successful answers; usage remains accountable
+ok 8 - 402 and truncated results never become successful answers; usage remains accountable
+  ---
+  duration_ms: 2.7539
+  type: 'test'
+  ...
+# Subtest: malformed structured output receives one format repair and accounts for both calls
+ok 9 - malformed structured output receives one format repair and accounts for both calls
+  ---
+  duration_ms: 2.6173
+  type: 'test'
+  ...
+# Subtest: structured parsing accepts whole-object wrappers and rejects unsupported or still-invalid responses
+ok 10 - structured parsing accepts whole-object wrappers and rejects unsupported or still-invalid responses
+  ---
+  duration_ms: 5.282
+  type: 'test'
+  ...
+# Subtest: stage-specific models are explicit, inherit by default and never silently switch on failure
+ok 11 - stage-specific models are explicit, inherit by default and never silently switch on failure
+  ---
+  duration_ms: 6.3307
+  type: 'test'
+  ...
+# Subtest: refresh reuses unchanged files, serves the old complete index and swaps changes atomically
+ok 12 - refresh reuses unchanged files, serves the old complete index and swaps changes atomically
+  ---
+  duration_ms: 98.0776
+  type: 'test'
+  ...
+# Subtest: failed background refresh is observable and does not discard the last successful index
+ok 13 - failed background refresh is observable and does not discard the last successful index
+  ---
+  duration_ms: 20.9899
+  type: 'test'
+  ...
+# Subtest: real JWT chain rejects missing, revoked and shared service credentials
+ok 14 - real JWT chain rejects missing, revoked and shared service credentials
+  ---
+  duration_ms: 177.7561
+  type: 'test'
+  ...
+# Subtest: HTTP plan to feedback uses the authenticated owner, preserves raw answer and prevents identity injection
+ok 15 - HTTP plan to feedback uses the authenticated owner, preserves raw answer and prevents identity injection
+  ---
+  duration_ms: 424.6729
+  type: 'test'
+  ...
+# Subtest: repository SQL binds owner and values, evidence has no unscoped personal reads
+ok 16 - repository SQL binds owner and values, evidence has no unscoped personal reads
+  ---
+  duration_ms: 10.5331
+  type: 'test'
+  ...
+# Subtest: workflow attempts are persistent and denied at configured cap; schema is additive
+ok 17 - workflow attempts are persistent and denied at configured cap; schema is additive
+  ---
+  duration_ms: 2.0531
+  type: 'test'
+  ...
+# Subtest: evidence separates unknown assistance, changed questions, uncertain grading and sparse first answers
+ok 18 - evidence separates unknown assistance, changed questions, uncertain grading and sparse first answers
+  ---
+  duration_ms: 13.3625
+  type: 'test'
+  ...
+# Subtest: plan is bounded by real supply, time and subject, with persisted draft and explicit confirmation
+ok 19 - plan is bounded by real supply, time and subject, with persisted draft and explicit confirmation
+  ---
+  duration_ms: 12.0411
+  type: 'test'
+  ...
+# Subtest: retries reuse plan, task and first answer; hints and raw reasoning remain distinct
+ok 20 - retries reuse plan, task and first answer; hints and raw reasoning remain distinct
+  ---
+  duration_ms: 8.8257
+  type: 'test'
+  ...
+# Subtest: identity selectors and cross-account object access are rejected before mutation
+ok 21 - identity selectors and cross-account object access are rejected before mutation
+  ---
+  duration_ms: 3.2967
+  type: 'test'
+  ...
+# Subtest: expired and skipped tasks fail honestly, simultaneous submissions are idempotent
+ok 22 - expired and skipped tasks fail honestly, simultaneous submissions are idempotent
+  ---
+  duration_ms: 8.3586
+  type: 'test'
+  ...
+# Subtest: essay keyword rubric does not become definitive semantic evidence
+ok 23 - essay keyword rubric does not become definitive semantic evidence
+  ---
+  duration_ms: 3.6148
+  type: 'test'
+  ...
+# Subtest: unconfigured generation does not silently switch to bank or make network calls
+ok 24 - unconfigured generation does not silently switch to bank or make network calls
+  ---
+  duration_ms: 1.9243
+  type: 'test'
+  ...
+# Subtest: budget constraints and request errors never produce fabricated successful plans
+ok 25 - budget constraints and request errors never produce fabricated successful plans
+  ---
+  duration_ms: 2.9982
+  type: 'test'
+  ...
+# Subtest: exam deadlines, linked replans and version history preserve original decisions
+ok 26 - exam deadlines, linked replans and version history preserve original decisions
+  ---
+  duration_ms: 4.6892
+  type: 'test'
+  ...
+# Subtest: a failed atomic save rolls back record and task; retry preserves the first answer
+ok 27 - a failed atomic save rolls back record and task; retry preserves the first answer
+  ---
+  duration_ms: 5.7907
+  type: 'test'
+  ...
+# Subtest: an expired session is replaced while its original question snapshot is retained
+ok 28 - an expired session is replaced while its original question snapshot is retained
+  ---
+  duration_ms: 5.3926
+  type: 'test'
+  ...
+# Subtest: trusted login is forwarded only to pinned plugin, never model supplied identity
+ok 29 - trusted login is forwarded only to pinned plugin, never model supplied identity
+  ---
+  duration_ms: 61.0004
+  type: 'test'
+  ...
+# Subtest: two simultaneous callers never share authorization or private results
+ok 30 - two simultaneous callers never share authorization or private results
+  ---
+  duration_ms: 1.9361
+  type: 'test'
+  ...
+# Subtest: reports reject demo substitution, report true empty data and do not invent mastery
+ok 31 - reports reject demo substitution, report true empty data and do not invent mastery
+  ---
+  duration_ms: 4.1312
+  type: 'test'
+  ...
+# Subtest: framework executes grounded generation → raw answer → saved evidence without model regrading
+ok 32 - framework executes grounded generation → raw answer → saved evidence without model regrading
+  ---
+  duration_ms: 215.2459
+  type: 'test'
+  ...
+# Subtest: five planning rounds remain bounded and release the session on exhaustion
+ok 33 - five planning rounds remain bounded and release the session on exhaustion
+  ---
+  duration_ms: 75.6795
+  type: 'test'
+  ...
+# Subtest: failed practice write is not retried by the framework or converted to success
+ok 34 - failed practice write is not retried by the framework or converted to success
+  ---
+  duration_ms: 21.1165
+  type: 'test'
+  ...
+# Subtest: oversized tool batches and unknown tools fail before business side effects
+ok 35 - oversized tool batches and unknown tools fail before business side effects
+  ---
+  duration_ms: 28.1687
+  type: 'test'
+  ...
+# Subtest: cancel during an in-flight business operation waits for settlement before releasing lease
+ok 36 - cancel during an in-flight business operation waits for settlement before releasing lease
+  ---
+  duration_ms: 17.5931
+  type: 'test'
+  ...
+# Subtest: already cancelled request never calls model or tools and still releases acquired lease
+ok 37 - already cancelled request never calls model or tools and still releases acquired lease
+  ---
+  duration_ms: 10.6716
+  type: 'test'
+  ...
+# Subtest: concurrent graph invocations keep source evidence and answers separate
+ok 38 - concurrent graph invocations keep source evidence and answers separate
+  ---
+  duration_ms: 25.0551
+  type: 'test'
+  ...
+# Subtest: host tracing flags fail closed before cloud uploads; local observer failures do not fail an answer
+ok 39 - host tracing flags fail closed before cloud uploads; local observer failures do not fail an answer
+  ---
+  duration_ms: 13.1793
+  type: 'test'
+  ...
+# Subtest: JWT → LangGraph → existing SSE contract keeps users isolated and authorization failures explicit
+ok 40 - JWT → LangGraph → existing SSE contract keeps users isolated and authorization failures explicit
+  ---
+  duration_ms: 2746.4512
+  type: 'test'
+  ...
+# Subtest: Markdown retrieval uses actual content and subject filters; excludes symlink escapes
+ok 41 - Markdown retrieval uses actual content and subject filters; excludes symlink escapes
+  ---
+  duration_ms: 95.2668
+  type: 'test'
+  ...
+# Subtest: a named abbreviation outranks unrelated generic principles
+ok 42 - a named abbreviation outranks unrelated generic principles
+  ---
+  duration_ms: 19.6427
+  type: 'test'
+  ...
+# Subtest: personal records denied without consent; model cannot pass userId
+ok 43 - personal records denied without consent; model cannot pass userId
+  ---
+  duration_ms: 119.6632
+  type: 'test'
+  ...
+# Subtest: practice submission preserves raw student answer and hides token and reference before answer
+ok 44 - practice submission preserves raw student answer and hides token and reference before answer
+  ---
+  duration_ms: 56.6659
+  type: 'test'
+  ...
+# Subtest: invented source quote is rejected rather than shown as knowledge conclusion
+ok 45 - invented source quote is rejected rather than shown as knowledge conclusion
+  ---
+  duration_ms: 20.0678
+  type: 'test'
+  ...
+# Subtest: knowledge search expands an empty model-selected subject to actual mounted sources
+ok 46 - knowledge search expands an empty model-selected subject to actual mounted sources
+  ---
+  duration_ms: 24.1976
+  type: 'test'
+  ...
+# Subtest: explicit answer to an active question is deterministically graded without a model reply
+ok 47 - explicit answer to an active question is deterministically graded without a model reply
+  ---
+  duration_ms: 13.706
+  type: 'test'
+  ...
+# Subtest: generated exercise → first answer → sync → new evidence; repeat sync remains idempotent
+ok 48 - generated exercise → first answer → sync → new evidence; repeat sync remains idempotent
+  ---
+  duration_ms: 74.253
+  type: 'test'
+  ...
+# Subtest: model generation failure leaves no fake exercise or personal record
+ok 49 - model generation failure leaves no fake exercise or personal record
+  ---
+  duration_ms: 1.2486
+  type: 'test'
+  ...
+# Subtest: clear concept explanation uses one grounded generation and still verifies the real quote
+ok 50 - clear concept explanation uses one grounded generation and still verifies the real quote
+  ---
+  duration_ms: 11.8006
+  type: 'test'
+  ...
+# Subtest: website JWT → native published Agent → website SSE keeps accounts isolated without iframe or student platform login
+ok 51 - website JWT → native published Agent → website SSE keeps accounts isolated without iframe or student platform login
+  ---
+  duration_ms: 418.6754
+  type: 'test'
+  ...
+# Subtest: Nuwa practice verifier accepts only the fixed loopback signed-status service
+ok 52 - Nuwa practice verifier accepts only the fixed loopback signed-status service
+  ---
+  duration_ms: 70.7498
+  type: 'test'
+  ...
+# Subtest: maintenance prevents remote calls and grant creation
+ok 53 - maintenance prevents remote calls and grant creation
+  ---
+  duration_ms: 5.7059
+  type: 'test'
+  ...
+# Subtest: initial client and binding errors have safe public messages, no invalid release
+ok 54 - initial client and binding errors have safe public messages, no invalid release
+  ---
+  duration_ms: 1.8955
+  type: 'test'
+  ...
+# Subtest: speed selects its own key
+ok 55 - speed selects its own key
+  ---
+  duration_ms: 1.4328
+  type: 'test'
+  ...
+# Subtest: website own identity, separate threads and scopes; codes never enter message or saved mapping
+ok 56 - website own identity, separate threads and scopes; codes never enter message or saved mapping
+  ---
+  duration_ms: 8.2505
+  type: 'test'
+  ...
+# Subtest: no student consent means no grant; provider failure still revokes and releases
+ok 57 - no student consent means no grant; provider failure still revokes and releases
+  ---
+  duration_ms: 2.6417
+  type: 'test'
+  ...
+# Subtest: forged logout tokens never insert arbitrary revocation records
+ok 58 - forged logout tokens never insert arbitrary revocation records
+  ---
+  duration_ms: 10.1691
+  type: 'test'
+  ...
+# Subtest: logout DB failure is not reported as success
+ok 59 - logout DB failure is not reported as success
+  ---
+  duration_ms: 4.3923
+  type: 'test'
+  ...
+# Subtest: parallel refresh replay yields at most one successful rotation
+ok 60 - parallel refresh replay yields at most one successful rotation
+  ---
+  duration_ms: 10.274
+  type: 'test'
+  ...
+# Subtest: repeated password changes invalidate all previous tokens and retain iat on new ones
+ok 61 - repeated password changes invalidate all previous tokens and retain iat on new ones
+  ---
+  duration_ms: 23.8598
+  type: 'test'
+  ...
+# Subtest: access validation rejects missing claims, refresh tokens and service bypass
+ok 62 - access validation rejects missing claims, refresh tokens and service bypass
+  ---
+  duration_ms: 1.9359
+  type: 'test'
+  ...
+# Subtest: shared service token cannot pick a student, JWT caller keeps authenticated identity
+ok 63 - shared service token cannot pick a student, JWT caller keeps authenticated identity
+  ---
+  duration_ms: 4.0926
+  type: 'test'
+  ...
+# Subtest: browser CSRF gate rejects untrusted origins and allows authorized native transport
+ok 64 - browser CSRF gate rejects untrusted origins and allows authorized native transport
+  ---
+  duration_ms: 3.6626
+  type: 'test'
+  ...
+# Subtest: password update rolls back when session revocation is unavailable
+ok 65 - password update rolls back when session revocation is unavailable
+  ---
+  duration_ms: 11.1426
+  type: 'test'
+  ...
+# Subtest: token pre-reservation cannot be raced across instances; failure rolls back admission
+ok 66 - token pre-reservation cannot be raced across instances; failure rolls back admission
+  ---
+  duration_ms: 33.9503
+  type: 'test'
+  ...
+# Subtest: success charges provider total, settles once, persists across instance restart
+ok 67 - success charges provider total, settles once, persists across instance restart
+  ---
+  duration_ms: 1.0251
+  type: 'test'
+  ...
+# Subtest: failure refunds personal budget; network attempts remain bounded
+ok 68 - failure refunds personal budget; network attempts remain bounded
+  ---
+  duration_ms: 3.8044
+  type: 'test'
+  ...
+# Subtest: missing usage conservatively charges reservation, never pretends actual
+ok 69 - missing usage conservatively charges reservation, never pretends actual
+  ---
+  duration_ms: 1.2756
+  type: 'test'
+  ...
+# Subtest: one active request per user and a global concurrency ceiling
+ok 70 - one active request per user and a global concurrency ceiling
+  ---
+  duration_ms: 5.497
+  type: 'test'
+  ...
+# Subtest: Beijing midnight resets new admissions and refunds original day only
+ok 71 - Beijing midnight resets new admissions and refunds original day only
+  ---
+  duration_ms: 2.3059
+  type: 'test'
+  ...
+# Subtest: registration cap survives new instances and IP rotation hits global cap
+ok 72 - registration cap survives new instances and IP rotation hits global cap
+  ---
+  duration_ms: 2.4608
+  type: 'test'
+  ...
+# Subtest: IPv6 privacy rotation and mapped IPv4 do not create new budget identities
+ok 73 - IPv6 privacy rotation and mapped IPv4 do not create new budget identities
+  ---
+  duration_ms: 2.0544
+  type: 'test'
+  ...
+# Subtest: request preparation bounds context and cannot authorize negative or fake provider usage
+ok 74 - request preparation bounds context and cannot authorize negative or fake provider usage
+  ---
+  duration_ms: 2.3876
+  type: 'test'
+  ...
+# Subtest: registration validates types, username alphabet and strong new passwords
+ok 75 - registration validates types, username alphabet and strong new passwords
+  ---
+  duration_ms: 190.4151
+  type: 'test'
+  ...
+# Subtest: legacy passwords still pass login validation; strengthened new password required
+ok 76 - legacy passwords still pass login validation; strengthened new password required
+  ---
+  duration_ms: 31.543
+  type: 'test'
+  ...
+# Subtest: API aliases cannot escape origin checks, unsupported origin gets 403
+ok 77 - API aliases cannot escape origin checks, unsupported origin gets 403
+  ---
+  duration_ms: 25.0116
+  type: 'test'
+  ...
+# Subtest: shared service credential never grants user or admin API access
+ok 78 - shared service credential never grants user or admin API access
+  ---
+  duration_ms: 23.0244
+  type: 'test'
+  ...
+# Subtest: production security headers and API no-store are present
+ok 79 - production security headers and API no-store are present
+  ---
+  duration_ms: 5.5937
+  type: 'test'
+  ...
+# Subtest: oversized JSON and malformed JSON return client errors without a stack trace
+ok 80 - oversized JSON and malformed JSON return client errors without a stack trace
+  ---
+  duration_ms: 36.0022
+  type: 'test'
+  ...
+# Subtest: uploads reject MIME mismatch, SVG and oversized dimensions; valid PNG reaches controller
+ok 81 - uploads reject MIME mismatch, SVG and oversized dimensions; valid PNG reaches controller
+  ---
+  duration_ms: 75.0866
+  type: 'test'
+  ...
+1..81
+# tests 81
+# suites 0
+# pass 81
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 5315.0419

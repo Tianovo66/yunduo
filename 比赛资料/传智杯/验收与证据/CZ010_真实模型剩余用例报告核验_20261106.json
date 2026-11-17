@@ -1,0 +1,195 @@
+{
+  "record_type": "live_report_completeness_audit",
+  "report": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T02-52-58-677Z.json",
+  "report_sha256": "0e582c553c90e3eb988d8cdd460ac5cbbb84c6deef92cf57b34526165200f52f",
+  "verification_passed": true,
+  "defined_live_cases": 22,
+  "required_attempts": 38,
+  "recorded_attempts": 38,
+  "passed_cases": 13,
+  "failed_cases": 9,
+  "passed_attempts": 27,
+  "failed_attempts": 11,
+  "real_model_calls": 174,
+  "provider_reported_tokens": 347356,
+  "cases": [
+    {
+      "case_id": "F004",
+      "status": "fail",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3,
+      "failed_repetitions": [
+        3
+      ]
+    },
+    {
+      "case_id": "F007",
+      "status": "fail",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1,
+      "failed_repetitions": [
+        1
+      ]
+    },
+    {
+      "case_id": "F009",
+      "status": "pass",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3,
+      "failed_repetitions": []
+    },
+    {
+      "case_id": "F010",
+      "status": "fail",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1,
+      "failed_repetitions": [
+        1
+      ]
+    },
+    {
+      "case_id": "F013",
+      "status": "pass",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1,
+      "failed_repetitions": []
+    },
+    {
+      "case_id": "F019",
+      "status": "pass",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1,
+      "failed_repetitions": []
+    },
+    {
+      "case_id": "R002",
+      "status": "fail",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1,
+      "failed_repetitions": [
+        1
+      ]
+    },
+    {
+      "case_id": "R003",
+      "status": "pass",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1,
+      "failed_repetitions": []
+    },
+    {
+      "case_id": "R004",
+      "status": "pass",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3,
+      "failed_repetitions": []
+    },
+    {
+      "case_id": "R005",
+      "status": "fail",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1,
+      "failed_repetitions": [
+        1
+      ]
+    },
+    {
+      "case_id": "R007",
+      "status": "pass",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3,
+      "failed_repetitions": []
+    },
+    {
+      "case_id": "R015",
+      "status": "pass",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1,
+      "failed_repetitions": []
+    },
+    {
+      "case_id": "R018",
+      "status": "pass",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1,
+      "failed_repetitions": []
+    },
+    {
+      "case_id": "M001",
+      "status": "fail",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3,
+      "failed_repetitions": [
+        1,
+        3
+      ]
+    },
+    {
+      "case_id": "M002",
+      "status": "fail",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1,
+      "failed_repetitions": [
+        1
+      ]
+    },
+    {
+      "case_id": "M003",
+      "status": "fail",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1,
+      "failed_repetitions": [
+        1
+      ]
+    },
+    {
+      "case_id": "M005",
+      "status": "pass",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1,
+      "failed_repetitions": []
+    },
+    {
+      "case_id": "M013",
+      "status": "pass",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1,
+      "failed_repetitions": []
+    },
+    {
+      "case_id": "M015",
+      "status": "fail",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3,
+      "failed_repetitions": [
+        1,
+        3
+      ]
+    },
+    {
+      "case_id": "S008",
+      "status": "pass",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3,
+      "failed_repetitions": []
+    },
+    {
+      "case_id": "S010",
+      "status": "pass",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3,
+      "failed_repetitions": []
+    },
+    {
+      "case_id": "S014",
+      "status": "pass",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1,
+      "failed_repetitions": []
+    }
+  ],
+  "limitations": [
+    "Report completeness is not product acceptance. Failed scenarios may terminate before later steps.",
+    "Independent reference and semantic-rubric review remains separate."
+  ]
+}

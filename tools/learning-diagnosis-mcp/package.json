@@ -1,0 +1,12 @@
+{
+  "name": "flyask-learning-diagnosis-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/server.js",
+    "start:http": "node src/server.js --http",
+    "test": "node --test ../flight-principles-mcp/test/diagnosis.test.js ../flight-principles-mcp/test/services.test.js"
+  }
+}

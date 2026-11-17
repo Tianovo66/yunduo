@@ -1,0 +1,160 @@
+{
+  "record_type": "performance_report_verification",
+  "verified_at": "2026-11-06T09:25:17.471Z",
+  "inputs": [
+    {
+      "path": "比赛资料/传智杯/验收与证据/CZ005_performance_2026-11-06T09-18-20-939Z.json",
+      "sha256": "ddf09eee67b7ffd07aef3296cf660c1d12db12320abd8740e14d4b481bc16770"
+    },
+    {
+      "path": "比赛资料/传智杯/验收与证据/CZ005_performance_gate_2026-11-06T09-18-20-939Z.json",
+      "sha256": "078942d0eab8d6e814c66b8970299d2cdb5ad1df740e1c5e00000903a7b455f0"
+    }
+  ],
+  "checks": {
+    "cases": 5,
+    "required_attempts": 9,
+    "recorded_attempts": 9,
+    "measured_attempts": 9,
+    "raw_requests_reconciled": 580,
+    "scripted_model_calls": 580,
+    "summary_quantiles_and_windows_match": true,
+    "frozen_gate_and_current_sources_match": true,
+    "recorded_infrastructure_errors": 0,
+    "product_performance_passed": 0
+  },
+  "measurements": [
+    {
+      "case_id": "P001",
+      "repetition": 1,
+      "sent_requests": 34,
+      "successful_p50_ms": 32.27669999999944,
+      "successful_p95_ms": 41.99470000000019,
+      "error_rate": 0,
+      "elapsed_ms": 964.1782000000003,
+      "product_acceptance": "blocked_no_frozen_product_slo"
+    },
+    {
+      "case_id": "P002",
+      "repetition": 1,
+      "sent_requests": 50,
+      "successful_p50_ms": 52.14859999999953,
+      "successful_p95_ms": 96.26509999999962,
+      "error_rate": 0,
+      "elapsed_ms": 4190.2701,
+      "product_acceptance": "blocked_no_frozen_product_slo"
+    },
+    {
+      "case_id": "P002",
+      "repetition": 2,
+      "sent_requests": 50,
+      "successful_p50_ms": 47.48499999999967,
+      "successful_p95_ms": 79.33500000000004,
+      "error_rate": 0,
+      "elapsed_ms": 3656.7081,
+      "product_acceptance": "blocked_no_frozen_product_slo"
+    },
+    {
+      "case_id": "P002",
+      "repetition": 3,
+      "sent_requests": 50,
+      "successful_p50_ms": 54.59140000000025,
+      "successful_p95_ms": 88.50800000000072,
+      "error_rate": 0,
+      "elapsed_ms": 3759.2623999999996,
+      "product_acceptance": "blocked_no_frozen_product_slo"
+    },
+    {
+      "case_id": "P003",
+      "repetition": 1,
+      "sent_requests": 50,
+      "successful_p50_ms": 132.14869999999974,
+      "successful_p95_ms": 2368.7286999999997,
+      "error_rate": 0,
+      "elapsed_ms": 3574.0431999999996,
+      "product_acceptance": "blocked_no_frozen_product_slo"
+    },
+    {
+      "case_id": "P004",
+      "repetition": 1,
+      "sent_requests": 20,
+      "successful_p50_ms": 298.6421,
+      "successful_p95_ms": 2656.1497,
+      "error_rate": 0,
+      "elapsed_ms": 2998.8745,
+      "product_acceptance": "blocked_no_frozen_product_slo"
+    },
+    {
+      "case_id": "P004",
+      "repetition": 2,
+      "sent_requests": 20,
+      "successful_p50_ms": 266.7501000000002,
+      "successful_p95_ms": 2475.8468999999996,
+      "error_rate": 0,
+      "elapsed_ms": 2789.3705999999993,
+      "product_acceptance": "blocked_no_frozen_product_slo"
+    },
+    {
+      "case_id": "P004",
+      "repetition": 3,
+      "sent_requests": 20,
+      "successful_p50_ms": 253.9985000000006,
+      "successful_p95_ms": 2423.3043,
+      "error_rate": 0,
+      "elapsed_ms": 2725.8922000000002,
+      "product_acceptance": "blocked_no_frozen_product_slo"
+    },
+    {
+      "case_id": "P005",
+      "repetition": 1,
+      "sent_requests": 286,
+      "successful_p50_ms": 36.570000000006985,
+      "successful_p95_ms": 50.6862000000001,
+      "error_rate": 0,
+      "elapsed_ms": 300022.3894,
+      "product_acceptance": "blocked_no_frozen_product_slo",
+      "minimum_observed_idle_gap_ms": 999.6982999999891,
+      "actual_arrival_rate_rps": 0.9532621901050695,
+      "arrival_window_basis": "request start derived from completion timestamp minus recorded request duration",
+      "arrival_windows": [
+        {
+          "minute": 1,
+          "arrived_requests": 55,
+          "duration_ms": 60000,
+          "actual_arrival_rate_rps": 0.9166666666666666
+        },
+        {
+          "minute": 2,
+          "arrived_requests": 58,
+          "duration_ms": 60000,
+          "actual_arrival_rate_rps": 0.9666666666666667
+        },
+        {
+          "minute": 3,
+          "arrived_requests": 58,
+          "duration_ms": 60000,
+          "actual_arrival_rate_rps": 0.9666666666666667
+        },
+        {
+          "minute": 4,
+          "arrived_requests": 57,
+          "duration_ms": 60000,
+          "actual_arrival_rate_rps": 0.95
+        },
+        {
+          "minute": 5,
+          "arrived_requests": 58,
+          "duration_ms": 60022.389399999985,
+          "actual_arrival_rate_rps": 0.9663060831097139
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "No frozen product SLO: measured does not mean product performance passed.",
+    "Real loopback JWT/HTTP/controller/graph; model, repositories and budgets are isolated substitutes, not deployed infrastructure.",
+    "Client and server share a process: memory and CPU include fixture retention and client overhead.",
+    "Provider usage and billing cost are unknown/not applicable; synthetic reported tokens are not actual billing tokens.",
+    "Cold means the first authenticated request in a fresh fixture process, not a measured production process boot."
+  ]
+}

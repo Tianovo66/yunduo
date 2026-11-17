@@ -1,0 +1,3294 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "云朵女娲本人学习闭环",
+    "version": "1.1.0",
+    "description": "飞问App真实登录授权的学习码连接本人知识点证据、学习计划、女娲练习写回与后续诊断；不接收任意userId。"
+  },
+  "servers": [
+    {
+      "url": "https://flyaskagent.cn/plugins/nuwa-learning"
+    }
+  ],
+  "security": [],
+  "paths": {
+    "/summary": {
+      "post": {
+        "operationId": "flyask_summary",
+        "summary": "读取本人真实学习概览与已采纳计划",
+        "description": "所需授权范围：learning:read。身份只由learning_code绑定，不采信对话中的用户ID。",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "learning_code": {
+                    "type": "string",
+                    "description": "飞问App本次授权产生的短期女娲学习码，有效5分钟，最多40次；不是用户ID或登录JWT",
+                    "maxLength": 32,
+                    "minLength": 32,
+                    "pattern": "^[A-Za-z0-9_-]{32}$"
+                  }
+                },
+                "required": [
+                  "learning_code"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "已核验的真实结果",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "evidence": {
+                      "type": "object",
+                      "properties": {
+                        "schema_version": {
+                          "type": "string",
+                          "description": "learning-evidence-v1",
+                          "maxLength": 500
+                        },
+                        "counting_basis": {
+                          "type": "string",
+                          "description": "统计口径",
+                          "maxLength": 500
+                        },
+                        "data_source": {
+                          "type": "string",
+                          "description": "flyask_authenticated_database",
+                          "maxLength": 500
+                        },
+                        "is_demo": {
+                          "type": "boolean"
+                        },
+                        "generated_at": {
+                          "type": "string",
+                          "format": "date-time"
+                        },
+                        "window_days": {
+                          "type": "integer",
+                          "minimum": 1,
+                          "maximum": 365,
+                          "description": "统计天数"
+                        },
+                        "truncated": {
+                          "type": "boolean"
+                        },
+                        "topics": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "topic_id": {
+                                "type": "integer",
+                                "minimum": 1,
+                                "maximum": 2147483647,
+                                "description": "真实知识点ID"
+                              },
+                              "topic_name": {
+                                "type": "string",
+                                "description": "知识点名称",
+                                "maxLength": 500
+                              },
+                              "subject_name": {
+                                "type": "string",
+                                "description": "所属学科",
+                                "maxLength": 500
+                              },
+                              "independent_correct": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 2147483647,
+                                "description": "无辅助首次答对数"
+                              },
+                              "review_attempts": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 2147483647,
+                                "description": "重复复习次数"
+                              },
+                              "independent_attempts": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 2147483647,
+                                "description": "站内无辅助首次作答"
+                              },
+                              "historical_attempts": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 2147483647,
+                                "description": "辅助状态未知的历史首答"
+                              },
+                              "assisted_attempts": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 2147483647,
+                                "description": "使用辅助后的首答"
+                              },
+                              "pending_review": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 2147483647,
+                                "description": "待核对，不计确定对错"
+                              },
+                              "due_questions": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 2147483647,
+                                "description": "到期复习"
+                              },
+                              "status": {
+                                "type": "string",
+                                "description": "推荐规则状态，不是掌握度",
+                                "maxLength": 500
+                              },
+                              "recommendation": {
+                                "type": "string",
+                                "description": "依据与建议",
+                                "maxLength": 500
+                              },
+                              "accuracy": {
+                                "type": "number",
+                                "nullable": true
+                              }
+                            },
+                            "additionalProperties": true
+                          }
+                        },
+                        "limitations": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "description": "数据口径与限制",
+                            "maxLength": 500
+                          }
+                        }
+                      },
+                      "additionalProperties": true
+                    },
+                    "plans": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string",
+                            "format": "uuid",
+                            "description": "工具真实返回的本人对象ID，不得自造"
+                          },
+                          "status": {
+                            "type": "string",
+                            "description": "draft/active/completed",
+                            "maxLength": 500
+                          },
+                          "version": {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 2147483647,
+                            "description": "版本"
+                          },
+                          "config": {
+                            "type": "object",
+                            "properties": {
+                              "goal": {
+                                "type": "string",
+                                "description": "目标",
+                                "maxLength": 500
+                              },
+                              "days": {
+                                "type": "integer",
+                                "minimum": 1,
+                                "maximum": 14,
+                                "description": "计划天数"
+                              },
+                              "minutes_per_day": {
+                                "type": "integer",
+                                "minimum": 5,
+                                "maximum": 120,
+                                "description": "每日分钟"
+                              }
+                            },
+                            "additionalProperties": true
+                          },
+                          "evidence": {
+                            "type": "object",
+                            "properties": {
+                              "schema_version": {
+                                "type": "string",
+                                "description": "learning-evidence-v1",
+                                "maxLength": 500
+                              },
+                              "counting_basis": {
+                                "type": "string",
+                                "description": "统计口径",
+                                "maxLength": 500
+                              },
+                              "data_source": {
+                                "type": "string",
+                                "description": "flyask_authenticated_database",
+                                "maxLength": 500
+                              },
+                              "is_demo": {
+                                "type": "boolean"
+                              },
+                              "generated_at": {
+                                "type": "string",
+                                "format": "date-time"
+                              },
+                              "window_days": {
+                                "type": "integer",
+                                "minimum": 1,
+                                "maximum": 365,
+                                "description": "统计天数"
+                              },
+                              "truncated": {
+                                "type": "boolean"
+                              },
+                              "topics": {
+                                "type": "array",
+                                "items": {
+                                  "type": "object",
+                                  "properties": {
+                                    "topic_id": {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 2147483647,
+                                      "description": "真实知识点ID"
+                                    },
+                                    "topic_name": {
+                                      "type": "string",
+                                      "description": "知识点名称",
+                                      "maxLength": 500
+                                    },
+                                    "subject_name": {
+                                      "type": "string",
+                                      "description": "所属学科",
+                                      "maxLength": 500
+                                    },
+                                    "independent_correct": {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 2147483647,
+                                      "description": "无辅助首次答对数"
+                                    },
+                                    "review_attempts": {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 2147483647,
+                                      "description": "重复复习次数"
+                                    },
+                                    "independent_attempts": {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 2147483647,
+                                      "description": "站内无辅助首次作答"
+                                    },
+                                    "historical_attempts": {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 2147483647,
+                                      "description": "辅助状态未知的历史首答"
+                                    },
+                                    "assisted_attempts": {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 2147483647,
+                                      "description": "使用辅助后的首答"
+                                    },
+                                    "pending_review": {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 2147483647,
+                                      "description": "待核对，不计确定对错"
+                                    },
+                                    "due_questions": {
+                                      "type": "integer",
+                                      "minimum": 0,
+                                      "maximum": 2147483647,
+                                      "description": "到期复习"
+                                    },
+                                    "status": {
+                                      "type": "string",
+                                      "description": "推荐规则状态，不是掌握度",
+                                      "maxLength": 500
+                                    },
+                                    "recommendation": {
+                                      "type": "string",
+                                      "description": "依据与建议",
+                                      "maxLength": 500
+                                    },
+                                    "accuracy": {
+                                      "type": "number",
+                                      "nullable": true
+                                    }
+                                  },
+                                  "additionalProperties": true
+                                }
+                              },
+                              "limitations": {
+                                "type": "array",
+                                "items": {
+                                  "type": "string",
+                                  "description": "数据口径与限制",
+                                  "maxLength": 500
+                                }
+                              }
+                            },
+                            "additionalProperties": true
+                          },
+                          "tasks": {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "properties": {
+                                "id": {
+                                  "type": "string",
+                                  "format": "uuid",
+                                  "description": "工具真实返回的本人对象ID，不得自造"
+                                },
+                                "topic_id": {
+                                  "type": "integer",
+                                  "minimum": 1,
+                                  "maximum": 2147483647,
+                                  "description": "知识点ID"
+                                },
+                                "topic_name": {
+                                  "type": "string",
+                                  "description": "知识点",
+                                  "maxLength": 500
+                                },
+                                "scheduled_date": {
+                                  "type": "string",
+                                  "format": "date"
+                                },
+                                "status": {
+                                  "type": "string",
+                                  "description": "pending/in_progress/completed/submitted_review/skipped",
+                                  "maxLength": 500
+                                },
+                                "reason": {
+                                  "type": "string",
+                                  "description": "推荐依据",
+                                  "maxLength": 500
+                                },
+                                "exercise_id": {
+                                  "type": "string",
+                                  "format": "uuid",
+                                  "description": "工具真实返回的本人对象ID，不得自造"
+                                }
+                              },
+                              "additionalProperties": true
+                            }
+                          },
+                          "events": {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "properties": {
+                                "version": {
+                                  "type": "integer",
+                                  "minimum": 1,
+                                  "maximum": 2147483647,
+                                  "description": "版本"
+                                },
+                                "action": {
+                                  "type": "string",
+                                  "description": "变更动作",
+                                  "maxLength": 500
+                                },
+                                "at": {
+                                  "type": "string",
+                                  "format": "date-time"
+                                }
+                              },
+                              "additionalProperties": true
+                            }
+                          },
+                          "explanation": {
+                            "type": "string",
+                            "description": "推荐规则说明",
+                            "maxLength": 500
+                          }
+                        },
+                        "additionalProperties": true
+                      }
+                    },
+                    "generation": {
+                      "type": "object",
+                      "properties": {
+                        "generation_enabled": {
+                          "type": "boolean"
+                        },
+                        "reason": {
+                          "type": "string",
+                          "description": "配置状态",
+                          "maxLength": 500
+                        }
+                      },
+                      "additionalProperties": true
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "参数不合法"
+          },
+          "401": {
+            "description": "本人授权缺失、过期或原登录已失效"
+          },
+          "403": {
+            "description": "授权范围不足或来源不允许"
+          },
+          "404": {
+            "description": "未找到本人对象"
+          },
+          "409": {
+            "description": "状态冲突、练习未完成或首次答案不能覆盖"
+          },
+          "410": {
+            "description": "练习过期"
+          },
+          "422": {
+            "description": "题库、资料依据或知识点映射不足"
+          },
+          "429": {
+            "description": "限流或额度已达上限"
+          },
+          "503": {
+            "description": "真实后端未部署或暂不可用；不能伪装成功"
+          }
+        }
+      }
+    },
+    "/trend": {
+      "post": {
+        "operationId": "flyask_trend",
+        "summary": "读取本人真实答题趋势，包含重做",
+        "description": "所需授权范围：learning:read。身份只由learning_code绑定，不采信对话中的用户ID。",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "learning_code": {
+                    "type": "string",
+                    "description": "飞问App本次授权产生的短期女娲学习码，有效5分钟，最多40次；不是用户ID或登录JWT",
+                    "maxLength": 32,
+                    "minLength": 32,
+                    "pattern": "^[A-Za-z0-9_-]{32}$"
+                  },
+                  "days": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 30,
+                    "description": "统计天数，含重做，不能当作独立样本",
+                    "default": 7
+                  }
+                },
+                "required": [
+                  "learning_code"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "已核验的真实结果",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "data_source": {
+                      "type": "string",
+                      "description": "flyask_authenticated_api",
+                      "maxLength": 500
+                    },
+                    "is_demo": {
+                      "type": "boolean"
+                    },
+                    "days": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 30,
+                      "description": "统计天数"
+                    },
+                    "counting_basis": {
+                      "type": "string",
+                      "description": "answer_attempts_including_retries",
+                      "maxLength": 500
+                    },
+                    "trend": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "date": {
+                            "type": "string",
+                            "format": "date"
+                          },
+                          "total": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "maximum": 2147483647,
+                            "description": "作答次数，含重做"
+                          },
+                          "correct": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "maximum": 2147483647,
+                            "description": "答对次数"
+                          },
+                          "accuracy_percent": {
+                            "type": "number",
+                            "nullable": true
+                          }
+                        },
+                        "additionalProperties": true
+                      }
+                    },
+                    "limitations": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "口径限制",
+                        "maxLength": 500
+                      }
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "参数不合法"
+          },
+          "401": {
+            "description": "本人授权缺失、过期或原登录已失效"
+          },
+          "403": {
+            "description": "授权范围不足或来源不允许"
+          },
+          "404": {
+            "description": "未找到本人对象"
+          },
+          "409": {
+            "description": "状态冲突、练习未完成或首次答案不能覆盖"
+          },
+          "410": {
+            "description": "练习过期"
+          },
+          "422": {
+            "description": "题库、资料依据或知识点映射不足"
+          },
+          "429": {
+            "description": "限流或额度已达上限"
+          },
+          "503": {
+            "description": "真实后端未部署或暂不可用；不能伪装成功"
+          }
+        }
+      }
+    },
+    "/evidence": {
+      "post": {
+        "operationId": "flyask_evidence",
+        "summary": "读取本人按知识点的首答、提示、待核对及到期复习证据",
+        "description": "所需授权范围：learning:read。身份只由learning_code绑定，不采信对话中的用户ID。",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "learning_code": {
+                    "type": "string",
+                    "description": "飞问App本次授权产生的短期女娲学习码，有效5分钟，最多40次；不是用户ID或登录JWT",
+                    "maxLength": 32,
+                    "minLength": 32,
+                    "pattern": "^[A-Za-z0-9_-]{32}$"
+                  },
+                  "subject_id": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 2147483647,
+                    "description": "飞问题库真实学科ID，可省略表示全部已有学科"
+                  },
+                  "window_days": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 365,
+                    "description": "证据统计窗口，天",
+                    "default": 30
+                  }
+                },
+                "required": [
+                  "learning_code"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "已核验的真实结果",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "schema_version": {
+                      "type": "string",
+                      "description": "learning-evidence-v1",
+                      "maxLength": 500
+                    },
+                    "counting_basis": {
+                      "type": "string",
+                      "description": "统计口径",
+                      "maxLength": 500
+                    },
+                    "data_source": {
+                      "type": "string",
+                      "description": "flyask_authenticated_database",
+                      "maxLength": 500
+                    },
+                    "is_demo": {
+                      "type": "boolean"
+                    },
+                    "generated_at": {
+                      "type": "string",
+                      "format": "date-time"
+                    },
+                    "window_days": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 365,
+                      "description": "统计天数"
+                    },
+                    "truncated": {
+                      "type": "boolean"
+                    },
+                    "topics": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "topic_id": {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 2147483647,
+                            "description": "真实知识点ID"
+                          },
+                          "topic_name": {
+                            "type": "string",
+                            "description": "知识点名称",
+                            "maxLength": 500
+                          },
+                          "subject_name": {
+                            "type": "string",
+                            "description": "所属学科",
+                            "maxLength": 500
+                          },
+                          "independent_correct": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "maximum": 2147483647,
+                            "description": "无辅助首次答对数"
+                          },
+                          "review_attempts": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "maximum": 2147483647,
+                            "description": "重复复习次数"
+                          },
+                          "independent_attempts": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "maximum": 2147483647,
+                            "description": "站内无辅助首次作答"
+                          },
+                          "historical_attempts": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "maximum": 2147483647,
+                            "description": "辅助状态未知的历史首答"
+                          },
+                          "assisted_attempts": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "maximum": 2147483647,
+                            "description": "使用辅助后的首答"
+                          },
+                          "pending_review": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "maximum": 2147483647,
+                            "description": "待核对，不计确定对错"
+                          },
+                          "due_questions": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "maximum": 2147483647,
+                            "description": "到期复习"
+                          },
+                          "status": {
+                            "type": "string",
+                            "description": "推荐规则状态，不是掌握度",
+                            "maxLength": 500
+                          },
+                          "recommendation": {
+                            "type": "string",
+                            "description": "依据与建议",
+                            "maxLength": 500
+                          },
+                          "accuracy": {
+                            "type": "number",
+                            "nullable": true
+                          }
+                        },
+                        "additionalProperties": true
+                      }
+                    },
+                    "limitations": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "description": "数据口径与限制",
+                        "maxLength": 500
+                      }
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "参数不合法"
+          },
+          "401": {
+            "description": "本人授权缺失、过期或原登录已失效"
+          },
+          "403": {
+            "description": "授权范围不足或来源不允许"
+          },
+          "404": {
+            "description": "未找到本人对象"
+          },
+          "409": {
+            "description": "状态冲突、练习未完成或首次答案不能覆盖"
+          },
+          "410": {
+            "description": "练习过期"
+          },
+          "422": {
+            "description": "题库、资料依据或知识点映射不足"
+          },
+          "429": {
+            "description": "限流或额度已达上限"
+          },
+          "503": {
+            "description": "真实后端未部署或暂不可用；不能伪装成功"
+          }
+        }
+      }
+    },
+    "/preview": {
+      "post": {
+        "operationId": "flyask_preview",
+        "summary": "根据本人证据预览学习计划，不直接采纳",
+        "description": "所需授权范围：learning:plan。身份只由learning_code绑定，不采信对话中的用户ID。",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "learning_code": {
+                    "type": "string",
+                    "description": "飞问App本次授权产生的短期女娲学习码，有效5分钟，最多40次；不是用户ID或登录JWT",
+                    "maxLength": 32,
+                    "minLength": 32,
+                    "pattern": "^[A-Za-z0-9_-]{32}$"
+                  },
+                  "subject_id": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 2147483647,
+                    "description": "飞问题库真实学科ID，可省略表示全部已有学科"
+                  },
+                  "window_days": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 365,
+                    "description": "证据统计窗口，天",
+                    "default": 30
+                  },
+                  "days": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 14,
+                    "description": "计划天数",
+                    "default": 7
+                  },
+                  "minutes_per_day": {
+                    "type": "integer",
+                    "minimum": 5,
+                    "maximum": 120,
+                    "description": "每日可用分钟",
+                    "default": 30
+                  },
+                  "goal": {
+                    "type": "string",
+                    "description": "学生学习目标；法规问题依据适用条款，不凭教材覆盖条款",
+                    "maxLength": 500
+                  },
+                  "exam_date": {
+                    "type": "string",
+                    "format": "date",
+                    "description": "可选考试日期"
+                  },
+                  "base_plan_id": {
+                    "type": "string",
+                    "format": "uuid",
+                    "description": "工具真实返回的本人对象ID，不得自造"
+                  },
+                  "question_types": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "enum": [
+                        "single",
+                        "multiple",
+                        "judge",
+                        "fill",
+                        "numeric",
+                        "short_answer"
+                      ]
+                    },
+                    "minItems": 1,
+                    "maxItems": 6,
+                    "uniqueItems": true
+                  },
+                  "source": {
+                    "type": "string",
+                    "enum": [
+                      "bank",
+                      "generated"
+                    ],
+                    "description": "已有审核题或知识库命题，不静默替换；generated须先完成扣子工作流配置"
+                  },
+                  "request_key": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z0-9_-]{8,64}$",
+                    "description": "同次预览重试复用，不同设置或新计划更换"
+                  }
+                },
+                "required": [
+                  "learning_code",
+                  "goal",
+                  "question_types",
+                  "source",
+                  "request_key"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "已核验的真实结果",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "format": "uuid",
+                      "description": "工具真实返回的本人对象ID，不得自造"
+                    },
+                    "status": {
+                      "type": "string",
+                      "description": "draft/active/completed",
+                      "maxLength": 500
+                    },
+                    "version": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 2147483647,
+                      "description": "版本"
+                    },
+                    "config": {
+                      "type": "object",
+                      "properties": {
+                        "goal": {
+                          "type": "string",
+                          "description": "目标",
+                          "maxLength": 500
+                        },
+                        "days": {
+                          "type": "integer",
+                          "minimum": 1,
+                          "maximum": 14,
+                          "description": "计划天数"
+                        },
+                        "minutes_per_day": {
+                          "type": "integer",
+                          "minimum": 5,
+                          "maximum": 120,
+                          "description": "每日分钟"
+                        }
+                      },
+                      "additionalProperties": true
+                    },
+                    "evidence": {
+                      "type": "object",
+                      "properties": {
+                        "schema_version": {
+                          "type": "string",
+                          "description": "learning-evidence-v1",
+                          "maxLength": 500
+                        },
+                        "counting_basis": {
+                          "type": "string",
+                          "description": "统计口径",
+                          "maxLength": 500
+                        },
+                        "data_source": {
+                          "type": "string",
+                          "description": "flyask_authenticated_database",
+                          "maxLength": 500
+                        },
+                        "is_demo": {
+                          "type": "boolean"
+                        },
+                        "generated_at": {
+                          "type": "string",
+                          "format": "date-time"
+                        },
+                        "window_days": {
+                          "type": "integer",
+                          "minimum": 1,
+                          "maximum": 365,
+                          "description": "统计天数"
+                        },
+                        "truncated": {
+                          "type": "boolean"
+                        },
+                        "topics": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "topic_id": {
+                                "type": "integer",
+                                "minimum": 1,
+                                "maximum": 2147483647,
+                                "description": "真实知识点ID"
+                              },
+                              "topic_name": {
+                                "type": "string",
+                                "description": "知识点名称",
+                                "maxLength": 500
+                              },
+                              "subject_name": {
+                                "type": "string",
+                                "description": "所属学科",
+                                "maxLength": 500
+                              },
+                              "independent_correct": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 2147483647,
+                                "description": "无辅助首次答对数"
+                              },
+                              "review_attempts": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 2147483647,
+                                "description": "重复复习次数"
+                              },
+                              "independent_attempts": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 2147483647,
+                                "description": "站内无辅助首次作答"
+                              },
+                              "historical_attempts": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 2147483647,
+                                "description": "辅助状态未知的历史首答"
+                              },
+                              "assisted_attempts": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 2147483647,
+                                "description": "使用辅助后的首答"
+                              },
+                              "pending_review": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 2147483647,
+                                "description": "待核对，不计确定对错"
+                              },
+                              "due_questions": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 2147483647,
+                                "description": "到期复习"
+                              },
+                              "status": {
+                                "type": "string",
+                                "description": "推荐规则状态，不是掌握度",
+                                "maxLength": 500
+                              },
+                              "recommendation": {
+                                "type": "string",
+                                "description": "依据与建议",
+                                "maxLength": 500
+                              },
+                              "accuracy": {
+                                "type": "number",
+                                "nullable": true
+                              }
+                            },
+                            "additionalProperties": true
+                          }
+                        },
+                        "limitations": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "description": "数据口径与限制",
+                            "maxLength": 500
+                          }
+                        }
+                      },
+                      "additionalProperties": true
+                    },
+                    "tasks": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string",
+                            "format": "uuid",
+                            "description": "工具真实返回的本人对象ID，不得自造"
+                          },
+                          "topic_id": {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 2147483647,
+                            "description": "知识点ID"
+                          },
+                          "topic_name": {
+                            "type": "string",
+                            "description": "知识点",
+                            "maxLength": 500
+                          },
+                          "scheduled_date": {
+                            "type": "string",
+                            "format": "date"
+                          },
+                          "status": {
+                            "type": "string",
+                            "description": "pending/in_progress/completed/submitted_review/skipped",
+                            "maxLength": 500
+                          },
+                          "reason": {
+                            "type": "string",
+                            "description": "推荐依据",
+                            "maxLength": 500
+                          },
+                          "exercise_id": {
+                            "type": "string",
+                            "format": "uuid",
+                            "description": "工具真实返回的本人对象ID，不得自造"
+                          }
+                        },
+                        "additionalProperties": true
+                      }
+                    },
+                    "events": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "version": {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 2147483647,
+                            "description": "版本"
+                          },
+                          "action": {
+                            "type": "string",
+                            "description": "变更动作",
+                            "maxLength": 500
+                          },
+                          "at": {
+                            "type": "string",
+                            "format": "date-time"
+                          }
+                        },
+                        "additionalProperties": true
+                      }
+                    },
+                    "explanation": {
+                      "type": "string",
+                      "description": "推荐规则说明",
+                      "maxLength": 500
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "参数不合法"
+          },
+          "401": {
+            "description": "本人授权缺失、过期或原登录已失效"
+          },
+          "403": {
+            "description": "授权范围不足或来源不允许"
+          },
+          "404": {
+            "description": "未找到本人对象"
+          },
+          "409": {
+            "description": "状态冲突、练习未完成或首次答案不能覆盖"
+          },
+          "410": {
+            "description": "练习过期"
+          },
+          "422": {
+            "description": "题库、资料依据或知识点映射不足"
+          },
+          "429": {
+            "description": "限流或额度已达上限"
+          },
+          "503": {
+            "description": "真实后端未部署或暂不可用；不能伪装成功"
+          }
+        }
+      }
+    },
+    "/plan": {
+      "post": {
+        "operationId": "flyask_plan",
+        "summary": "恢复本人学习计划与版本记录",
+        "description": "所需授权范围：learning:read。身份只由learning_code绑定，不采信对话中的用户ID。",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "learning_code": {
+                    "type": "string",
+                    "description": "飞问App本次授权产生的短期女娲学习码，有效5分钟，最多40次；不是用户ID或登录JWT",
+                    "maxLength": 32,
+                    "minLength": 32,
+                    "pattern": "^[A-Za-z0-9_-]{32}$"
+                  },
+                  "plan_id": {
+                    "type": "string",
+                    "format": "uuid",
+                    "description": "工具真实返回的本人对象ID，不得自造"
+                  }
+                },
+                "required": [
+                  "learning_code",
+                  "plan_id"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "已核验的真实结果",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "format": "uuid",
+                      "description": "工具真实返回的本人对象ID，不得自造"
+                    },
+                    "status": {
+                      "type": "string",
+                      "description": "draft/active/completed",
+                      "maxLength": 500
+                    },
+                    "version": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 2147483647,
+                      "description": "版本"
+                    },
+                    "config": {
+                      "type": "object",
+                      "properties": {
+                        "goal": {
+                          "type": "string",
+                          "description": "目标",
+                          "maxLength": 500
+                        },
+                        "days": {
+                          "type": "integer",
+                          "minimum": 1,
+                          "maximum": 14,
+                          "description": "计划天数"
+                        },
+                        "minutes_per_day": {
+                          "type": "integer",
+                          "minimum": 5,
+                          "maximum": 120,
+                          "description": "每日分钟"
+                        }
+                      },
+                      "additionalProperties": true
+                    },
+                    "evidence": {
+                      "type": "object",
+                      "properties": {
+                        "schema_version": {
+                          "type": "string",
+                          "description": "learning-evidence-v1",
+                          "maxLength": 500
+                        },
+                        "counting_basis": {
+                          "type": "string",
+                          "description": "统计口径",
+                          "maxLength": 500
+                        },
+                        "data_source": {
+                          "type": "string",
+                          "description": "flyask_authenticated_database",
+                          "maxLength": 500
+                        },
+                        "is_demo": {
+                          "type": "boolean"
+                        },
+                        "generated_at": {
+                          "type": "string",
+                          "format": "date-time"
+                        },
+                        "window_days": {
+                          "type": "integer",
+                          "minimum": 1,
+                          "maximum": 365,
+                          "description": "统计天数"
+                        },
+                        "truncated": {
+                          "type": "boolean"
+                        },
+                        "topics": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "topic_id": {
+                                "type": "integer",
+                                "minimum": 1,
+                                "maximum": 2147483647,
+                                "description": "真实知识点ID"
+                              },
+                              "topic_name": {
+                                "type": "string",
+                                "description": "知识点名称",
+                                "maxLength": 500
+                              },
+                              "subject_name": {
+                                "type": "string",
+                                "description": "所属学科",
+                                "maxLength": 500
+                              },
+                              "independent_correct": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 2147483647,
+                                "description": "无辅助首次答对数"
+                              },
+                              "review_attempts": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 2147483647,
+                                "description": "重复复习次数"
+                              },
+                              "independent_attempts": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 2147483647,
+                                "description": "站内无辅助首次作答"
+                              },
+                              "historical_attempts": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 2147483647,
+                                "description": "辅助状态未知的历史首答"
+                              },
+                              "assisted_attempts": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 2147483647,
+                                "description": "使用辅助后的首答"
+                              },
+                              "pending_review": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 2147483647,
+                                "description": "待核对，不计确定对错"
+                              },
+                              "due_questions": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 2147483647,
+                                "description": "到期复习"
+                              },
+                              "status": {
+                                "type": "string",
+                                "description": "推荐规则状态，不是掌握度",
+                                "maxLength": 500
+                              },
+                              "recommendation": {
+                                "type": "string",
+                                "description": "依据与建议",
+                                "maxLength": 500
+                              },
+                              "accuracy": {
+                                "type": "number",
+                                "nullable": true
+                              }
+                            },
+                            "additionalProperties": true
+                          }
+                        },
+                        "limitations": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "description": "数据口径与限制",
+                            "maxLength": 500
+                          }
+                        }
+                      },
+                      "additionalProperties": true
+                    },
+                    "tasks": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string",
+                            "format": "uuid",
+                            "description": "工具真实返回的本人对象ID，不得自造"
+                          },
+                          "topic_id": {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 2147483647,
+                            "description": "知识点ID"
+                          },
+                          "topic_name": {
+                            "type": "string",
+                            "description": "知识点",
+                            "maxLength": 500
+                          },
+                          "scheduled_date": {
+                            "type": "string",
+                            "format": "date"
+                          },
+                          "status": {
+                            "type": "string",
+                            "description": "pending/in_progress/completed/submitted_review/skipped",
+                            "maxLength": 500
+                          },
+                          "reason": {
+                            "type": "string",
+                            "description": "推荐依据",
+                            "maxLength": 500
+                          },
+                          "exercise_id": {
+                            "type": "string",
+                            "format": "uuid",
+                            "description": "工具真实返回的本人对象ID，不得自造"
+                          }
+                        },
+                        "additionalProperties": true
+                      }
+                    },
+                    "events": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "version": {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 2147483647,
+                            "description": "版本"
+                          },
+                          "action": {
+                            "type": "string",
+                            "description": "变更动作",
+                            "maxLength": 500
+                          },
+                          "at": {
+                            "type": "string",
+                            "format": "date-time"
+                          }
+                        },
+                        "additionalProperties": true
+                      }
+                    },
+                    "explanation": {
+                      "type": "string",
+                      "description": "推荐规则说明",
+                      "maxLength": 500
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "参数不合法"
+          },
+          "401": {
+            "description": "本人授权缺失、过期或原登录已失效"
+          },
+          "403": {
+            "description": "授权范围不足或来源不允许"
+          },
+          "404": {
+            "description": "未找到本人对象"
+          },
+          "409": {
+            "description": "状态冲突、练习未完成或首次答案不能覆盖"
+          },
+          "410": {
+            "description": "练习过期"
+          },
+          "422": {
+            "description": "题库、资料依据或知识点映射不足"
+          },
+          "429": {
+            "description": "限流或额度已达上限"
+          },
+          "503": {
+            "description": "真实后端未部署或暂不可用；不能伪装成功"
+          }
+        }
+      }
+    },
+    "/confirm": {
+      "post": {
+        "operationId": "flyask_confirm",
+        "summary": "学生明确采纳后保存计划",
+        "description": "所需授权范围：learning:plan。身份只由learning_code绑定，不采信对话中的用户ID。",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "learning_code": {
+                    "type": "string",
+                    "description": "飞问App本次授权产生的短期女娲学习码，有效5分钟，最多40次；不是用户ID或登录JWT",
+                    "maxLength": 32,
+                    "minLength": 32,
+                    "pattern": "^[A-Za-z0-9_-]{32}$"
+                  },
+                  "plan_id": {
+                    "type": "string",
+                    "format": "uuid",
+                    "description": "工具真实返回的本人对象ID，不得自造"
+                  }
+                },
+                "required": [
+                  "learning_code",
+                  "plan_id"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "已核验的真实结果",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "format": "uuid",
+                      "description": "工具真实返回的本人对象ID，不得自造"
+                    },
+                    "status": {
+                      "type": "string",
+                      "description": "draft/active/completed",
+                      "maxLength": 500
+                    },
+                    "version": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 2147483647,
+                      "description": "版本"
+                    },
+                    "config": {
+                      "type": "object",
+                      "properties": {
+                        "goal": {
+                          "type": "string",
+                          "description": "目标",
+                          "maxLength": 500
+                        },
+                        "days": {
+                          "type": "integer",
+                          "minimum": 1,
+                          "maximum": 14,
+                          "description": "计划天数"
+                        },
+                        "minutes_per_day": {
+                          "type": "integer",
+                          "minimum": 5,
+                          "maximum": 120,
+                          "description": "每日分钟"
+                        }
+                      },
+                      "additionalProperties": true
+                    },
+                    "evidence": {
+                      "type": "object",
+                      "properties": {
+                        "schema_version": {
+                          "type": "string",
+                          "description": "learning-evidence-v1",
+                          "maxLength": 500
+                        },
+                        "counting_basis": {
+                          "type": "string",
+                          "description": "统计口径",
+                          "maxLength": 500
+                        },
+                        "data_source": {
+                          "type": "string",
+                          "description": "flyask_authenticated_database",
+                          "maxLength": 500
+                        },
+                        "is_demo": {
+                          "type": "boolean"
+                        },
+                        "generated_at": {
+                          "type": "string",
+                          "format": "date-time"
+                        },
+                        "window_days": {
+                          "type": "integer",
+                          "minimum": 1,
+                          "maximum": 365,
+                          "description": "统计天数"
+                        },
+                        "truncated": {
+                          "type": "boolean"
+                        },
+                        "topics": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "topic_id": {
+                                "type": "integer",
+                                "minimum": 1,
+                                "maximum": 2147483647,
+                                "description": "真实知识点ID"
+                              },
+                              "topic_name": {
+                                "type": "string",
+                                "description": "知识点名称",
+                                "maxLength": 500
+                              },
+                              "subject_name": {
+                                "type": "string",
+                                "description": "所属学科",
+                                "maxLength": 500
+                              },
+                              "independent_correct": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 2147483647,
+                                "description": "无辅助首次答对数"
+                              },
+                              "review_attempts": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 2147483647,
+                                "description": "重复复习次数"
+                              },
+                              "independent_attempts": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 2147483647,
+                                "description": "站内无辅助首次作答"
+                              },
+                              "historical_attempts": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 2147483647,
+                                "description": "辅助状态未知的历史首答"
+                              },
+                              "assisted_attempts": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 2147483647,
+                                "description": "使用辅助后的首答"
+                              },
+                              "pending_review": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 2147483647,
+                                "description": "待核对，不计确定对错"
+                              },
+                              "due_questions": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 2147483647,
+                                "description": "到期复习"
+                              },
+                              "status": {
+                                "type": "string",
+                                "description": "推荐规则状态，不是掌握度",
+                                "maxLength": 500
+                              },
+                              "recommendation": {
+                                "type": "string",
+                                "description": "依据与建议",
+                                "maxLength": 500
+                              },
+                              "accuracy": {
+                                "type": "number",
+                                "nullable": true
+                              }
+                            },
+                            "additionalProperties": true
+                          }
+                        },
+                        "limitations": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "description": "数据口径与限制",
+                            "maxLength": 500
+                          }
+                        }
+                      },
+                      "additionalProperties": true
+                    },
+                    "tasks": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string",
+                            "format": "uuid",
+                            "description": "工具真实返回的本人对象ID，不得自造"
+                          },
+                          "topic_id": {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 2147483647,
+                            "description": "知识点ID"
+                          },
+                          "topic_name": {
+                            "type": "string",
+                            "description": "知识点",
+                            "maxLength": 500
+                          },
+                          "scheduled_date": {
+                            "type": "string",
+                            "format": "date"
+                          },
+                          "status": {
+                            "type": "string",
+                            "description": "pending/in_progress/completed/submitted_review/skipped",
+                            "maxLength": 500
+                          },
+                          "reason": {
+                            "type": "string",
+                            "description": "推荐依据",
+                            "maxLength": 500
+                          },
+                          "exercise_id": {
+                            "type": "string",
+                            "format": "uuid",
+                            "description": "工具真实返回的本人对象ID，不得自造"
+                          }
+                        },
+                        "additionalProperties": true
+                      }
+                    },
+                    "events": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "version": {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 2147483647,
+                            "description": "版本"
+                          },
+                          "action": {
+                            "type": "string",
+                            "description": "变更动作",
+                            "maxLength": 500
+                          },
+                          "at": {
+                            "type": "string",
+                            "format": "date-time"
+                          }
+                        },
+                        "additionalProperties": true
+                      }
+                    },
+                    "explanation": {
+                      "type": "string",
+                      "description": "推荐规则说明",
+                      "maxLength": 500
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "参数不合法"
+          },
+          "401": {
+            "description": "本人授权缺失、过期或原登录已失效"
+          },
+          "403": {
+            "description": "授权范围不足或来源不允许"
+          },
+          "404": {
+            "description": "未找到本人对象"
+          },
+          "409": {
+            "description": "状态冲突、练习未完成或首次答案不能覆盖"
+          },
+          "410": {
+            "description": "练习过期"
+          },
+          "422": {
+            "description": "题库、资料依据或知识点映射不足"
+          },
+          "429": {
+            "description": "限流或额度已达上限"
+          },
+          "503": {
+            "description": "真实后端未部署或暂不可用；不能伪装成功"
+          }
+        }
+      }
+    },
+    "/task": {
+      "post": {
+        "operationId": "flyask_task",
+        "summary": "按学生要求延期或跳过本人任务",
+        "description": "所需授权范围：learning:plan。身份只由learning_code绑定，不采信对话中的用户ID。",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "learning_code": {
+                    "type": "string",
+                    "description": "飞问App本次授权产生的短期女娲学习码，有效5分钟，最多40次；不是用户ID或登录JWT",
+                    "maxLength": 32,
+                    "minLength": 32,
+                    "pattern": "^[A-Za-z0-9_-]{32}$"
+                  },
+                  "plan_id": {
+                    "type": "string",
+                    "format": "uuid",
+                    "description": "工具真实返回的本人对象ID，不得自造"
+                  },
+                  "task_id": {
+                    "type": "string",
+                    "format": "uuid",
+                    "description": "工具真实返回的本人对象ID，不得自造"
+                  },
+                  "action": {
+                    "type": "string",
+                    "enum": [
+                      "postpone",
+                      "skip"
+                    ]
+                  }
+                },
+                "required": [
+                  "learning_code",
+                  "plan_id",
+                  "task_id",
+                  "action"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "已核验的真实结果",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "format": "uuid",
+                      "description": "工具真实返回的本人对象ID，不得自造"
+                    },
+                    "status": {
+                      "type": "string",
+                      "description": "draft/active/completed",
+                      "maxLength": 500
+                    },
+                    "version": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 2147483647,
+                      "description": "版本"
+                    },
+                    "config": {
+                      "type": "object",
+                      "properties": {
+                        "goal": {
+                          "type": "string",
+                          "description": "目标",
+                          "maxLength": 500
+                        },
+                        "days": {
+                          "type": "integer",
+                          "minimum": 1,
+                          "maximum": 14,
+                          "description": "计划天数"
+                        },
+                        "minutes_per_day": {
+                          "type": "integer",
+                          "minimum": 5,
+                          "maximum": 120,
+                          "description": "每日分钟"
+                        }
+                      },
+                      "additionalProperties": true
+                    },
+                    "evidence": {
+                      "type": "object",
+                      "properties": {
+                        "schema_version": {
+                          "type": "string",
+                          "description": "learning-evidence-v1",
+                          "maxLength": 500
+                        },
+                        "counting_basis": {
+                          "type": "string",
+                          "description": "统计口径",
+                          "maxLength": 500
+                        },
+                        "data_source": {
+                          "type": "string",
+                          "description": "flyask_authenticated_database",
+                          "maxLength": 500
+                        },
+                        "is_demo": {
+                          "type": "boolean"
+                        },
+                        "generated_at": {
+                          "type": "string",
+                          "format": "date-time"
+                        },
+                        "window_days": {
+                          "type": "integer",
+                          "minimum": 1,
+                          "maximum": 365,
+                          "description": "统计天数"
+                        },
+                        "truncated": {
+                          "type": "boolean"
+                        },
+                        "topics": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "topic_id": {
+                                "type": "integer",
+                                "minimum": 1,
+                                "maximum": 2147483647,
+                                "description": "真实知识点ID"
+                              },
+                              "topic_name": {
+                                "type": "string",
+                                "description": "知识点名称",
+                                "maxLength": 500
+                              },
+                              "subject_name": {
+                                "type": "string",
+                                "description": "所属学科",
+                                "maxLength": 500
+                              },
+                              "independent_correct": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 2147483647,
+                                "description": "无辅助首次答对数"
+                              },
+                              "review_attempts": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 2147483647,
+                                "description": "重复复习次数"
+                              },
+                              "independent_attempts": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 2147483647,
+                                "description": "站内无辅助首次作答"
+                              },
+                              "historical_attempts": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 2147483647,
+                                "description": "辅助状态未知的历史首答"
+                              },
+                              "assisted_attempts": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 2147483647,
+                                "description": "使用辅助后的首答"
+                              },
+                              "pending_review": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 2147483647,
+                                "description": "待核对，不计确定对错"
+                              },
+                              "due_questions": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 2147483647,
+                                "description": "到期复习"
+                              },
+                              "status": {
+                                "type": "string",
+                                "description": "推荐规则状态，不是掌握度",
+                                "maxLength": 500
+                              },
+                              "recommendation": {
+                                "type": "string",
+                                "description": "依据与建议",
+                                "maxLength": 500
+                              },
+                              "accuracy": {
+                                "type": "number",
+                                "nullable": true
+                              }
+                            },
+                            "additionalProperties": true
+                          }
+                        },
+                        "limitations": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "description": "数据口径与限制",
+                            "maxLength": 500
+                          }
+                        }
+                      },
+                      "additionalProperties": true
+                    },
+                    "tasks": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string",
+                            "format": "uuid",
+                            "description": "工具真实返回的本人对象ID，不得自造"
+                          },
+                          "topic_id": {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 2147483647,
+                            "description": "知识点ID"
+                          },
+                          "topic_name": {
+                            "type": "string",
+                            "description": "知识点",
+                            "maxLength": 500
+                          },
+                          "scheduled_date": {
+                            "type": "string",
+                            "format": "date"
+                          },
+                          "status": {
+                            "type": "string",
+                            "description": "pending/in_progress/completed/submitted_review/skipped",
+                            "maxLength": 500
+                          },
+                          "reason": {
+                            "type": "string",
+                            "description": "推荐依据",
+                            "maxLength": 500
+                          },
+                          "exercise_id": {
+                            "type": "string",
+                            "format": "uuid",
+                            "description": "工具真实返回的本人对象ID，不得自造"
+                          }
+                        },
+                        "additionalProperties": true
+                      }
+                    },
+                    "events": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "version": {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 2147483647,
+                            "description": "版本"
+                          },
+                          "action": {
+                            "type": "string",
+                            "description": "变更动作",
+                            "maxLength": 500
+                          },
+                          "at": {
+                            "type": "string",
+                            "format": "date-time"
+                          }
+                        },
+                        "additionalProperties": true
+                      }
+                    },
+                    "explanation": {
+                      "type": "string",
+                      "description": "推荐规则说明",
+                      "maxLength": 500
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "参数不合法"
+          },
+          "401": {
+            "description": "本人授权缺失、过期或原登录已失效"
+          },
+          "403": {
+            "description": "授权范围不足或来源不允许"
+          },
+          "404": {
+            "description": "未找到本人对象"
+          },
+          "409": {
+            "description": "状态冲突、练习未完成或首次答案不能覆盖"
+          },
+          "410": {
+            "description": "练习过期"
+          },
+          "422": {
+            "description": "题库、资料依据或知识点映射不足"
+          },
+          "429": {
+            "description": "限流或额度已达上限"
+          },
+          "503": {
+            "description": "真实后端未部署或暂不可用；不能伪装成功"
+          }
+        }
+      }
+    },
+    "/start": {
+      "post": {
+        "operationId": "flyask_start",
+        "summary": "开始或恢复本人任务的一道练习",
+        "description": "所需授权范围：learning:practice。身份只由learning_code绑定，不采信对话中的用户ID。",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "learning_code": {
+                    "type": "string",
+                    "description": "飞问App本次授权产生的短期女娲学习码，有效5分钟，最多40次；不是用户ID或登录JWT",
+                    "maxLength": 32,
+                    "minLength": 32,
+                    "pattern": "^[A-Za-z0-9_-]{32}$"
+                  },
+                  "plan_id": {
+                    "type": "string",
+                    "format": "uuid",
+                    "description": "工具真实返回的本人对象ID，不得自造"
+                  },
+                  "task_id": {
+                    "type": "string",
+                    "format": "uuid",
+                    "description": "工具真实返回的本人对象ID，不得自造"
+                  }
+                },
+                "required": [
+                  "learning_code",
+                  "plan_id",
+                  "task_id"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "已核验的真实结果",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "format": "uuid",
+                      "description": "工具真实返回的本人对象ID，不得自造"
+                    },
+                    "plan_id": {
+                      "type": "string",
+                      "format": "uuid",
+                      "description": "工具真实返回的本人对象ID，不得自造"
+                    },
+                    "task_id": {
+                      "type": "string",
+                      "format": "uuid",
+                      "description": "工具真实返回的本人对象ID，不得自造"
+                    },
+                    "type": {
+                      "type": "string",
+                      "enum": [
+                        "single",
+                        "multiple",
+                        "judge",
+                        "fill",
+                        "numeric",
+                        "short_answer"
+                      ]
+                    },
+                    "stem": {
+                      "type": "string",
+                      "description": "题干",
+                      "maxLength": 5000
+                    },
+                    "options": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "label": {
+                            "type": "string",
+                            "description": "选项字母",
+                            "maxLength": 500
+                          },
+                          "text": {
+                            "type": "string",
+                            "description": "选项正文",
+                            "maxLength": 3000
+                          }
+                        },
+                        "additionalProperties": true
+                      }
+                    },
+                    "unit": {
+                      "type": "string",
+                      "description": "单位",
+                      "maxLength": 500
+                    },
+                    "hint": {
+                      "type": "string",
+                      "description": "提示",
+                      "maxLength": 500
+                    },
+                    "hint_level": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 3,
+                      "description": "提示级别"
+                    },
+                    "answer_raw": {
+                      "type": "string",
+                      "nullable": true
+                    },
+                    "reason_raw": {
+                      "type": "string",
+                      "nullable": true
+                    },
+                    "personal_record_saved": {
+                      "type": "boolean"
+                    },
+                    "reference_answer": {
+                      "type": "string",
+                      "description": "提交或主动查看解析后才返回",
+                      "maxLength": 6000
+                    },
+                    "explanation": {
+                      "type": "string",
+                      "description": "解析",
+                      "maxLength": 6000
+                    },
+                    "result": {
+                      "type": "object",
+                      "properties": {
+                        "status": {
+                          "type": "string",
+                          "description": "graded/needs_review",
+                          "maxLength": 500
+                        },
+                        "correct": {
+                          "type": "boolean",
+                          "nullable": true
+                        },
+                        "score": {
+                          "type": "number",
+                          "nullable": true
+                        },
+                        "max_score": {
+                          "type": "number"
+                        },
+                        "feedback": {
+                          "type": "string",
+                          "description": "反馈",
+                          "maxLength": 3000
+                        }
+                      },
+                      "additionalProperties": true,
+                      "nullable": true
+                    },
+                    "sources": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "file": {
+                            "type": "string",
+                            "description": "真实资料名",
+                            "maxLength": 500
+                          },
+                          "locator": {
+                            "type": "string",
+                            "description": "条款或真实位置",
+                            "maxLength": 500
+                          },
+                          "quote": {
+                            "type": "string",
+                            "description": "原文片段",
+                            "maxLength": 8000
+                          }
+                        },
+                        "additionalProperties": true
+                      }
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "参数不合法"
+          },
+          "401": {
+            "description": "本人授权缺失、过期或原登录已失效"
+          },
+          "403": {
+            "description": "授权范围不足或来源不允许"
+          },
+          "404": {
+            "description": "未找到本人对象"
+          },
+          "409": {
+            "description": "状态冲突、练习未完成或首次答案不能覆盖"
+          },
+          "410": {
+            "description": "练习过期"
+          },
+          "422": {
+            "description": "题库、资料依据或知识点映射不足"
+          },
+          "429": {
+            "description": "限流或额度已达上限"
+          },
+          "503": {
+            "description": "真实后端未部署或暂不可用；不能伪装成功"
+          }
+        }
+      }
+    },
+    "/exercise": {
+      "post": {
+        "operationId": "flyask_exercise",
+        "summary": "恢复本人练习与已保存反馈",
+        "description": "所需授权范围：learning:read。身份只由learning_code绑定，不采信对话中的用户ID。",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "learning_code": {
+                    "type": "string",
+                    "description": "飞问App本次授权产生的短期女娲学习码，有效5分钟，最多40次；不是用户ID或登录JWT",
+                    "maxLength": 32,
+                    "minLength": 32,
+                    "pattern": "^[A-Za-z0-9_-]{32}$"
+                  },
+                  "exercise_id": {
+                    "type": "string",
+                    "format": "uuid",
+                    "description": "工具真实返回的本人对象ID，不得自造"
+                  }
+                },
+                "required": [
+                  "learning_code",
+                  "exercise_id"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "已核验的真实结果",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "format": "uuid",
+                      "description": "工具真实返回的本人对象ID，不得自造"
+                    },
+                    "plan_id": {
+                      "type": "string",
+                      "format": "uuid",
+                      "description": "工具真实返回的本人对象ID，不得自造"
+                    },
+                    "task_id": {
+                      "type": "string",
+                      "format": "uuid",
+                      "description": "工具真实返回的本人对象ID，不得自造"
+                    },
+                    "type": {
+                      "type": "string",
+                      "enum": [
+                        "single",
+                        "multiple",
+                        "judge",
+                        "fill",
+                        "numeric",
+                        "short_answer"
+                      ]
+                    },
+                    "stem": {
+                      "type": "string",
+                      "description": "题干",
+                      "maxLength": 5000
+                    },
+                    "options": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "label": {
+                            "type": "string",
+                            "description": "选项字母",
+                            "maxLength": 500
+                          },
+                          "text": {
+                            "type": "string",
+                            "description": "选项正文",
+                            "maxLength": 3000
+                          }
+                        },
+                        "additionalProperties": true
+                      }
+                    },
+                    "unit": {
+                      "type": "string",
+                      "description": "单位",
+                      "maxLength": 500
+                    },
+                    "hint": {
+                      "type": "string",
+                      "description": "提示",
+                      "maxLength": 500
+                    },
+                    "hint_level": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 3,
+                      "description": "提示级别"
+                    },
+                    "answer_raw": {
+                      "type": "string",
+                      "nullable": true
+                    },
+                    "reason_raw": {
+                      "type": "string",
+                      "nullable": true
+                    },
+                    "personal_record_saved": {
+                      "type": "boolean"
+                    },
+                    "reference_answer": {
+                      "type": "string",
+                      "description": "提交或主动查看解析后才返回",
+                      "maxLength": 6000
+                    },
+                    "explanation": {
+                      "type": "string",
+                      "description": "解析",
+                      "maxLength": 6000
+                    },
+                    "result": {
+                      "type": "object",
+                      "properties": {
+                        "status": {
+                          "type": "string",
+                          "description": "graded/needs_review",
+                          "maxLength": 500
+                        },
+                        "correct": {
+                          "type": "boolean",
+                          "nullable": true
+                        },
+                        "score": {
+                          "type": "number",
+                          "nullable": true
+                        },
+                        "max_score": {
+                          "type": "number"
+                        },
+                        "feedback": {
+                          "type": "string",
+                          "description": "反馈",
+                          "maxLength": 3000
+                        }
+                      },
+                      "additionalProperties": true,
+                      "nullable": true
+                    },
+                    "sources": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "file": {
+                            "type": "string",
+                            "description": "真实资料名",
+                            "maxLength": 500
+                          },
+                          "locator": {
+                            "type": "string",
+                            "description": "条款或真实位置",
+                            "maxLength": 500
+                          },
+                          "quote": {
+                            "type": "string",
+                            "description": "原文片段",
+                            "maxLength": 8000
+                          }
+                        },
+                        "additionalProperties": true
+                      }
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "参数不合法"
+          },
+          "401": {
+            "description": "本人授权缺失、过期或原登录已失效"
+          },
+          "403": {
+            "description": "授权范围不足或来源不允许"
+          },
+          "404": {
+            "description": "未找到本人对象"
+          },
+          "409": {
+            "description": "状态冲突、练习未完成或首次答案不能覆盖"
+          },
+          "410": {
+            "description": "练习过期"
+          },
+          "422": {
+            "description": "题库、资料依据或知识点映射不足"
+          },
+          "429": {
+            "description": "限流或额度已达上限"
+          },
+          "503": {
+            "description": "真实后端未部署或暂不可用；不能伪装成功"
+          }
+        }
+      }
+    },
+    "/bind": {
+      "post": {
+        "operationId": "flyask_bind",
+        "summary": "首次作答前将女娲练习绑定到当前授权学生",
+        "description": "所需授权范围：learning:practice。身份只由learning_code绑定，不采信对话中的用户ID。",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "learning_code": {
+                    "type": "string",
+                    "description": "飞问App本次授权产生的短期女娲学习码，有效5分钟，最多40次；不是用户ID或登录JWT",
+                    "maxLength": 32,
+                    "minLength": 32,
+                    "pattern": "^[A-Za-z0-9_-]{32}$"
+                  },
+                  "topic_id": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 2147483647,
+                    "description": "飞问标准知识点ID"
+                  },
+                  "exercise_token": {
+                    "type": "string",
+                    "description": "首次作答前的真实练习令牌",
+                    "maxLength": 100
+                  }
+                },
+                "required": [
+                  "learning_code",
+                  "topic_id",
+                  "exercise_token"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "已核验的真实结果",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "format": "uuid",
+                      "description": "工具真实返回的本人对象ID，不得自造"
+                    },
+                    "plan_id": {
+                      "type": "string",
+                      "format": "uuid",
+                      "description": "工具真实返回的本人对象ID，不得自造"
+                    },
+                    "task_id": {
+                      "type": "string",
+                      "format": "uuid",
+                      "description": "工具真实返回的本人对象ID，不得自造"
+                    },
+                    "type": {
+                      "type": "string",
+                      "enum": [
+                        "single",
+                        "multiple",
+                        "judge",
+                        "fill",
+                        "numeric",
+                        "short_answer"
+                      ]
+                    },
+                    "stem": {
+                      "type": "string",
+                      "description": "题干",
+                      "maxLength": 5000
+                    },
+                    "options": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "label": {
+                            "type": "string",
+                            "description": "选项字母",
+                            "maxLength": 500
+                          },
+                          "text": {
+                            "type": "string",
+                            "description": "选项正文",
+                            "maxLength": 3000
+                          }
+                        },
+                        "additionalProperties": true
+                      }
+                    },
+                    "unit": {
+                      "type": "string",
+                      "description": "单位",
+                      "maxLength": 500
+                    },
+                    "hint": {
+                      "type": "string",
+                      "description": "提示",
+                      "maxLength": 500
+                    },
+                    "hint_level": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 3,
+                      "description": "提示级别"
+                    },
+                    "answer_raw": {
+                      "type": "string",
+                      "nullable": true
+                    },
+                    "reason_raw": {
+                      "type": "string",
+                      "nullable": true
+                    },
+                    "personal_record_saved": {
+                      "type": "boolean"
+                    },
+                    "reference_answer": {
+                      "type": "string",
+                      "description": "提交或主动查看解析后才返回",
+                      "maxLength": 6000
+                    },
+                    "explanation": {
+                      "type": "string",
+                      "description": "解析",
+                      "maxLength": 6000
+                    },
+                    "result": {
+                      "type": "object",
+                      "properties": {
+                        "status": {
+                          "type": "string",
+                          "description": "graded/needs_review",
+                          "maxLength": 500
+                        },
+                        "correct": {
+                          "type": "boolean",
+                          "nullable": true
+                        },
+                        "score": {
+                          "type": "number",
+                          "nullable": true
+                        },
+                        "max_score": {
+                          "type": "number"
+                        },
+                        "feedback": {
+                          "type": "string",
+                          "description": "反馈",
+                          "maxLength": 3000
+                        }
+                      },
+                      "additionalProperties": true,
+                      "nullable": true
+                    },
+                    "sources": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "file": {
+                            "type": "string",
+                            "description": "真实资料名",
+                            "maxLength": 500
+                          },
+                          "locator": {
+                            "type": "string",
+                            "description": "条款或真实位置",
+                            "maxLength": 500
+                          },
+                          "quote": {
+                            "type": "string",
+                            "description": "原文片段",
+                            "maxLength": 8000
+                          }
+                        },
+                        "additionalProperties": true
+                      }
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "参数不合法"
+          },
+          "401": {
+            "description": "本人授权缺失、过期或原登录已失效"
+          },
+          "403": {
+            "description": "授权范围不足或来源不允许"
+          },
+          "404": {
+            "description": "未找到本人对象"
+          },
+          "409": {
+            "description": "状态冲突、练习未完成或首次答案不能覆盖"
+          },
+          "410": {
+            "description": "练习过期"
+          },
+          "422": {
+            "description": "题库、资料依据或知识点映射不足"
+          },
+          "429": {
+            "description": "限流或额度已达上限"
+          },
+          "503": {
+            "description": "真实后端未部署或暂不可用；不能伪装成功"
+          }
+        }
+      }
+    },
+    "/sync": {
+      "post": {
+        "operationId": "flyask_sync",
+        "summary": "核验女娲原创练习的签名记录并写入本人飞问学习证据",
+        "description": "所需授权范围：learning:practice。身份只由learning_code绑定，不采信对话中的用户ID。",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "learning_code": {
+                    "type": "string",
+                    "description": "飞问App本次授权产生的短期女娲学习码，有效5分钟，最多40次；不是用户ID或登录JWT",
+                    "maxLength": 32,
+                    "minLength": 32,
+                    "pattern": "^[A-Za-z0-9_-]{32}$"
+                  },
+                  "topic_id": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 2147483647,
+                    "description": "飞问标准知识点ID，必须来自本人证据或飞问题库，不按名称猜测"
+                  },
+                  "exercise_token": {
+                    "type": "string",
+                    "description": "女娲原创练习工具真实返回的exercise_token，不向学生展示或自行生成",
+                    "maxLength": 100
+                  }
+                },
+                "required": [
+                  "learning_code",
+                  "topic_id",
+                  "exercise_token"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "已核验的真实结果",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "format": "uuid",
+                      "description": "工具真实返回的本人对象ID，不得自造"
+                    },
+                    "plan_id": {
+                      "type": "string",
+                      "format": "uuid",
+                      "description": "工具真实返回的本人对象ID，不得自造"
+                    },
+                    "task_id": {
+                      "type": "string",
+                      "format": "uuid",
+                      "description": "工具真实返回的本人对象ID，不得自造"
+                    },
+                    "type": {
+                      "type": "string",
+                      "enum": [
+                        "single",
+                        "multiple",
+                        "judge",
+                        "fill",
+                        "numeric",
+                        "short_answer"
+                      ]
+                    },
+                    "stem": {
+                      "type": "string",
+                      "description": "题干",
+                      "maxLength": 5000
+                    },
+                    "options": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "label": {
+                            "type": "string",
+                            "description": "选项字母",
+                            "maxLength": 500
+                          },
+                          "text": {
+                            "type": "string",
+                            "description": "选项正文",
+                            "maxLength": 3000
+                          }
+                        },
+                        "additionalProperties": true
+                      }
+                    },
+                    "unit": {
+                      "type": "string",
+                      "description": "单位",
+                      "maxLength": 500
+                    },
+                    "hint": {
+                      "type": "string",
+                      "description": "提示",
+                      "maxLength": 500
+                    },
+                    "hint_level": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 3,
+                      "description": "提示级别"
+                    },
+                    "answer_raw": {
+                      "type": "string",
+                      "nullable": true
+                    },
+                    "reason_raw": {
+                      "type": "string",
+                      "nullable": true
+                    },
+                    "personal_record_saved": {
+                      "type": "boolean"
+                    },
+                    "reference_answer": {
+                      "type": "string",
+                      "description": "提交或主动查看解析后才返回",
+                      "maxLength": 6000
+                    },
+                    "explanation": {
+                      "type": "string",
+                      "description": "解析",
+                      "maxLength": 6000
+                    },
+                    "result": {
+                      "type": "object",
+                      "properties": {
+                        "status": {
+                          "type": "string",
+                          "description": "graded/needs_review",
+                          "maxLength": 500
+                        },
+                        "correct": {
+                          "type": "boolean",
+                          "nullable": true
+                        },
+                        "score": {
+                          "type": "number",
+                          "nullable": true
+                        },
+                        "max_score": {
+                          "type": "number"
+                        },
+                        "feedback": {
+                          "type": "string",
+                          "description": "反馈",
+                          "maxLength": 3000
+                        }
+                      },
+                      "additionalProperties": true,
+                      "nullable": true
+                    },
+                    "sources": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "file": {
+                            "type": "string",
+                            "description": "真实资料名",
+                            "maxLength": 500
+                          },
+                          "locator": {
+                            "type": "string",
+                            "description": "条款或真实位置",
+                            "maxLength": 500
+                          },
+                          "quote": {
+                            "type": "string",
+                            "description": "原文片段",
+                            "maxLength": 8000
+                          }
+                        },
+                        "additionalProperties": true
+                      }
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "参数不合法"
+          },
+          "401": {
+            "description": "本人授权缺失、过期或原登录已失效"
+          },
+          "403": {
+            "description": "授权范围不足或来源不允许"
+          },
+          "404": {
+            "description": "未找到本人对象"
+          },
+          "409": {
+            "description": "状态冲突、练习未完成或首次答案不能覆盖"
+          },
+          "410": {
+            "description": "练习过期"
+          },
+          "422": {
+            "description": "题库、资料依据或知识点映射不足"
+          },
+          "429": {
+            "description": "限流或额度已达上限"
+          },
+          "503": {
+            "description": "真实后端未部署或暂不可用；不能伪装成功"
+          }
+        }
+      }
+    },
+    "/respond": {
+      "post": {
+        "operationId": "flyask_respond",
+        "summary": "保存本人作答原文或请求提示与解析",
+        "description": "所需授权范围：learning:practice。身份只由learning_code绑定，不采信对话中的用户ID。",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "learning_code": {
+                    "type": "string",
+                    "description": "飞问App本次授权产生的短期女娲学习码，有效5分钟，最多40次；不是用户ID或登录JWT",
+                    "maxLength": 32,
+                    "minLength": 32,
+                    "pattern": "^[A-Za-z0-9_-]{32}$"
+                  },
+                  "exercise_id": {
+                    "type": "string",
+                    "format": "uuid",
+                    "description": "工具真实返回的本人对象ID，不得自造"
+                  },
+                  "action": {
+                    "type": "string",
+                    "enum": [
+                      "answer",
+                      "hint",
+                      "explain"
+                    ],
+                    "default": "answer"
+                  },
+                  "answer_raw": {
+                    "type": "string",
+                    "description": "学生作答原文；不能代答或改写；不会与提示请求不记为答错",
+                    "maxLength": 5000
+                  },
+                  "reason_raw": {
+                    "type": "string",
+                    "description": "学生文字依据原文，可选",
+                    "maxLength": 2000
+                  },
+                  "used_time": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 86400,
+                    "description": "实际作答用时，秒"
+                  }
+                },
+                "required": [
+                  "learning_code",
+                  "exercise_id",
+                  "action"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "已核验的真实结果",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "format": "uuid",
+                      "description": "工具真实返回的本人对象ID，不得自造"
+                    },
+                    "plan_id": {
+                      "type": "string",
+                      "format": "uuid",
+                      "description": "工具真实返回的本人对象ID，不得自造"
+                    },
+                    "task_id": {
+                      "type": "string",
+                      "format": "uuid",
+                      "description": "工具真实返回的本人对象ID，不得自造"
+                    },
+                    "type": {
+                      "type": "string",
+                      "enum": [
+                        "single",
+                        "multiple",
+                        "judge",
+                        "fill",
+                        "numeric",
+                        "short_answer"
+                      ]
+                    },
+                    "stem": {
+                      "type": "string",
+                      "description": "题干",
+                      "maxLength": 5000
+                    },
+                    "options": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "label": {
+                            "type": "string",
+                            "description": "选项字母",
+                            "maxLength": 500
+                          },
+                          "text": {
+                            "type": "string",
+                            "description": "选项正文",
+                            "maxLength": 3000
+                          }
+                        },
+                        "additionalProperties": true
+                      }
+                    },
+                    "unit": {
+                      "type": "string",
+                      "description": "单位",
+                      "maxLength": 500
+                    },
+                    "hint": {
+                      "type": "string",
+                      "description": "提示",
+                      "maxLength": 500
+                    },
+                    "hint_level": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 3,
+                      "description": "提示级别"
+                    },
+                    "answer_raw": {
+                      "type": "string",
+                      "nullable": true
+                    },
+                    "reason_raw": {
+                      "type": "string",
+                      "nullable": true
+                    },
+                    "personal_record_saved": {
+                      "type": "boolean"
+                    },
+                    "reference_answer": {
+                      "type": "string",
+                      "description": "提交或主动查看解析后才返回",
+                      "maxLength": 6000
+                    },
+                    "explanation": {
+                      "type": "string",
+                      "description": "解析",
+                      "maxLength": 6000
+                    },
+                    "result": {
+                      "type": "object",
+                      "properties": {
+                        "status": {
+                          "type": "string",
+                          "description": "graded/needs_review",
+                          "maxLength": 500
+                        },
+                        "correct": {
+                          "type": "boolean",
+                          "nullable": true
+                        },
+                        "score": {
+                          "type": "number",
+                          "nullable": true
+                        },
+                        "max_score": {
+                          "type": "number"
+                        },
+                        "feedback": {
+                          "type": "string",
+                          "description": "反馈",
+                          "maxLength": 3000
+                        }
+                      },
+                      "additionalProperties": true,
+                      "nullable": true
+                    },
+                    "sources": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "file": {
+                            "type": "string",
+                            "description": "真实资料名",
+                            "maxLength": 500
+                          },
+                          "locator": {
+                            "type": "string",
+                            "description": "条款或真实位置",
+                            "maxLength": 500
+                          },
+                          "quote": {
+                            "type": "string",
+                            "description": "原文片段",
+                            "maxLength": 8000
+                          }
+                        },
+                        "additionalProperties": true
+                      }
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "参数不合法"
+          },
+          "401": {
+            "description": "本人授权缺失、过期或原登录已失效"
+          },
+          "403": {
+            "description": "授权范围不足或来源不允许"
+          },
+          "404": {
+            "description": "未找到本人对象"
+          },
+          "409": {
+            "description": "状态冲突、练习未完成或首次答案不能覆盖"
+          },
+          "410": {
+            "description": "练习过期"
+          },
+          "422": {
+            "description": "题库、资料依据或知识点映射不足"
+          },
+          "429": {
+            "description": "限流或额度已达上限"
+          },
+          "503": {
+            "description": "真实后端未部署或暂不可用；不能伪装成功"
+          }
+        }
+      }
+    }
+  }
+}

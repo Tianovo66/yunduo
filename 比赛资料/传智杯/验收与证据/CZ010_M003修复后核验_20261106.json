@@ -1,0 +1,20 @@
+{
+  "report": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T03-30-15-386Z.json",
+  "report_sha256": "ac74dfcd082e7233015ad81551b340c1be3eda1a7c3476e8ceea91c9a6e72fb3",
+  "case_id": "M003",
+  "required_repetitions": 1,
+  "recorded_repetitions": 1,
+  "passed": true,
+  "actual_model": "spark-x2.6",
+  "model_calls": 6,
+  "provider_reported_tokens": 13240,
+  "answers": [
+    "当前条件确认：ρ=1.2 kg/m³，S=2 m²，V=10 m/s，CL=0.5；参数完整且单位一致。可按简化升力公式 L=0.5×ρ×V²×S×CL 继续，代入后得到 L=60 N。\n\n资料：《公式》、《数值》",
+    "已按你的更正更新当前条件：ρ=1.2 kg/m³，S=2 m²，V=20 m/s，CL=0.25。代入简化升力公式：L=0.5×1.2×20²×2×0.25=120 N。\n\n资料：《公式》",
+    "按当前条件重算：ρ=1.2 kg/m³、S=2 m²、V=20 m/s、CL=0.25。\n\nL=0.5×1.2×20²×2×0.25=120 N。\n\n因此不再是最初60 N的四倍；V从10 m/s增至20 m/s会使速度平方项变为4倍，但CL同时从0.5改为0.25，最终升力为120 N，等于原值的2倍。\n\n资料：《公式》、《条件》"
+  ],
+  "source_files_changed_during_run": [],
+  "limitations": [
+    "One repetition follows the original M003 definition; does not establish all multi-turn scenarios passed."
+  ]
+}

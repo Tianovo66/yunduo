@@ -1,0 +1,118 @@
+TAP version 13
+# Subtest: six response types handle text and deterministic objective comparison
+ok 1 - six response types handle text and deterministic objective comparison
+  ---
+  duration_ms: 4.2446
+  type: 'test'
+  ...
+# Subtest: source validation rejects invented citations and rubric without source
+ok 2 - source validation rejects invented citations and rubric without source
+  ---
+  duration_ms: 1.3699
+  type: 'test'
+  ...
+# Subtest: semantic scores require exact student evidence and abstain on uncertainty
+ok 3 - semantic scores require exact student evidence and abstain on uncertainty
+  ---
+  duration_ms: 1.2995
+  type: 'test'
+  ...
+# Subtest: short answer lifecycle hides answers, preserves intent and evidence across restart
+ok 4 - short answer lifecycle hides answers, preserves intent and evidence across restart
+  ---
+  duration_ms: 59.8105
+  type: 'test'
+  ...
+# Subtest: missing knowledge, rejected review and invalid evidence cannot create fake grades
+ok 5 - missing knowledge, rejected review and invalid evidence cannot create fake grades
+  ---
+  duration_ms: 33.8141
+  type: 'test'
+  ...
+# Subtest: HTTP unified tools and legacy paths coexist, rejecting identity and malformed text
+ok 6 - HTTP unified tools and legacy paths coexist, rejecting identity and malformed text
+  ---
+  duration_ms: 241.3785
+  type: 'test'
+  ...
+# Subtest: six authored templates agree with independent known numerical examples
+ok 7 - six authored templates agree with independent known numerical examples
+  ---
+  duration_ms: 3.2202
+  type: 'test'
+  ...
+# Subtest: answers stay hidden until grading, and grading is stable across restarts with same key
+ok 8 - answers stay hidden until grading, and grading is stable across restarts with same key
+  ---
+  duration_ms: 13.7719
+  type: 'test'
+  ...
+# Subtest: encrypted question identifiers reject tampering, wrong keys and expiry
+ok 9 - encrypted question identifiers reject tampering, wrong keys and expiry
+  ---
+  duration_ms: 2.8595
+  type: 'test'
+  ...
+# Subtest: strict inputs never accept identity selectors, model supplied questions or coercion
+ok 10 - strict inputs never accept identity selectors, model supplied questions or coercion
+  ---
+  duration_ms: 2.9166
+  type: 'test'
+  ...
+# Subtest: HTTP question-answer flow, method/content/size/origin errors and complete schemas
+ok 11 - HTTP question-answer flow, method/content/size/origin errors and complete schemas
+  ---
+  duration_ms: 278.0095
+  type: 'test'
+  ...
+# Subtest: mach/basic: every parameter combination matches the displayed problem
+ok 12 - mach/basic: every parameter combination matches the displayed problem
+  ---
+  duration_ms: 7.473
+  type: 'test'
+  ...
+# 当前模板的不同题干数量：16；仅说明参数覆盖，不代表独立知识点或教学效果。
+# Subtest: mach/transfer: every parameter combination matches the displayed problem
+ok 13 - mach/transfer: every parameter combination matches the displayed problem
+  ---
+  duration_ms: 3.9861
+  type: 'test'
+  ...
+# 当前模板的不同题干数量：16；仅说明参数覆盖，不代表独立知识点或教学效果。
+# Subtest: lift/basic: every parameter combination matches the displayed problem
+ok 14 - lift/basic: every parameter combination matches the displayed problem
+  ---
+  duration_ms: 410.5441
+  type: 'test'
+  ...
+# 当前模板的不同题干数量：72；仅说明参数覆盖，不代表独立知识点或教学效果。
+# Subtest: lift/transfer: every parameter combination matches the displayed problem
+ok 15 - lift/transfer: every parameter combination matches the displayed problem
+  ---
+  duration_ms: 413.2092
+  type: 'test'
+  ...
+# 当前模板的不同题干数量：144；仅说明参数覆盖，不代表独立知识点或教学效果。
+# Subtest: stall/basic: every parameter combination matches the displayed problem
+ok 16 - stall/basic: every parameter combination matches the displayed problem
+  ---
+  duration_ms: 1.8631
+  type: 'test'
+  ...
+# 当前模板的不同题干数量：12；仅说明参数覆盖，不代表独立知识点或教学效果。
+# Subtest: stall/transfer: every parameter combination matches the displayed problem
+ok 17 - stall/transfer: every parameter combination matches the displayed problem
+  ---
+  duration_ms: 1.2457
+  type: 'test'
+  ...
+# 当前模板的不同题干数量：12；仅说明参数覆盖，不代表独立知识点或教学效果。
+1..17
+# tests 17
+# suites 0
+# pass 17
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1382.6465

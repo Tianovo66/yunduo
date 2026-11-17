@@ -1,0 +1,1862 @@
+[
+    {
+        "path":  "tools/learning-diagnosis-mcp\\openapi.json",
+        "bytes":  2997,
+        "extension":  ".json"
+    },
+    {
+        "path":  "tools/learning-diagnosis-mcp\\README.md",
+        "bytes":  2695,
+        "extension":  ".md"
+    },
+    {
+        "path":  "tools/learning-diagnosis-mcp\\package.json",
+        "bytes":  363,
+        "extension":  ".json"
+    },
+    {
+        "path":  "tools/learning-diagnosis-mcp\\女娲配置.json",
+        "bytes":  190,
+        "extension":  ".json"
+    },
+    {
+        "path":  "tools/learning-diagnosis-mcp\\src\\server.js",
+        "bytes":  550,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/src\\vite-env.d.ts",
+        "bytes":  38,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\独立部署验收.md",
+        "bytes":  3380,
+        "extension":  ".md"
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\测试记录.md",
+        "bytes":  3818,
+        "extension":  ".md"
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\学习诊断接入.md",
+        "bytes":  2551,
+        "extension":  ".md"
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\女娲配置.json",
+        "bytes":  189,
+        "extension":  ".json"
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\女娲部署说明.md",
+        "bytes":  4549,
+        "extension":  ".md"
+    },
+    {
+        "path":  "SkyAsk/server\\utils\\weatherClient.js",
+        "bytes":  3219,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\utils\\tokenBudget.js",
+        "bytes":  1619,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\utils\\selfChecks.js",
+        "bytes":  10393,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\utils\\selfCheckPractice.js",
+        "bytes":  885,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\utils\\selfCheckContext.js",
+        "bytes":  1606,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\utils\\securityPolicy.js",
+        "bytes":  1354,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\utils\\scoring.js",
+        "bytes":  18599,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\utils\\nuwaClient.js",
+        "bytes":  6424,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\utils\\learningRecords.js",
+        "bytes":  3835,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\utils\\growth.js",
+        "bytes":  2996,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\utils\\dateTime.js",
+        "bytes":  4188,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/src\\router\\index.tsx",
+        "bytes":  6738,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\openapi.json",
+        "bytes":  9476,
+        "extension":  ".json"
+    },
+    {
+        "path":  "SkyAsk/server\\utils\\chatEvents.js",
+        "bytes":  966,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\utils\\asyncHandler.js",
+        "bytes":  1570,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\utils\\aiSystemPrompt.js",
+        "bytes":  1690,
+        "extension":  ".js"
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\test\\transport.test.js",
+        "bytes":  8957,
+        "extension":  ".js"
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\test\\diagnosis.test.js",
+        "bytes":  2040,
+        "extension":  ".js"
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\test\\services.test.js",
+        "bytes":  3017,
+        "extension":  ".js"
+    },
+    {
+        "path":  "agent/src\\index.ts",
+        "bytes":  15549,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\src\\tools.js",
+        "bytes":  4953,
+        "extension":  ".js"
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\src\\server.js",
+        "bytes":  2530,
+        "extension":  ".js"
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\src\\protocol.js",
+        "bytes":  2712,
+        "extension":  ".js"
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\src\\http.js",
+        "bytes":  6796,
+        "extension":  ".js"
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\src\\diagnosis.js",
+        "bytes":  4972,
+        "extension":  ".js"
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\src\\calculations.js",
+        "bytes":  8224,
+        "extension":  ".js"
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\src\\calculation-server.js",
+        "bytes":  327,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\utils\\aiConnection.js",
+        "bytes":  3567,
+        "extension":  ".js"
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\test\\calculations.test.js",
+        "bytes":  5010,
+        "extension":  ".js"
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\examples\\mcp-streamable-http.example.json",
+        "bytes":  214,
+        "extension":  ".json"
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\examples\\mcp-remote.example.json",
+        "bytes":  203,
+        "extension":  ".json"
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\examples\\mcp-local.json",
+        "bytes":  163,
+        "extension":  ".json"
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\examples\\demo-results.json",
+        "bytes":  3831,
+        "extension":  ".json"
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\examples\\calls.json",
+        "bytes":  646,
+        "extension":  ".json"
+    },
+    {
+        "path":  "agent/src\\surfaces\\stream-events.ts",
+        "bytes":  1538,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\surfaces\\stateful-flow.ts",
+        "bytes":  10926,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\surfaces\\map-stream-chunk.ts",
+        "bytes":  6083,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\surfaces\\flow-types.ts",
+        "bytes":  712,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\surfaces\\dispatch-surface-event.ts",
+        "bytes":  2494,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\scripts\\export.mjs",
+        "bytes":  1030,
+        "extension":  ".mjs"
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\README.md",
+        "bytes":  10440,
+        "extension":  ".md"
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\package.json",
+        "bytes":  417,
+        "extension":  ".json"
+    },
+    {
+        "path":  "agent/src\\app\\flow-tools.ts",
+        "bytes":  2746,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\app\\default-flow.ts",
+        "bytes":  1871,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "tools/original-practice-plugin\\verify-live.py",
+        "bytes":  3264,
+        "extension":  ".py"
+    },
+    {
+        "path":  "agent/src\\core\\index.ts",
+        "bytes":  688,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\app\\topology.ts",
+        "bytes":  2636,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\app\\tool-bindings.ts",
+        "bytes":  853,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\app\\task.tool.ts",
+        "bytes":  12297,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\app\\state.ts",
+        "bytes":  1067,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\core\\flow-types.ts",
+        "bytes":  12303,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "tools/learning-records-plugin\\verify-live.py",
+        "bytes":  2907,
+        "extension":  ".py"
+    },
+    {
+        "path":  "tools/learning-records-plugin\\verify-formal.cjs",
+        "bytes":  6103,
+        "extension":  ".cjs"
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\deploy\\verify-split.py",
+        "bytes":  2960,
+        "extension":  ".py"
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\deploy\\verify-service.py",
+        "bytes":  1709,
+        "extension":  ".py"
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\deploy\\verify-domain-plugin.py",
+        "bytes":  255,
+        "extension":  ".py"
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\deploy\\install-split.py",
+        "bytes":  5513,
+        "extension":  ".py"
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\deploy\\configure-https.py",
+        "bytes":  4260,
+        "extension":  ".py"
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\deploy\\configure-domain.py",
+        "bytes":  3346,
+        "extension":  ".py"
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\deploy\\check-domain.py",
+        "bytes":  757,
+        "extension":  ".py"
+    },
+    {
+        "path":  "agent/src\\app\\graph.ts",
+        "bytes":  4998,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "SkyAsk/server\\index.js",
+        "bytes":  9019,
+        "extension":  ".js"
+    },
+    {
+        "path":  "agent/src\\runtime\\version.ts",
+        "bytes":  1130,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\runtime\\session-trace.ts",
+        "bytes":  12016,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\app\\flows\\index.ts",
+        "bytes":  4768,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\runtime\\logger.ts",
+        "bytes":  12950,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\runtime\\index.ts",
+        "bytes":  2177,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\app\\nodes\\think.ts",
+        "bytes":  8009,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\app\\nodes\\respond.ts",
+        "bytes":  1470,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\app\\nodes\\index.ts",
+        "bytes":  789,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "SkyAsk/server\\routes\\exam.js",
+        "bytes":  1939,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\routes\\community.js",
+        "bytes":  1925,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\routes\\auth.js",
+        "bytes":  4165,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\routes\\aiAttachments.js",
+        "bytes":  4175,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\routes\\ai.js",
+        "bytes":  2168,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\routes\\admin.js",
+        "bytes":  9438,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\pnpm-workspace.yaml",
+        "bytes":  216,
+        "extension":  ".yaml"
+    },
+    {
+        "path":  "SkyAsk/server\\package.json",
+        "bytes":  1135,
+        "extension":  ".json"
+    },
+    {
+        "path":  "SkyAsk/server\\routes\\weather.js",
+        "bytes":  2638,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\routes\\upload.js",
+        "bytes":  1221,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\routes\\stats.js",
+        "bytes":  557,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\routes\\selfChecks.js",
+        "bytes":  1366,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\routes\\questions.js",
+        "bytes":  2488,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\routes\\mistakes.js",
+        "bytes":  1747,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\routes\\learning.js",
+        "bytes":  2182,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\routes\\knowledge.js",
+        "bytes":  1172,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\routes\\grading.js",
+        "bytes":  1309,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\routes\\feedback.js",
+        "bytes":  1192,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\routes\\favorites.js",
+        "bytes":  835,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\ai-client.test.js",
+        "bytes":  4753,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\ai-chat-session.test.js",
+        "bytes":  5899,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\SettingsPage.tsx",
+        "bytes":  8648,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\week1-regression.js",
+        "bytes":  13989,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\SelfCheckPage.tsx",
+        "bytes":  15265,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\web-session-flow.test.js",
+        "bytes":  6654,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\QuestionListPage.tsx",
+        "bytes":  13606,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\weakness-due.test.js",
+        "bytes":  11157,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\QuestionDetailPage.tsx",
+        "bytes":  26004,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\ProfilePage.tsx",
+        "bytes":  7673,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\self-checks.test.js",
+        "bytes":  9960,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\self-check-storage.test.js",
+        "bytes":  3584,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\security-http.test.js",
+        "bytes":  5105,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\security-budgets.test.js",
+        "bytes":  6064,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\security-auth.test.js",
+        "bytes":  5895,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\scoring-types.test.js",
+        "bytes":  13512,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\scoring-authority.test.js",
+        "bytes":  20303,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\run-all.js",
+        "bytes":  8477,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\learning-records.test.js",
+        "bytes":  2533,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\ghost-answer.test.js",
+        "bytes":  8622,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\db-helper.js",
+        "bytes":  1138,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\chat-attachments.test.js",
+        "bytes":  6825,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\api-e2e.test.js",
+        "bytes":  28137,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\ai-streaming.test.js",
+        "bytes":  5266,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\ai-live-smoke.js",
+        "bytes":  2127,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\ai-live-integration.js",
+        "bytes":  3751,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\ai-guardrail.test.js",
+        "bytes":  3265,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\CloudChatPage.tsx",
+        "bytes":  22987,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\AIChatPage.tsx",
+        "bytes":  11895,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "agent/src\\surfaces\\cli\\sessions.ts",
+        "bytes":  2195,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\surfaces\\cli\\run.ts",
+        "bytes":  5910,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\surfaces\\acp\\session-diagnostics.ts",
+        "bytes":  9990,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\surfaces\\acp\\session-config.ts",
+        "bytes":  12325,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\surfaces\\acp\\server.ts",
+        "bytes":  30376,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\surfaces\\acp\\plan-coordinator.ts",
+        "bytes":  1605,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\surfaces\\acp\\emit-tool-call.ts",
+        "bytes":  7173,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "SkyAsk/server\\db\\selfChecks.js",
+        "bytes":  3176,
+        "extension":  ".js"
+    },
+    {
+        "path":  "agent/src\\libs\\index.ts",
+        "bytes":  611,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\surfaces\\cli\\capabilities.ts",
+        "bytes":  4371,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\runtime\\services\\llm-resilience.ts",
+        "bytes":  12483,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\runtime\\services\\file-checkpoint-saver.ts",
+        "bytes":  12897,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\runtime\\preview-text.ts",
+        "bytes":  360,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "tools/original-practice-plugin\\test\\template-coverage.test.js",
+        "bytes":  2863,
+        "extension":  ".js"
+    },
+    {
+        "path":  "tools/original-practice-plugin\\test\\practice.test.js",
+        "bytes":  4524,
+        "extension":  ".js"
+    },
+    {
+        "path":  "tools/original-practice-plugin\\test\\aviation.test.js",
+        "bytes":  8546,
+        "extension":  ".js"
+    },
+    {
+        "path":  "agent/src\\runtime\\fs\\sandbox.ts",
+        "bytes":  3411,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\runtime\\fs\\ripgrep.ts",
+        "bytes":  4748,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\runtime\\fs\\path-utils.ts",
+        "bytes":  5526,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\runtime\\flow-runtime.ts",
+        "bytes":  2423,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\runtime\\flow-config.ts",
+        "bytes":  2107,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "tools/learning-records-plugin\\test\\server.test.js",
+        "bytes":  3754,
+        "extension":  ".js"
+    },
+    {
+        "path":  "tools/learning-records-plugin\\test\\grants.test.js",
+        "bytes":  3362,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\db\\seeds\\sample-questions.js",
+        "bytes":  19681,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\db\\seeds\\import_homework_answers.js",
+        "bytes":  9454,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\db\\seeds\\extract_docx.py",
+        "bytes":  1544,
+        "extension":  ".py"
+    },
+    {
+        "path":  "SkyAsk/server\\db\\securityBudgets.js",
+        "bytes":  4748,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\db\\schema.js",
+        "bytes":  24405,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\db\\queries.js",
+        "bytes":  44359,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\db\\pool.js",
+        "bytes":  7529,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\db\\learningQueries.js",
+        "bytes":  26360,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\db\\init.js",
+        "bytes":  2735,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\db\\import-sqlite.js",
+        "bytes":  10034,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\db\\adminQueries.js",
+        "bytes":  17795,
+        "extension":  ".js"
+    },
+    {
+        "path":  "agent/src\\libs\\deepagents-acp\\types.ts",
+        "bytes":  10948,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\libs\\deepagents-acp\\session-config-option.ts",
+        "bytes":  3397,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\libs\\deepagents-acp\\server.ts",
+        "bytes":  52335,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\libs\\deepagents-acp\\logger.ts",
+        "bytes":  7081,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\libs\\deepagents-acp\\index.ts",
+        "bytes":  2154,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\libs\\deepagents-acp\\cli.ts",
+        "bytes":  8358,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\libs\\deepagents-acp\\adapter.ts",
+        "bytes":  6900,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\libs\\deepagents-acp\\acp-tool-presentation.ts",
+        "bytes":  9176,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\libs\\deepagents-acp\\acp-filesystem-backend.ts",
+        "bytes":  2663,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\libs\\compaction.ts",
+        "bytes":  7352,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\runtime\\platform-tools\\types.ts",
+        "bytes":  719,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\runtime\\platform-tools\\schema-to-zod.ts",
+        "bytes":  2404,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\runtime\\platform-tools\\descriptor.ts",
+        "bytes":  2400,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\runtime\\platform-tools\\create-platform-structured-tool.ts",
+        "bytes":  6932,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\runtime\\perf-trace.ts",
+        "bytes":  4460,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\runtime\\paths.ts",
+        "bytes":  1057,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\runtime\\package-root.ts",
+        "bytes":  1822,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\profile\\PostsPage.tsx",
+        "bytes":  4311,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\profile\\FeedbackPage.tsx",
+        "bytes":  4111,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\profile\\AccountPage.tsx",
+        "bytes":  9730,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\profile\\AboutPage.tsx",
+        "bytes":  2790,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\NuwaAgentPage.tsx",
+        "bytes":  6121,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\NotFound.tsx",
+        "bytes":  755,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\MistakesPage.tsx",
+        "bytes":  23780,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\LoginPage.tsx",
+        "bytes":  8015,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/server\\services\\chatAttachments.js",
+        "bytes":  4888,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\admin\\AdminTaxonomyPage.tsx",
+        "bytes":  11737,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/server\\services\\attachmentWorker.js",
+        "bytes":  1737,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\admin\\AdminQuestionsPage.tsx",
+        "bytes":  13084,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/server\\services\\agentTools.js",
+        "bytes":  11639,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\admin\\AdminQuestionEditPage.tsx",
+        "bytes":  33111,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\admin\\AdminOverviewPage.tsx",
+        "bytes":  8453,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\admin\\AdminLayout.tsx",
+        "bytes":  5097,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\admin\\AdminImportPage.tsx",
+        "bytes":  14190,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\main.tsx",
+        "bytes":  240,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/server\\scripts\\token-probe.js",
+        "bytes":  3422,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\scripts\\set-role.js",
+        "bytes":  4360,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\scripts\\security-mysql-check.js",
+        "bytes":  2715,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\scripts\\security-live-check.js",
+        "bytes":  3449,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\scripts\\db-probe.js",
+        "bytes":  5198,
+        "extension":  ".js"
+    },
+    {
+        "path":  "agent/src\\libs\\tools\\todo.tool.ts",
+        "bytes":  2121,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\libs\\tools\\skill.tool.ts",
+        "bytes":  4410,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\libs\\tools\\search.tool.ts",
+        "bytes":  5024,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\libs\\tools\\json-utils.tool.ts",
+        "bytes":  3462,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\libs\\tools\\index.ts",
+        "bytes":  1021,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\libs\\tools\\http-request.tool.ts",
+        "bytes":  10997,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\libs\\tools\\fs.tool.ts",
+        "bytes":  2576,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\libs\\tools\\demo.tool.ts",
+        "bytes":  1678,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\libs\\tools\\bash.tool.ts",
+        "bytes":  4427,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\libs\\tools\\bash-guard.ts",
+        "bytes":  1362,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\runtime\\context\\runtime-context.ts",
+        "bytes":  27414,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\runtime\\context\\prompt.ts",
+        "bytes":  7456,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\runtime\\context\\model.ts",
+        "bytes":  4187,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\runtime\\context\\helpers.ts",
+        "bytes":  949,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\runtime\\context\\harness-profile.ts",
+        "bytes":  1273,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\runtime\\context\\discovery.ts",
+        "bytes":  12955,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "SkyAsk/server\\middleware\\serviceAuth.js",
+        "bytes":  804,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\middleware\\requireAdmin.js",
+        "bytes":  1341,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\middleware\\rateLimit.js",
+        "bytes":  3486,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\middleware\\fileValidator.js",
+        "bytes":  2402,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\middleware\\cookieParser.js",
+        "bytes":  683,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\middleware\\browserSecurity.js",
+        "bytes":  555,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\middleware\\auth.js",
+        "bytes":  2812,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\middleware\\aiBudget.js",
+        "bytes":  1288,
+        "extension":  ".js"
+    },
+    {
+        "path":  "agent/src\\runtime\\mcp\\verify-mcp-tool-list.ts",
+        "bytes":  1362,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\runtime\\mcp\\tool-schema-cache.ts",
+        "bytes":  17421,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\runtime\\mcp\\sanitize-mcp-name.ts",
+        "bytes":  2427,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\runtime\\mcp\\infer-mcp-transport.ts",
+        "bytes":  2981,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\libs\\messages\\index.ts",
+        "bytes":  661,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\libs\\messages\\sanitize-tool-calls.ts",
+        "bytes":  4065,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\libs\\messages\\coerce-text-content.ts",
+        "bytes":  12242,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\libs\\messages\\repair-checkpoint.ts",
+        "bytes":  4349,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "SkyAsk/src\\App.tsx",
+        "bytes":  595,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "tools/learning-records-plugin\\src\\server.js",
+        "bytes":  8774,
+        "extension":  ".js"
+    },
+    {
+        "path":  "tools/learning-records-plugin\\src\\schema.js",
+        "bytes":  6170,
+        "extension":  ".js"
+    },
+    {
+        "path":  "tools/learning-records-plugin\\src\\grants.js",
+        "bytes":  1090,
+        "extension":  ".js"
+    },
+    {
+        "path":  "agent/src\\runtime\\config\\deep-merge.ts",
+        "bytes":  971,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\runtime\\config\\config-sources.ts",
+        "bytes":  17887,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\runtime\\config\\config-schema.ts",
+        "bytes":  11334,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\runtime\\config\\config-paths.ts",
+        "bytes":  2589,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\runtime\\config\\config-merge.ts",
+        "bytes":  2304,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\runtime\\config\\config-loader.ts",
+        "bytes":  6518,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "SkyAsk/server\\mcp\\server.js",
+        "bytes":  2247,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\mcp\\common.js",
+        "bytes":  8401,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\mcp\\sse-server.js",
+        "bytes":  7063,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\FavoritesPage.tsx",
+        "bytes":  6815,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\DailyQuizPage.tsx",
+        "bytes":  27151,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\CommunityPage.tsx",
+        "bytes":  14517,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\GrowthPage.tsx",
+        "bytes":  13721,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\HomePage.tsx",
+        "bytes":  13407,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "tools/original-practice-plugin\\openapi-aviation.json",
+        "bytes":  57789,
+        "extension":  ".json"
+    },
+    {
+        "path":  "tools/original-practice-plugin\\deploy.py",
+        "bytes":  5239,
+        "extension":  ".py"
+    },
+    {
+        "path":  "tools/original-practice-plugin\\deploy-v2.py",
+        "bytes":  3033,
+        "extension":  ".py"
+    },
+    {
+        "path":  "tools/original-practice-plugin\\package.json",
+        "bytes":  214,
+        "extension":  ".json"
+    },
+    {
+        "path":  "tools/original-practice-plugin\\openapi.json",
+        "bytes":  13946,
+        "extension":  ".json"
+    },
+    {
+        "path":  "tools/original-practice-plugin\\README.md",
+        "bytes":  5164,
+        "extension":  ".md"
+    },
+    {
+        "path":  "SkyAsk/server\\controllers\\uploadController.js",
+        "bytes":  1865,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\controllers\\statsController.js",
+        "bytes":  1046,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\controllers\\questionController.js",
+        "bytes":  5511,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\controllers\\mistakeController.js",
+        "bytes":  2017,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\controllers\\learningRecordsController.js",
+        "bytes":  1422,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\controllers\\learningController.js",
+        "bytes":  9737,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\controllers\\favoriteController.js",
+        "bytes":  1886,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\controllers\\examController.js",
+        "bytes":  7206,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\controllers\\communityController.js",
+        "bytes":  3481,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\controllers\\authController.js",
+        "bytes":  11626,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\controllers\\aiController.js",
+        "bytes":  11457,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\controllers\\adminQuestionController.js",
+        "bytes":  21733,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/src\\lib\\utils.ts",
+        "bytes":  3277,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "SkyAsk/src\\lib\\types.ts",
+        "bytes":  15139,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "SkyAsk/src\\lib\\services.ts",
+        "bytes":  24117,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "SkyAsk/src\\lib\\self-checks.ts",
+        "bytes":  1892,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "SkyAsk/src\\lib\\quiz.ts",
+        "bytes":  8188,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "SkyAsk/src\\lib\\questionTypes.ts",
+        "bytes":  3102,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "SkyAsk/src\\lib\\nuwa-agents.ts",
+        "bytes":  568,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "SkyAsk/src\\lib\\legalDocs.ts",
+        "bytes":  6929,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "SkyAsk/src\\lib\\growthLevels.ts",
+        "bytes":  1396,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "SkyAsk/src\\lib\\cloudAssets.ts",
+        "bytes":  2325,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "SkyAsk/src\\lib\\chinaRegions.ts",
+        "bytes":  111159,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "SkyAsk/src\\lib\\chat-stream.ts",
+        "bytes":  1833,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "SkyAsk/src\\lib\\chat-response.ts",
+        "bytes":  1227,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "SkyAsk/src\\lib\\auth-context.tsx",
+        "bytes":  4004,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\lib\\api.ts",
+        "bytes":  11462,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "tools/learning-records-plugin\\openapi.json",
+        "bytes":  26977,
+        "extension":  ".json"
+    },
+    {
+        "path":  "tools/learning-records-plugin\\openapi-nuwa.json",
+        "bytes":  10062,
+        "extension":  ".json"
+    },
+    {
+        "path":  "tools/learning-records-plugin\\openapi-demo.json",
+        "bytes":  3680,
+        "extension":  ".json"
+    },
+    {
+        "path":  "tools/learning-records-plugin\\deploy.py",
+        "bytes":  3432,
+        "extension":  ".py"
+    },
+    {
+        "path":  "tools/learning-records-plugin\\deploy-formal.py",
+        "bytes":  2954,
+        "extension":  ".py"
+    },
+    {
+        "path":  "tools/learning-records-plugin\\README.md",
+        "bytes":  2154,
+        "extension":  ".md"
+    },
+    {
+        "path":  "tools/learning-records-plugin\\prepare-formal.py",
+        "bytes":  1772,
+        "extension":  ".py"
+    },
+    {
+        "path":  "tools/learning-records-plugin\\package.json",
+        "bytes":  256,
+        "extension":  ".json"
+    },
+    {
+        "path":  "tools/learning-records-plugin\\remote-ai-routes.before.js",
+        "bytes":  1589,
+        "extension":  ".js"
+    },
+    {
+        "path":  "tools/learning-records-plugin\\remote-aiController.before.js",
+        "bytes":  8793,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\legal\\LegalPage.tsx",
+        "bytes":  2160,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "tools/original-practice-plugin\\src\\course.js",
+        "bytes":  5062,
+        "extension":  ".js"
+    },
+    {
+        "path":  "tools/original-practice-plugin\\src\\aviation.js",
+        "bytes":  12521,
+        "extension":  ".js"
+    },
+    {
+        "path":  "tools/original-practice-plugin\\src\\aviation-schema.js",
+        "bytes":  6900,
+        "extension":  ".js"
+    },
+    {
+        "path":  "tools/original-practice-plugin\\src\\practice.js",
+        "bytes":  10459,
+        "extension":  ".js"
+    },
+    {
+        "path":  "tools/original-practice-plugin\\src\\schema.js",
+        "bytes":  4290,
+        "extension":  ".js"
+    },
+    {
+        "path":  "tools/original-practice-plugin\\src\\server.js",
+        "bytes":  5205,
+        "extension":  ".js"
+    },
+    {
+        "path":  "tools/original-practice-plugin\\src\\semantic.js",
+        "bytes":  4177,
+        "extension":  ".js"
+    },
+    {
+        "path":  "agent/src\\libs\\mcp\\mcp-access.ts",
+        "bytes":  12349,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "tools/learning-records-plugin\\scripts\\export.js",
+        "bytes":  997,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\constants\\questionTypes.js",
+        "bytes":  2844,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ChatComposer.tsx",
+        "bytes":  15875,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ChatActivity.tsx",
+        "bytes":  949,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\BottomNav.tsx",
+        "bytes":  1835,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\AiUsage.tsx",
+        "bytes":  1918,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "tools/original-practice-plugin\\scripts\\export.js",
+        "bytes":  1256,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\CheckinCalendar.tsx",
+        "bytes":  8931,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ChatMarkdown.tsx",
+        "bytes":  952,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ChatEntrySwitch.tsx",
+        "bytes":  1163,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\CloudIcons.tsx",
+        "bytes":  6410,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\CloudIP.tsx",
+        "bytes":  10039,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "agent/src\\libs\\nodes\\mcp-retrieval.ts",
+        "bytes":  4232,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\libs\\nodes\\llm.ts",
+        "bytes":  8397,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\libs\\nodes\\llm-router.ts",
+        "bytes":  4760,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\libs\\nodes\\index.ts",
+        "bytes":  3180,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\libs\\nodes\\hitl.ts",
+        "bytes":  7128,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\libs\\nodes\\fanout.ts",
+        "bytes":  1020,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\libs\\nodes\\emit.ts",
+        "bytes":  3039,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\libs\\nodes\\approval-finalize.ts",
+        "bytes":  2518,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ErrorBoundary.tsx",
+        "bytes":  1610,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "agent/src\\libs\\nodes\\stream-text-delta.ts",
+        "bytes":  1329,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\libs\\nodes\\prepare.ts",
+        "bytes":  1400,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\libs\\nodes\\platform-tool.ts",
+        "bytes":  3461,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\libs\\nodes\\model-resolver.ts",
+        "bytes":  1470,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\libs\\nodes\\tool-result-normalize.ts",
+        "bytes":  7683,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\libs\\nodes\\subgraph.ts",
+        "bytes":  1460,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "agent/src\\libs\\nodes\\tools.ts",
+        "bytes":  9313,
+        "extension":  ".ts"
+    },
+    {
+        "path":  "SkyAsk/src\\hooks\\useConfirm.tsx",
+        "bytes":  3023,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\hooks\\useToast.tsx",
+        "bytes":  1729,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\LearningRecordsAuthorization.tsx",
+        "bytes":  4479,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/server\\config\\logger.js",
+        "bytes":  850,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\config\\env.js",
+        "bytes":  7281,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\config\\cache.js",
+        "bytes":  1665,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\config\\response.js",
+        "bytes":  1534,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/server\\config\\validators.js",
+        "bytes":  2654,
+        "extension":  ".js"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\MainLayout.tsx",
+        "bytes":  178,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\WeatherChip.tsx",
+        "bytes":  10442,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\WheelPicker.tsx",
+        "bytes":  3403,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\input.tsx",
+        "bytes":  814,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\form.tsx",
+        "bytes":  3992,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\dropdown-menu.tsx",
+        "bytes":  7297,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\dialog.tsx",
+        "bytes":  3831,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\collapsible.tsx",
+        "bytes":  320,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\checkbox.tsx",
+        "bytes":  1088,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\card.tsx",
+        "bytes":  2690,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\button.tsx",
+        "bytes":  1738,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\avatar.tsx",
+        "bytes":  1418,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\aspect-ratio.tsx",
+        "bytes":  573,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\alert-dialog.tsx",
+        "bytes":  4429,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\accordion.tsx",
+        "bytes":  1989,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\scroll-area.tsx",
+        "bytes":  1652,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\radio-group.tsx",
+        "bytes":  1479,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\progress.tsx",
+        "bytes":  783,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\popover.tsx",
+        "bytes":  1226,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\navigation-menu.tsx",
+        "bytes":  5041,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\menubar.tsx",
+        "bytes":  7890,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\label.tsx",
+        "bytes":  718,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\switch.tsx",
+        "bytes":  1136,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\slider.tsx",
+        "bytes":  1078,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\separator.tsx",
+        "bytes":  764,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\select.tsx",
+        "bytes":  5610,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\textarea.tsx",
+        "bytes":  765,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\tabs.tsx",
+        "bytes":  1880,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\toggle-group.tsx",
+        "bytes":  2097,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\toggle.tsx",
+        "bytes":  1426,
+        "extension":  ".tsx"
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\tooltip.tsx",
+        "bytes":  1142,
+        "extension":  ".tsx"
+    }
+]

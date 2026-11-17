@@ -1,0 +1,107 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "飞问学习档案演示",
+    "version": "2.0.0",
+    "description": "只提供标注为合成数据的演示概览，不代表真实学生记录。"
+  },
+  "servers": [
+    {
+      "url": "https://flyaskagent.cn"
+    }
+  ],
+  "paths": {
+    "/plugins/learning-records/demo": {
+      "get": {
+        "operationId": "getLearningDemo",
+        "summary": "读取标注为合成数据的学习概览；不读取真实学生记录",
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "data_source": {
+                      "type": "string",
+                      "description": "synthetic_demo为合成演示，flyask_authenticated_api为当前登录用户统计"
+                    },
+                    "is_demo": {
+                      "type": "boolean",
+                      "description": "是否为合成演示；必须向学生说明"
+                    },
+                    "timezone": {
+                      "type": "string",
+                      "enum": [
+                        "Asia/Shanghai"
+                      ]
+                    },
+                    "study_seconds": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "properties": {
+                        "today": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "description": "今日上报作答用时，秒"
+                        },
+                        "rolling_7_days": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "description": "近7日上报作答用时，秒"
+                        },
+                        "all_time": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "description": "累计上报作答用时，秒"
+                        }
+                      },
+                      "required": [
+                        "today",
+                        "rolling_7_days",
+                        "all_time"
+                      ]
+                    },
+                    "today_answer_attempts": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "description": "今日作答次数，可能包含重做"
+                    },
+                    "active_streak_days": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "description": "连续答题天数"
+                    },
+                    "limitations": {
+                      "type": "array",
+                      "description": "统计限制",
+                      "items": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "required": [
+                    "data_source",
+                    "is_demo",
+                    "timezone",
+                    "study_seconds",
+                    "today_answer_attempts",
+                    "active_streak_days",
+                    "limitations"
+                  ]
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "参数不合法；拒绝userId等身份选择参数"
+          }
+        }
+      }
+    }
+  },
+  "security": []
+}

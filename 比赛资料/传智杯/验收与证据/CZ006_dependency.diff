@@ -1,0 +1,293 @@
+--- 
+
++++ 
+
+@@ -13,2 +13,8 @@
+
+         version: 3.1151.0
++      '@langchain/core':
++        specifier: 1.1.48
++        version: 1.1.48
++      '@langchain/langgraph':
++        specifier: 1.5.3
++        version: 1.5.3(@langchain/core@1.1.48)(zod@4.2.0)
+       '@napi-rs/canvas':
+@@ -70,2 +76,5 @@
+
+         version: 0.35.5(@types/node@26.6.5)
++      zod:
++        specifier: 4.2.0
++        version: 4.2.0
+     devDependencies:
+@@ -148,2 +157,5 @@
+
+     engines: {node: '>=18.0.0'}
++
++  '@cfworker/json-schema@4.1.1':
++    resolution: {integrity: sha512-gAmrUZSGtKc3AiBL71iNWxDsyUC5uMaKKGdvzYsBoTW/xi42JQHl7eKV2OYzCUqvc+D2RCcf7EXY2iCyFIk6og==}
+ 
+@@ -314,2 +326,34 @@
+
+ 
++  '@langchain/core@1.1.48':
++    resolution: {integrity: sha512-fQU6Guyb1pwc2fEplmA8FPbKfOMAofjnyJzExevro0FxEiuGHE18Ov/ZHmT9trWCDTZRI9eW1VIc6aChxV8pAQ==}
++    engines: {node: '>=20'}
++
++  '@langchain/langgraph-checkpoint@1.2.1':
++    resolution: {integrity: sha512-RD01mi9fYfpIq5fWrW/j2iY7MRUoqKvh1Nj6TMRDBoTGE18E2du75zKDugNxb57N8FWCojaiWGB9Enssnx9Hyg==}
++    engines: {node: '>=18'}
++    peerDependencies:
++      '@langchain/core': ^1.1.48
++
++  '@langchain/langgraph-sdk@1.12.8':
++    resolution: {integrity: sha512-MYbACC5+l6XlcqCRZD5mz2KD01bdXxzJVEHs259g2R1pLbVEB2V+n2rk5kxGx4l2chAPjdNuNXihtwFBsFCT+Q==}
++    peerDependencies:
++      '@langchain/core': ^1.1.48
++      react: ^18 || ^19
++      react-dom: ^18 || ^19
++    peerDependenciesMeta:
++      react:
++        optional: true
++      react-dom:
++        optional: true
++
++  '@langchain/langgraph@1.5.3':
++    resolution: {integrity: sha512-cuqswNgfoF/J3/r9K5Qm7EnQc2f0mz7uWlAAs751KWhoK8sKfmuLABghF4b1LYq1NpK72XG1x8lWPyg45M8BOA==}
++    engines: {node: '>=18'}
++    peerDependencies:
++      '@langchain/core': ^1.1.48
++      zod: ^3.25.32 || ^4.2.0
++
++  '@langchain/protocol@0.0.20':
++    resolution: {integrity: sha512-sxlkDG2/HGyjDFLTJ8B/o3oglRjOv8iLCFgrV0550/Vym3V6RZ0SUjAQFe8jrLQw8ZXjERy3swJp5OODBSrUYA==}
++
+   '@napi-rs/canvas-android-arm64@0.1.100':
+@@ -490,2 +534,8 @@
+
+     engines: {node: '>=18.0.0'}
++
++  '@standard-schema/spec@1.1.0':
++    resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
++
++  '@types/json-schema@7.0.15':
++    resolution: {integrity: sha512-5+fP8P8MFNC+AyZCDxrB2pkZFPGzqQWUzpSeuuVLvm8VMcorNYavBqoFcxK8bQz4Qsbn4oUEEem4wDLfcysGHA==}
+ 
+@@ -695,2 +745,8 @@
+
+ 
++  eventemitter3@4.0.7:
++    resolution: {integrity: sha512-8guHBZCwKnFhYdHr2ysuRWErTwhoN2X8XELRlrRwpmfeY2jjuUN4taQMsULKUVo1K4DvZl+0pgfyoysHxvmvEw==}
++
++  eventemitter3@5.0.4:
++    resolution: {integrity: sha512-mlsTRyGaPBjPedk6Bvw+aqbsXDtoAyAzm5MO7JgU+yVRyMQ5O8bD4Kcci7BS85f93veegeCPkL8R4GLClnjLFw==}
++
+   events@3.3.0:
+@@ -805,2 +861,6 @@
+
+ 
++  is-network-error@1.3.2:
++    resolution: {integrity: sha512-PhBY86zaxNZUuWP6h13Vu5oFe0XY6/UlKzQnYFELzGVHygP3MxmvTfYSG7GN3aIab/iWudSMgjSnG9Dq+nHrgA==}
++    engines: {node: '>=16'}
++
+   is-property@1.0.2:
+@@ -815,2 +875,5 @@
+
+ 
++  js-tiktoken@1.0.21:
++    resolution: {integrity: sha512-biOj/6M5qdgx5TKjDnFT1ymSpM5tbd3ylwDtrQvFQSu0Z7bBYko2dF+W/aUkXUPuk6IVpRxk/3Q2sHOzGlS36g==}
++
+   jsonwebtoken@9.0.3:
+@@ -827,2 +890,22 @@
+
+     resolution: {integrity: sha512-EKI/M/yqPncGUUh44xz0PxSidXFr/+r0pA70+gIYhjv+et7yxM+s29Y+VGDkovRofQem0fs7Uvf4+YmAdyRduA==}
++
++  langsmith@0.11.4:
++    resolution: {integrity: sha512-sasOaKuuZ3OKSE9XIXSAxBUX1/r6t2z0SUe2VgBPLQHKKyLayYzKwU38nKzz0cQoMpN4zpSxz7poQwSTt1OdoA==}
++    peerDependencies:
++      '@opentelemetry/api': '*'
++      '@opentelemetry/exporter-trace-otlp-proto': '*'
++      '@opentelemetry/sdk-trace-base': '*'
++      openai: '*'
++      ws: '>=7'
++    peerDependenciesMeta:
++      '@opentelemetry/api':
++        optional: true
++      '@opentelemetry/exporter-trace-otlp-proto':
++        optional: true
++      '@opentelemetry/sdk-trace-base':
++        optional: true
++      openai:
++        optional: true
++      ws:
++        optional: true
+ 
+@@ -921,2 +1004,6 @@
+
+     engines: {node: '>= 10.16.0'}
++
++  mustache@4.2.0:
++    resolution: {integrity: sha512-71ippSywq5Yb7/tVYyGbkBggbU8H3u5Rz56fH60jGFgr8uHwxs+aSKeqmluIVzM0m0kB7xQjKS6qPfd0b2ZoqQ==}
++    hasBin: true
+ 
+@@ -979,2 +1066,26 @@
+
+     resolution: {integrity: sha512-pkEqbDyl8ou5cpq+VsnQbe/WlEy5qS7xPzMS1U55OCG9KPvwFD46zDbxQIj3egJSFc3D+XhYOPUzz49zQAVy7A==}
++
++  p-finally@1.0.0:
++    resolution: {integrity: sha512-LICb2p9CB7FS+0eR1oqWnHhp0FljGLZCWBE9aix0Uye9W8LTQPwMTYVGWQWIw9RdQiDg4+epXQODwIYJtSJaow==}
++    engines: {node: '>=4'}
++
++  p-queue@6.6.2:
++    resolution: {integrity: sha512-RwFpb72c/BhQLEXIZ5K2e+AhgNVmIejGlTgiB9MzZ0e93GRvqZ7uSi0dvRF7/XIXDeNkra2fNHBxTyPDGySpjQ==}
++    engines: {node: '>=8'}
++
++  p-queue@9.3.5:
++    resolution: {integrity: sha512-Lki/zhXFVmDhesBUn/yHRLW9Bte7mE7xoFHzTR8sIomV7a2z+LxYAPkGvdfidNiu4fKSfjtawixxSHcZci5QcQ==}
++    engines: {node: '>=20'}
++
++  p-retry@7.1.1:
++    resolution: {integrity: sha512-J5ApzjyRkkf601HpEeykoiCvzHQjWxPAHhyjFcEUP2SWq0+35NKh8TLhpLw+Dkq5TZBFvUM6UigdE9hIVYTl5w==}
++    engines: {node: '>=20'}
++
++  p-timeout@3.2.0:
++    resolution: {integrity: sha512-rhIwUycgwwKcP9yTOOFK/AKsAopjjCakVqLHePO3CC6Mir1Z99xT+R63jZxAT5lFZLa2inS5h+ZS2GvR99/FBg==}
++    engines: {node: '>=8'}
++
++  p-timeout@7.0.2:
++    resolution: {integrity: sha512-prbX4Z3YszrFNgH+MW5Zoeq3baXrMtP/MQnFeET90UB/GtGcGDQ5Usg9OCy6ETjTTntOw1SL2z9fMPUppN3Guw==}
++    engines: {node: '>=20'}
+ 
+@@ -1222,2 +1333,5 @@
+
+     engines: {node: '>=4.0'}
++
++  zod@4.2.0:
++    resolution: {integrity: sha512-Bd5fw9wlIhtqCCxotZgdTOMwGm1a0u75wARVEY9HMs1X17trvA/lMi4+MGK5EUfYkXVTbX8UDiDKW4OgzHVUZw==}
+ 
+@@ -1390,2 +1504,4 @@
+
+ 
++  '@cfworker/json-schema@4.1.1': {}
++
+   '@emnapi/runtime@1.11.3':
+@@ -1500,2 +1616,44 @@
+
+     optional: true
++
++  '@langchain/core@1.1.48':
++    dependencies:
++      '@cfworker/json-schema': 4.1.1
++      '@standard-schema/spec': 1.1.0
++      js-tiktoken: 1.0.21
++      langsmith: 0.11.4
++      mustache: 4.2.0
++      p-queue: 6.6.2
++      zod: 4.2.0
++    transitivePeerDependencies:
++      - '@opentelemetry/api'
++      - '@opentelemetry/exporter-trace-otlp-proto'
++      - '@opentelemetry/sdk-trace-base'
++      - openai
++      - ws
++
++  '@langchain/langgraph-checkpoint@1.2.1(@langchain/core@1.1.48)':
++    dependencies:
++      '@langchain/core': 1.1.48
++
++  '@langchain/langgraph-sdk@1.12.8(@langchain/core@1.1.48)':
++    dependencies:
++      '@langchain/core': 1.1.48
++      '@langchain/protocol': 0.0.20
++      '@types/json-schema': 7.0.15
++      p-queue: 9.3.5
++      p-retry: 7.1.1
++
++  '@langchain/langgraph@1.5.3(@langchain/core@1.1.48)(zod@4.2.0)':
++    dependencies:
++      '@langchain/core': 1.1.48
++      '@langchain/langgraph-checkpoint': 1.2.1(@langchain/core@1.1.48)
++      '@langchain/langgraph-sdk': 1.12.8(@langchain/core@1.1.48)
++      '@langchain/protocol': 0.0.20
++      '@standard-schema/spec': 1.1.0
++      zod: 4.2.0
++    transitivePeerDependencies:
++      - react
++      - react-dom
++
++  '@langchain/protocol@0.0.20': {}
+ 
+@@ -1630,2 +1788,6 @@
+
+       tslib: 2.8.1
++
++  '@standard-schema/spec@1.1.0': {}
++
++  '@types/json-schema@7.0.15': {}
+ 
+@@ -1823,2 +1985,6 @@
+
+   event-target-shim@5.0.1: {}
++
++  eventemitter3@4.0.7: {}
++
++  eventemitter3@5.0.4: {}
+ 
+@@ -1961,2 +2127,4 @@
+
+ 
++  is-network-error@1.3.2: {}
++
+   is-property@1.0.2: {}
+@@ -1966,2 +2134,6 @@
+
+   joycon@3.1.1: {}
++
++  js-tiktoken@1.0.21:
++    dependencies:
++      base64-js: 1.5.1
+ 
+@@ -1998,2 +2170,6 @@
+
+ 
++  langsmith@0.11.4:
++    dependencies:
++      p-queue: 6.6.2
++
+   lie@3.3.0:
+@@ -2073,2 +2249,4 @@
+
+ 
++  mustache@4.2.0: {}
++
+   mysql2@3.24.6(@types/node@26.6.5):
+@@ -2122,2 +2300,24 @@
+
+   option@0.2.4: {}
++
++  p-finally@1.0.0: {}
++
++  p-queue@6.6.2:
++    dependencies:
++      eventemitter3: 4.0.7
++      p-timeout: 3.2.0
++
++  p-queue@9.3.5:
++    dependencies:
++      eventemitter3: 5.0.4
++      p-timeout: 7.0.2
++
++  p-retry@7.1.1:
++    dependencies:
++      is-network-error: 1.3.2
++
++  p-timeout@3.2.0:
++    dependencies:
++      p-finally: 1.0.0
++
++  p-timeout@7.0.2: {}
+ 
+@@ -2438 +2638,3 @@
+
+   xmlbuilder@10.1.1: {}
++
++  zod@4.2.0: {}

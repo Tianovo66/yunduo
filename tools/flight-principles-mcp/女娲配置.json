@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "flyask-flight-calculation": {
+      "type": "streamableHttp",
+      "url": "https://flyaskagent.cn/flight-principles/mcp",
+      "headers": {}
+    }
+  }
+}

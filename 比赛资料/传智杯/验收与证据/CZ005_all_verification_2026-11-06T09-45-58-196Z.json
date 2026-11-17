@@ -1,0 +1,74 @@
+{
+  "record_type": "independent_unified_report_verification",
+  "verified_at": "2026-11-06T10:16:12.715Z",
+  "inputs": [
+    {
+      "path": "比赛资料/传智杯/验收与证据/CZ005_all_2026-11-06T09-45-58-196Z.json",
+      "sha256": "dc3b34e4ff63a2c48ca4850ba84957c1b9951b7aff466b7940460ff0060490cb"
+    },
+    {
+      "path": "比赛资料/传智杯/验收与证据/CZ005_all_manifest_2026-11-06T09-45-58-196Z.json",
+      "sha256": "8bab5abe1ad2a45d4c55a66da9082cd0fa1cbe49ab3ad4bb02582beeff71a0e0"
+    },
+    {
+      "path": "比赛资料/传智杯/验收与证据/CZ005_百例执行总报告_2026-11-06T09-45-58-196Z.md",
+      "sha256": "ee02607eec50bc2587daabc7f897d622296755cd291fad517e913f4c799d4878"
+    },
+    {
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "sha256": "92053b107a4843a44f8e1aa7f623ca29de7870c66e0fba4d77a8ab6ae890be2c"
+    },
+    {
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "sha256": "461857694eb2315473050eee1e6f2aeb719b30051d6b6d24470ad530e1fa2dd7"
+    },
+    {
+      "path": "比赛资料/传智杯/验收与证据/CZ005_performance_2026-11-06T10-06-18-185Z.json",
+      "sha256": "c3502e3c2c58ef735131df55d21d6a36b1cf89c87869cb6722a44972d982dc44"
+    }
+  ],
+  "verifier_sha256": "c80ffe526bdecdfdedbf808c35a11ba3e6fa26f0b54aba83d3b553f337c14a58",
+  "checks": {
+    "unique_cases": 100,
+    "required_repetitions": 214,
+    "raw_recorded_repetitions": 214,
+    "raw_report_hashes_and_attempt_pointers_match": true,
+    "counts_match_raw_results": true,
+    "configured_model_audits_checked": true,
+    "current_sources_match_frozen_manifest": true,
+    "all_15_seeds_executed": true,
+    "product_slo_gap_retained": true
+  },
+  "summary": {
+    "defined": 100,
+    "required_repetitions": 214,
+    "recorded_attempts": 214,
+    "passed_cases": 91,
+    "failed_cases": 4,
+    "blocked_cases": 5,
+    "passed_attempts": 199,
+    "failed_attempts": 6,
+    "blocked_attempts": 9,
+    "measured_attempts": 9,
+    "real_model_calls": 125,
+    "reported_total_tokens": 270891,
+    "calls_without_total_token_usage": 3,
+    "seed_cases": 15,
+    "seed_cases_executed": 15
+  },
+  "failed_cases": [
+    "F009",
+    "R002",
+    "R005",
+    "M015"
+  ],
+  "blocked_cases": [
+    "P001",
+    "P002",
+    "P003",
+    "P004",
+    "P005"
+  ],
+  "semantic_failures_before_model_call": [],
+  "conclusion": "Execution evidence reconciled. Failed and blocked quality results remain; this is not production or expert acceptance."
+}

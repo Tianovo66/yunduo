@@ -1,0 +1,30 @@
+const test=require('node:test');
+const assert=require('node:assert/strict');
+const fs=require('node:fs/promises');
+const os=require('node:os');
+const path=require('node:path');
+const {createKnowledge}=require('../services/localKnowledge');
+test('refresh reuses unchanged files, serves the old complete index and swaps changes atomically',async t=>{
+ const root=await fs.mkdtemp(path.join(os.tmpdir(),'kb-refresh-'));t.after(()=>fs.rm(root,{recursive:true,force:true}));
+ const first=path.join(root,'设备.md'),second=path.join(root,'另一本.md');
+ await fs.writeFile(first,'MEL 原始设备清单依据。');await fs.writeFile(second,'另一本教材讲升力。');
+ let time=1,reads=0,gate;
+ const kb=createKnowledge({root,now:()=>time,fsImpl:{...fs,readFile:async(...args)=>{reads++;if(gate)await gate;return fs.readFile(...args);}}});
+ const initial=await kb.search('MEL 原则');assert.equal(reads,2);const id=initial[0].id;
+ await kb.refresh(true);assert.equal(reads,2);assert.equal((await kb.search('MEL 原则'))[0].id,id);
+ await fs.writeFile(first,'MEL 更新后的设备清单，长度改变。');time+=60001;
+ let release;gate=new Promise(resolve=>{release=resolve;});
+ const during=await kb.search('MEL 原则');assert.equal(during[0].id,id);assert.equal(kb.stats().refreshing,true);
+ const completed=kb.refresh(true);release();await completed;gate=null;
+ assert.equal(reads,3);assert.notEqual((await kb.search('MEL 原则'))[0].id,id);
+ await fs.unlink(second);await kb.refresh(true);assert.equal(kb.stats().files,1);
+});
+test('failed background refresh is observable and does not discard the last successful index',async t=>{
+ const root=await fs.mkdtemp(path.join(os.tmpdir(),'kb-error-'));t.after(()=>fs.rm(root,{recursive:true,force:true}));
+ await fs.writeFile(path.join(root,'设备.md'),'MEL 的实际依据。');let broken=false,time=1,notified=false;
+ const kb=createKnowledge({root,now:()=>time,onRefreshError:()=>{notified=true;},fsImpl:{...fs,realpath:async p=>{if(broken)throw Error('unavailable');return fs.realpath(p);}}});
+ const first=await kb.search('MEL');broken=true;time+=60001;
+ assert.equal((await kb.search('MEL'))[0].id,first[0].id);
+ await new Promise(resolve=>setImmediate(resolve));assert.equal(notified,true);assert.ok(kb.stats().refresh_error);
+ broken=false;await kb.refresh(true);assert.equal(kb.stats().refresh_error,null);
+});

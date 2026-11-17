@@ -1,0 +1,18 @@
+{
+  "checked_at": "2026-10-30T14:51:23.710Z",
+  "mode": "read_only_preflight",
+  "model": {
+    "provider": "local",
+    "name": "spark-x2.6",
+    "endpoint_present": true,
+    "key_present": true
+  },
+  "database": {
+    "credentials_present": true,
+    "test_database": "flyask_test",
+    "safe_distinct_test_name": true,
+    "reachable": false,
+    "error_code": "ECONNREFUSED"
+  },
+  "tracing_enabled": false
+}

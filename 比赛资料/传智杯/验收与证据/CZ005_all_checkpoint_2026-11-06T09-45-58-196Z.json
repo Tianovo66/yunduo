@@ -1,0 +1,32 @@
+{
+  "manifest": "比赛资料/传智杯/验收与证据/CZ005_all_manifest_2026-11-06T09-45-58-196Z.json",
+  "active_phase": null,
+  "phases": [
+    {
+      "name": "isolated",
+      "report": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "exit_code": 0,
+      "signal": null,
+      "script": "tools/run_cz005.cjs",
+      "argv": []
+    },
+    {
+      "name": "live",
+      "report": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "exit_code": 1,
+      "signal": null,
+      "script": "tools/run_cz005_live.cjs",
+      "argv": [
+        "F004,F006,F007,F009,F010,F013,F019,R002,R003,R004,R005,R007,R015,R018,M001,M002,M003,M005,M013,M015,S008,S010,S014"
+      ]
+    },
+    {
+      "name": "performance",
+      "report": "比赛资料/传智杯/验收与证据/CZ005_performance_2026-11-06T10-06-18-185Z.json",
+      "exit_code": 0,
+      "signal": null,
+      "script": "tools/run_cz005_performance.cjs",
+      "argv": []
+    }
+  ]
+}

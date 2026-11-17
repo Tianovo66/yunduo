@@ -1,0 +1,39 @@
+{
+  "formal_counts": {
+    "02_": 172,
+    "03_": 322,
+    "04_": 322
+  },
+  "removed_old_paths": 166,
+  "paired_questions": 322,
+  "source_pages_valid": true,
+  "stem_fingerprints_valid": true,
+  "core_conditions_nonempty": 172,
+  "formula_profiles": 44,
+  "unreviewed": 816,
+  "original_answer_missing": [
+    "Q-HWK-011",
+    "Q-HWK-012",
+    "Q-HWK-013",
+    "Q-HWK-014",
+    "Q-HWK-015",
+    "Q-HWK-016",
+    "Q-HWK-017",
+    "Q-HWK-018",
+    "Q-HWK-019",
+    "Q-HWK-050",
+    "Q-HWK-051",
+    "Q-HWK-052",
+    "Q-HWK-053",
+    "Q-HWK-204",
+    "Q-HWK-205",
+    "Q-HWK-206"
+  ],
+  "retrieval_queries": 32,
+  "retrieval_hit_at_1": 26,
+  "retrieval_hit_at_5": 32,
+  "eligible_export_count": 0,
+  "scope_limited": [
+    "KP-C03-007"
+  ]
+}

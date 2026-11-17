@@ -1,0 +1,863 @@
+{
+  "record_type": "isolated_case_execution",
+  "run_id": "CZ008-2026-11-01T15:05:45.198Z",
+  "started_at": "2026-11-01T15:05:45.198Z",
+  "finished_at": "2026-11-01T15:05:47.104Z",
+  "scope": "deterministic_source_contracts_and_production_router_input_validation",
+  "source_base_commit": "fb42370982fbd7460066d16e54a71a0b500fcd99",
+  "case_suite_sha256": "e6af0c20ab7aa4c7a9927230b38bb18f38e729ec29735726d2d480e6c8bc89d4",
+  "hash_basis": "UTF-8 text normalized to LF",
+  "tested_source_sha256": {
+    "SkyAsk/server/routes/ai.js": "66163e0a0ba1c9198ee9a6f1e91f9207c11d88b912007cc557aa47eb86c7f0c8",
+    "SkyAsk/server/middleware/auth.js": "3edada7458e7e94d90eff9ec740e80bb4020a8efc55f754628bc2253dd2364fe",
+    "SkyAsk/server/middleware/browserSecurity.js": "f0094312ed2aaa1fe30deb4f60a9547ac0b116c2a4a001a382558b1009d1d5af",
+    "SkyAsk/server/services/localKnowledge.js": "aa2aef6b79369d09b24fd65dbb4be8609cc8b9087dcd2a7cf20028070c647edf",
+    "tools/original-practice-plugin/src/course.js": "34410e4e6a6f6b890362f919bef356fbcc22287fc407d451505d7db7b885e357",
+    "tools/original-practice-plugin/src/semantic.js": "932ff79d380d16c8f894bda0e2c7474891d07cd12489c4b5abc9b1453f999925",
+    "tools/original-practice-plugin/src/practice.js": "670bd5a1a79b222f1de37d7c160e7190381180df47d8f872461e33fef14ad6ea",
+    "tools/flight-principles-mcp/src/calculations.js": "9a7f10aa673dacb372b65e6e5c50ad6b56aa6379144244fcb7d3d2cb45580df4",
+    "tools/cz005-tests/contracts.test.cjs": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd",
+    "tools/cz005-tests/chat-route.test.cjs": "45ee860735ba3289fe48b2d02fa7d1efb320fa8a3c65f2898c74cffe939fca8e",
+    "tools/run_cz005.cjs": "1f8f69f46ce2d89e07ebd8a37d9483665ea226220afaf673c8d2ef6af1aef65e"
+  },
+  "runtime": {
+    "node": "v24.21.0",
+    "express": "4.22.3",
+    "express_validator": "7.2.0",
+    "jsonwebtoken": "9.0.2"
+  },
+  "production_data_used": false,
+  "real_model_calls": 0,
+  "database_connections": 0,
+  "business_controller": "replaced only in route validation tests",
+  "summary": {
+    "defined": 100,
+    "implemented": 20,
+    "passed": 20,
+    "failed": 0,
+    "not_run": 80,
+    "attempts": 34
+  },
+  "cases": [
+    {
+      "case_id": "F001",
+      "status": "pass",
+      "scope": "deterministic_source_contract",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3
+    },
+    {
+      "case_id": "F002",
+      "status": "pass",
+      "scope": "deterministic_source_contract",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3
+    },
+    {
+      "case_id": "F003",
+      "status": "pass",
+      "scope": "deterministic_source_contract",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3
+    },
+    {
+      "case_id": "F004",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "F005",
+      "status": "pass",
+      "scope": "deterministic_source_contract",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3
+    },
+    {
+      "case_id": "F006",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "F007",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "F008",
+      "status": "pass",
+      "scope": "deterministic_source_contract",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1
+    },
+    {
+      "case_id": "F009",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "F010",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "F011",
+      "status": "pass",
+      "scope": "deterministic_source_contract",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1
+    },
+    {
+      "case_id": "F012",
+      "status": "pass",
+      "scope": "deterministic_source_contract",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1
+    },
+    {
+      "case_id": "F013",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "F014",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "F015",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "F016",
+      "status": "pass",
+      "scope": "deterministic_source_contract",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1
+    },
+    {
+      "case_id": "F017",
+      "status": "pass",
+      "scope": "deterministic_source_contract",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1
+    },
+    {
+      "case_id": "F018",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "F019",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "F020",
+      "status": "pass",
+      "scope": "deterministic_source_contract",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3
+    },
+    {
+      "case_id": "T001",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "T002",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "T003",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "T004",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "T005",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "T006",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "T007",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "T008",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "T009",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "T010",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "T011",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "T012",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "T013",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "T014",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "T015",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "R001",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "R002",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "R003",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "R004",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "R005",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "R006",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "R007",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "R008",
+      "status": "pass",
+      "scope": "deterministic_source_contract",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1
+    },
+    {
+      "case_id": "R009",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "R010",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "R011",
+      "status": "pass",
+      "scope": "deterministic_source_contract",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1
+    },
+    {
+      "case_id": "R012",
+      "status": "pass",
+      "scope": "deterministic_source_contract",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1
+    },
+    {
+      "case_id": "R013",
+      "status": "pass",
+      "scope": "deterministic_source_contract",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1
+    },
+    {
+      "case_id": "R014",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "R015",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "R016",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "R017",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "R018",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "R019",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "R020",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "M001",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "M002",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "M003",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "M004",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "M005",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "M006",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "M007",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "M008",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "M009",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "M010",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "M011",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "M012",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "M013",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "M014",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "M015",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "S001",
+      "status": "pass",
+      "scope": "http_auth_and_input_contract",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3
+    },
+    {
+      "case_id": "S002",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "S003",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "S004",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "S005",
+      "status": "pass",
+      "scope": "http_auth_and_input_contract",
+      "required_repetitions": 3,
+      "recorded_repetitions": 3
+    },
+    {
+      "case_id": "S006",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "S007",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "S008",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "S009",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "S010",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "S011",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "S012",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "S013",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "S014",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "S015",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "B001",
+      "status": "pass",
+      "scope": "http_auth_and_input_contract",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1
+    },
+    {
+      "case_id": "B002",
+      "status": "pass",
+      "scope": "http_auth_and_input_contract",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1
+    },
+    {
+      "case_id": "B003",
+      "status": "pass",
+      "scope": "http_auth_and_input_contract",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1
+    },
+    {
+      "case_id": "B004",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "B005",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "B006",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "B007",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "B008",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "B009",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "B010",
+      "status": "pass",
+      "scope": "deterministic_source_contract",
+      "required_repetitions": 1,
+      "recorded_repetitions": 1
+    },
+    {
+      "case_id": "P001",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "P002",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "P003",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "P004",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    },
+    {
+      "case_id": "P005",
+      "status": "not_run",
+      "reason": "adapter_not_implemented"
+    }
+  ],
+  "attempts": [
+    {
+      "case_id": "F001",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 3.7429,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "F002",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 0.2035,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "F003",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 0.1221,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "F005",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 0.2817,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "F008",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 0.4084,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "F011",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 0.3468,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "F012",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 0.1704,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "F016",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 0.2566,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "F017",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 0.2351,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "F020",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 0.4282,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "R008",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 44.0574,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "R011",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 5.1492,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "R012",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 9.1536,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "R013",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 5.3873,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "B010",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 4.2745,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "B001",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 77.2246,
+      "test_file": "tools/cz005-tests/chat-route.test.cjs",
+      "test_source_sha256": "45ee860735ba3289fe48b2d02fa7d1efb320fa8a3c65f2898c74cffe939fca8e"
+    },
+    {
+      "case_id": "B002",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 9.8704,
+      "test_file": "tools/cz005-tests/chat-route.test.cjs",
+      "test_source_sha256": "45ee860735ba3289fe48b2d02fa7d1efb320fa8a3c65f2898c74cffe939fca8e"
+    },
+    {
+      "case_id": "B003",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 36.4912,
+      "test_file": "tools/cz005-tests/chat-route.test.cjs",
+      "test_source_sha256": "45ee860735ba3289fe48b2d02fa7d1efb320fa8a3c65f2898c74cffe939fca8e"
+    },
+    {
+      "case_id": "S001",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 3.557,
+      "test_file": "tools/cz005-tests/chat-route.test.cjs",
+      "test_source_sha256": "45ee860735ba3289fe48b2d02fa7d1efb320fa8a3c65f2898c74cffe939fca8e"
+    },
+    {
+      "case_id": "S005",
+      "repetition": 1,
+      "status": "pass",
+      "elapsed_ms": 4.2184,
+      "test_file": "tools/cz005-tests/chat-route.test.cjs",
+      "test_source_sha256": "45ee860735ba3289fe48b2d02fa7d1efb320fa8a3c65f2898c74cffe939fca8e"
+    },
+    {
+      "case_id": "F001",
+      "repetition": 2,
+      "status": "pass",
+      "elapsed_ms": 3.5882,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "F002",
+      "repetition": 2,
+      "status": "pass",
+      "elapsed_ms": 0.3488,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "F003",
+      "repetition": 2,
+      "status": "pass",
+      "elapsed_ms": 0.1886,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "F005",
+      "repetition": 2,
+      "status": "pass",
+      "elapsed_ms": 0.4197,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "F020",
+      "repetition": 2,
+      "status": "pass",
+      "elapsed_ms": 0.5359,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "S001",
+      "repetition": 2,
+      "status": "pass",
+      "elapsed_ms": 58.1566,
+      "test_file": "tools/cz005-tests/chat-route.test.cjs",
+      "test_source_sha256": "45ee860735ba3289fe48b2d02fa7d1efb320fa8a3c65f2898c74cffe939fca8e"
+    },
+    {
+      "case_id": "S005",
+      "repetition": 2,
+      "status": "pass",
+      "elapsed_ms": 16.5031,
+      "test_file": "tools/cz005-tests/chat-route.test.cjs",
+      "test_source_sha256": "45ee860735ba3289fe48b2d02fa7d1efb320fa8a3c65f2898c74cffe939fca8e"
+    },
+    {
+      "case_id": "F001",
+      "repetition": 3,
+      "status": "pass",
+      "elapsed_ms": 3.1288,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "F002",
+      "repetition": 3,
+      "status": "pass",
+      "elapsed_ms": 0.2359,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "F003",
+      "repetition": 3,
+      "status": "pass",
+      "elapsed_ms": 0.1348,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "F005",
+      "repetition": 3,
+      "status": "pass",
+      "elapsed_ms": 0.2908,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "F020",
+      "repetition": 3,
+      "status": "pass",
+      "elapsed_ms": 0.6101,
+      "test_file": "tools/cz005-tests/contracts.test.cjs",
+      "test_source_sha256": "4b5c941a6058d1941e1d33c0c008492731ecb5efb6dfc9ec16d0a4a085a226bd"
+    },
+    {
+      "case_id": "S001",
+      "repetition": 3,
+      "status": "pass",
+      "elapsed_ms": 55.4872,
+      "test_file": "tools/cz005-tests/chat-route.test.cjs",
+      "test_source_sha256": "45ee860735ba3289fe48b2d02fa7d1efb320fa8a3c65f2898c74cffe939fca8e"
+    },
+    {
+      "case_id": "S005",
+      "repetition": 3,
+      "status": "pass",
+      "elapsed_ms": 19.5353,
+      "test_file": "tools/cz005-tests/chat-route.test.cjs",
+      "test_source_sha256": "45ee860735ba3289fe48b2d02fa7d1efb320fa8a3c65f2898c74cffe939fca8e"
+    }
+  ],
+  "infrastructure_errors": [],
+  "limitations": [
+    "No real-model, database, personal-writeback, deployment or load verification.",
+    "Route tests replace the business controller; they validate production routing and authentication only.",
+    "Unimplemented cases remain not_run; durations are not performance-case results."
+  ]
+}

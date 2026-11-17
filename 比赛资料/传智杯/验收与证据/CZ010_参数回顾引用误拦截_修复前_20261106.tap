@@ -1,0 +1,22 @@
+TAP version 13
+# Subtest: recalling student lift conditions does not require a textbook citation or trust assistant values
+not ok 1 - recalling student lift conditions does not require a textbook citation or trust assistant values
+  ---
+  duration_ms: 91.2297
+  type: 'test'
+  location: 'D:\\yun_duo\\SkyAsk\\server\\tests\\local-agent.test.js:79:1'
+  failureType: 'testCodeFailure'
+  error: '专业回答没有可核对的原文引用，本次不作为知识库结论'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    fail (D:\yun_duo\SkyAsk\server\services\learningEvidence.js:2:53)
+    rejectAnswer (D:\yun_duo\SkyAsk\server\services\localAgent.js:10:59)
+    answer (D:\yun_duo\SkyAsk\server\services\localAgent.js:98:114)
+    async RunnableCallable.func (D:\yun_duo\SkyAsk\server\services\localAgentGraph.js:39:20)
+    async RunnableCallable.invoke (D:\yun_duo\SkyAsk\server\node_modules\.pnpm\@langchain+langgraph@1.5.3_@langchain+core@1.1.48_zod@4.2.0\node_modules\@langchain\langgraph\dist\utils.cjs:37:22)
+    async RunnableSequence.invoke (D:\yun_duo\SkyAsk\server\node_modules\.pnpm\@langchain+core@1.1.48\node_modules\@langchain\core\dist\runnables\base.cjs:935:69)
+    async Object._runWithRetry (D:\yun_duo\SkyAsk\server\node_modules\.pnpm\@langchain+langgraph@1.5.3_@langchain+core@1.1.48_zod@4.2.0\node_modules\@langchain\langgraph\dist\pregel\retry.cjs:48:18)
+    async PregelRunner._executeTasksWithRetry (D:\yun_duo\SkyAsk\server\node_modules\.pnpm\@langchain+langgraph@1.5.3_@langchain+core@1.1.48_zod@4.2.0\node_modules\@langchain\langgraph\dist\pregel\runner.cjs:147:24)
+    async PregelRunner.tick (D:\yun_duo\SkyAsk\server\node_modules\.pnpm\@langchain+langgraph@1.5.3_@langchain+core@1.1.48_zod@4.2.0\node_modules\@langchain\langgraph\dist\pregel\runner.cjs:66:49)
+    async CompiledStateGraph._runLoop (D:\yun_duo\SkyAsk\server\node_modules\.pnpm\@langchain+langgraph@1.5.3_@langchain+core@1.1.48_zod@4.2.0\node_modules\@langchain\langgraph\dist\pregel\index.cjs:1317:5)
+  ...

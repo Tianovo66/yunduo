@@ -1,0 +1,21 @@
+[Unit]
+Description=Yun Duo Flight Principles Teaching MCP
+After=network.target
+
+[Service]
+Type=simple
+DynamicUser=yes
+WorkingDirectory=/opt/yun-duo-flight-principles
+# Confirm the server's node path before installing this unit.
+ExecStart=/usr/bin/node /opt/yun-duo-flight-principles/src/server.js --http
+EnvironmentFile=/etc/yun-duo-flight-principles.env
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

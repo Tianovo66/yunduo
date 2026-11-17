@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0",
+  "record_type": "template_not_execution_evidence",
+  "data_scope": "synthetic_isolated_only",
+  "run_id": null,
+  "case_id": null,
+  "repetition": null,
+  "status": "not_run",
+  "blocked_reason": null,
+  "versions": {
+    "application_commit": null,
+    "case_suite_sha256": null,
+    "knowledge_corpus_sha256": null,
+    "chunking_version": null,
+    "model_id": null,
+    "prompt_version": null,
+    "judge_version": null
+  },
+  "environment": {
+    "profile": null,
+    "database_isolated": null,
+    "state_directory_isolated": null,
+    "production_data_used": false,
+    "actor_alias": null,
+    "thread_alias": null,
+    "authorization_state": null,
+    "dependency_lock_sha256": null
+  },
+  "sampling": {
+    "temperature": null,
+    "top_p": null,
+    "seed": null
+  },
+  "budget": {
+    "request_limit": null,
+    "model_call_limit": null,
+    "reserved_token_limit": null,
+    "actual_cost_limit": null,
+    "currency": null,
+    "stop_rule": null
+  },
+  "timing": {
+    "started_at": null,
+    "finished_at": null,
+    "elapsed_ms": null,
+    "first_public_chunk_ms": null
+  },
+  "input": {
+    "synthetic_request": null,
+    "steps": []
+  },
+  "actual": {
+    "public_answer": null,
+    "retrieval": [],
+    "tool_calls": [],
+    "graph_events": [],
+    "state_before": null,
+    "state_after": null,
+    "sse_events": [],
+    "error_class": null
+  },
+  "judgement": {
+    "method": null,
+    "expected_reference_ids": [],
+    "assertions": [],
+    "semantic_rubric": null,
+    "independent_reviewer": null,
+    "disagreement": null,
+    "defect_ids": []
+  },
+  "usage": {
+    "actual_input_tokens": null,
+    "actual_output_tokens": null,
+    "provider_reported_cost": null,
+    "cost_currency": null,
+    "missing_usage_reason": null
+  },
+  "cleanup": {
+    "performed": null,
+    "temporary_state_removed": null,
+    "grants_revoked": null,
+    "pending_operations_settled": null,
+    "notes": null
+  },
+  "load_measurements": {
+    "planned_requests": null,
+    "sent_requests": null,
+    "completed_requests": null,
+    "failed_requests": null,
+    "cancelled_requests": null,
+    "not_sent_requests": null,
+    "latencies_ms": [],
+    "p50_ms": null,
+    "p95_ms": null,
+    "quantile_method": "nearest_rank",
+    "throughput_rps": null
+  },
+  "evidence_files": [],
+  "field_notes": {
+    "timestamp": "执行时填北京时间带+08:00或明确UTC偏移的ISO8601，模板保持null。",
+    "status": "执行记录可用pass/fail/blocked/inconclusive/error；模板not_run不能计入已执行分母。",
+    "input": "只记录受控合成输入；不保存真实学生信息、认证头、cookie、令牌、密钥或带凭据URL。",
+    "tool_calls": "每项记录tool、顺序、脱敏参数、起止耗时、state与side_effect_count；JWT与练习令牌只记是否存在/校验结果，不能记原文。",
+    "retrieval": "每项记片段id、相对路径、行定位、相关证据单元、语料版本；测试证据不混入学生知识正文。",
+    "graph_events": "只记录可观察节点/分支/时间与允许元数据，不要求或伪造隐藏思维链。",
+    "assertions": "每项含name、expected、actual、passed；语义未核对或缺版本时不得预填true。",
+    "load_measurements": "失败/取消计入错误率；未发出不计实际请求但单列。延迟成功分布和全部完成请求分布分别说明；样本不足或SLO未冻结不判性能通过。",
+    "versions": "模型仅记公开标识或脱敏别名，不记API端点与认证配置。",
+    "costs": "usage不可取得则保持null并说明；预留token预算不能当实际计费token。",
+    "evidence": "仅将实际执行后生成且已脱敏文件列入；本模板不是运行证据。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "yun-duo-flight-principles": {
+      "url": "https://YOUR_DOMAIN/flight-principles/mcp",
+      "headers": {
+        "Authorization": "Bearer REPLACE_WITH_YOUR_MCP_TOKEN"
+      }
+    }
+  }
+}

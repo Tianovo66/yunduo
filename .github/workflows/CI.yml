@@ -1,0 +1,81 @@
+name: 云朵协作
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  frontend-check:
+    name: 前端类型与代码检查
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: 获取代码
+        uses: actions/checkout@v6
+
+      - name: 安装 pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10
+
+      - name: 安装 Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: 22
+
+      - name: 安装前端依赖
+        working-directory: SkyAsk
+        run: pnpm install --frozen-lockfile
+
+      - name: 检查类型和代码规范
+        working-directory: SkyAsk
+        run: pnpm check
+
+  isolated-agent-regression:
+    name: 智能体与练习隔离回归
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: 获取代码
+        uses: actions/checkout@v6
+
+      - name: 安装 pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10
+
+      - name: 安装 Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: 22
+
+      - name: 安装后端依赖
+        working-directory: SkyAsk/server
+        run: pnpm install --frozen-lockfile
+
+      # 显式白名单：不运行真实模型、数据库、负载或发布脚本。
+      - name: 运行隔离回归
+        run: >-
+          node --test
+          tools/cz005-tests/contracts.test.cjs
+          tools/cz005-tests/chat-route.test.cjs
+          tools/cz005-tests/agent-core.test.cjs
+          tools/cz005-tests/practice-lifecycle.test.cjs
+          tools/cz005-tests/retrieval-boundaries.test.cjs
+          tools/cz005-tests/remaining-contracts.test.cjs
+          tools/cz005-tests/http-completion.test.cjs
+          tools/cz005-tests/rag-completion.test.cjs
+          SkyAsk/server/tests/agent-context.test.js
+          SkyAsk/server/tests/local-agent.test.js
+          tools/cz005-tests/numeric-oracle.test.cjs
+
+      - name: 运行练习插件兼容回归
+        working-directory: tools/original-practice-plugin
+        run: node --test test/aviation.test.js test/practice.test.js test/template-coverage.test.js

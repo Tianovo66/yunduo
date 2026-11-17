@@ -1,0 +1,65 @@
+{
+  "record_type": "lift_calculation_fix_verification",
+  "verified_at": "2026-11-06T07:27:52.254Z",
+  "input_report": {
+    "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T07-19-51-480Z.json",
+    "sha256": "7682c6c77fd2e5be1eb6729eac7b768c5384b79925e2da336f1ac1f5654ec608",
+    "summary": {
+      "cases": 2,
+      "attempts": 4,
+      "passed_attempts": 3,
+      "failed_attempts": 1,
+      "real_model_calls": 22
+    }
+  },
+  "missing_density_check": "pass",
+  "calculation_checks": [
+    {
+      "case_id": "M001",
+      "repetition": 1,
+      "numeric_turns_passed": true,
+      "whole_case_status": "fail",
+      "last_turn_error": "当前输入或知识依据无法完成请求，请检查条件后重试。"
+    },
+    {
+      "case_id": "M001",
+      "repetition": 2,
+      "numeric_turns_passed": true,
+      "whole_case_status": "pass",
+      "last_turn_error": null
+    },
+    {
+      "case_id": "M001",
+      "repetition": 3,
+      "numeric_turns_passed": true,
+      "whole_case_status": "pass",
+      "last_turn_error": null
+    }
+  ],
+  "current_local_regression": {
+    "path": "比赛资料/传智杯/验收与证据/CZ010_确定性计算最终隔离回归_20261106.tap",
+    "sha256": "9e5f6e727cd386103e637596c26aab737f8a3c519911832d30059dd02b542bfc",
+    "tests": 96,
+    "passed": 96,
+    "failed": 0
+  },
+  "post_model_run_changes": [
+    {
+      "path": "SkyAsk/server/services/liftCalculation.js",
+      "model_run_sha256": "84cc5ea78c66e763f979bab89d9d7ecd85eaabdcfc802f8b4ba8636e437e56be",
+      "current_sha256": "ba28ed9465c21106c2d57ded713626d880bd0b7566254b3187721a5bd9a866f6"
+    },
+    {
+      "path": "SkyAsk/server/tests/local-agent.test.js",
+      "model_run_sha256": "f2fadf5e8602a3fb16cad7f8a4dc4740115bf5397b6995e9f2d835ddff1932a2",
+      "current_sha256": "1a93513157614d70121eacfefdd1286092269ee5527b013821055c926cc0ec02"
+    }
+  ],
+  "limitations": [
+    "The real-model report binds the arithmetic fix BEFORE the later unit/type boundary hardening and compound-request exclusions.",
+    "The final adapter and tests were verified by 96 isolated regressions; final-version real-model acceptance is still outstanding.",
+    "M001 repetition 1 failed on the fifth turn with a public 422 message; arithmetic success does not close that conversation failure.",
+    "The configured model performs planning; recognized lift numeric results are computed and rendered by the existing deterministic calculation tool.",
+    "No production deployment, independent aviation review, or real database acceptance is established here."
+  ]
+}

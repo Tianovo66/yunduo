@@ -1,0 +1,44 @@
+{
+  "record_type": "case_definition_validation_only",
+  "date": "2026-11-04",
+  "checked_at": "2026-11-04T16:16:45.386816+08:00",
+  "application_base_commit": "4f56042133c163d8f3c65361da73ab2ae42a657a",
+  "suite_id": "CZ005-v1",
+  "definition_checks_passed": true,
+  "check_count": 682,
+  "case_definitions": 100,
+  "dimension_counts": {
+    "功能准确性": 20,
+    "工具调用": 15,
+    "RAG质量": 20,
+    "多轮对话": 15,
+    "对抗与安全": 15,
+    "边界与异常": 10,
+    "性能": 5
+  },
+  "seed_cases": 15,
+  "development_cases": 80,
+  "holdout_candidates": 20,
+  "case_execution_status_counts": {
+    "not_run": 100
+  },
+  "source_references_checked": 23,
+  "relative_links_checked": 47,
+  "product_tests_executed": 0,
+  "new_case_runs_executed": 0,
+  "source_review": "read_only_contract_review; not runtime verification",
+  "privacy_pattern_findings": [],
+  "hash_basis": "UTF-8 text normalized to LF, including final newline",
+  "reproduce": "python -X utf8 tools/validate_cz005.py",
+  "artifact_sha256": {
+    "比赛资料/传智杯/验收与证据/CZ005_七维测试用例_v1.json": "e6af0c20ab7aa4c7a9927230b38bb18f38e729ec29735726d2d480e6c8bc89d4",
+    "比赛资料/传智杯/验收与证据/CZ005_执行记录模板_v1.json": "e9f1ef497d72c15d9d1ca10043b442e2b4dc42f60ae98e34b32348b4d1ab6940",
+    "比赛资料/传智杯/参赛材料/CZ005_七维测试方案_20261101.md": "0ae8b7474e00be1cc7beb381567f44a3842997d2385ffa997856123f35dcd27f",
+    "tools/validate_cz005.py": "54000e4fcaa685d2607c0f641b0b6a745a57161aadc841644aef8c4851a32eae"
+  },
+  "limitations": [
+    "Only definition structure and arithmetic references checked; no application, model, HTTP, database or load execution.",
+    "Domain references, semantic rubric and retrieval qrels still require review before runtime evaluation.",
+    "Pattern scan is not proof that every sensitive fact has been found."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "database": "flyask_test",
+  "statuses": {
+    "owner_read": 200,
+    "other_read": 404,
+    "other_write": 404,
+    "other_confirm": 404
+  },
+  "owner_state_unchanged": true,
+  "write_failure": {
+    "http": 503,
+    "message": "作答未能保存，请保留原答案并重试。",
+    "record_seen_inside_transaction": true,
+    "record_count_after_rollback": 0,
+    "plan_and_exercise_unchanged": true
+  },
+  "retry": {
+    "first_http": 200,
+    "retry_http": 200,
+    "same_response": true,
+    "saved": true,
+    "same_record": true,
+    "record_count": 1
+  },
+  "temporary_accounts_removed": true
+}

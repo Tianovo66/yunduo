@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "yun-duo-flight-principles": {
+      "command": "node",
+      "args": ["D:/yun_duo/tools/flight-principles-mcp/src/server.js"]
+    }
+  }
+}

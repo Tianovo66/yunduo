@@ -1,0 +1,118 @@
+[
+  {
+    "name": "calculate_mach",
+    "input": {
+      "true_airspeed": 900,
+      "airspeed_unit": "km/h",
+      "speed_of_sound": 295,
+      "sound_speed_unit": "m/s"
+    },
+    "output": {
+      "tool": "calculate_mach",
+      "result": {
+        "quantity": "mach",
+        "value": 0.847457627118644,
+        "unit": "1"
+      },
+      "formula": "M = V_TAS / a",
+      "inputs_si": {
+        "true_airspeed_m_s": 250,
+        "speed_of_sound_m_s": 295
+      },
+      "assumptions": [
+        "速度为相对空气的真空速，不是地速、指示空速或校准空速。",
+        "声速由用户提供，已对应同一当地空气状态；本工具不根据高度猜测声速。"
+      ],
+      "explanation": "250 m/s ÷ 295 m/s = 0.847457627118644，低于当地声速。",
+      "purpose": "教学计算，不提供机型运行性能或真实飞行操作决策。",
+      "references": [
+        {
+          "title": "NASA Role of the Mach Number",
+          "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/role-of-the-mach-number/"
+        }
+      ],
+      "sonic_relation": "低于当地声速"
+    }
+  },
+  {
+    "name": "calculate_lift",
+    "input": {
+      "solve_for": "lift_n",
+      "density_kg_m3": 1.2,
+      "true_airspeed": 180,
+      "airspeed_unit": "km/h",
+      "wing_area_m2": 20,
+      "lift_coefficient": 0.8
+    },
+    "output": {
+      "tool": "calculate_lift",
+      "result": {
+        "quantity": "lift_n",
+        "value": 24000,
+        "unit": "N"
+      },
+      "formula": "L = 0.5 × ρ × V_TAS² × S × C_L",
+      "inputs_si": {
+        "density_kg_m3": 1.2,
+        "true_airspeed_m_s": 50,
+        "wing_area_m2": 20,
+        "lift_coefficient": 0.8
+      },
+      "assumptions": [
+        "采用准定常升力关系，输入升力系数应适用于当前流动状态和构型。",
+        "本工具计算非负升力大小，面积为机翼参考面积，速度为真空速。",
+        "不推断迎角与升力系数关系，不模拟失速后流动，也不默认升力等于重量。"
+      ],
+      "explanation": "按给定条件求得 lift_n = 24000 N。",
+      "purpose": "教学计算，不提供机型运行性能或真实飞行操作决策。",
+      "references": [
+        {
+          "title": "NASA Lift Equation",
+          "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation-2/"
+        }
+      ]
+    }
+  },
+  {
+    "name": "calculate_stall_speed_ratio",
+    "input": {
+      "load_factor": 4,
+      "baseline_stall_speed": 60,
+      "speed_unit": "kt"
+    },
+    "output": {
+      "tool": "calculate_stall_speed_ratio",
+      "result": {
+        "quantity": "stall_speed_ratio",
+        "value": 2,
+        "unit": "1"
+      },
+      "formula": "V_s,n / V_s,1 = sqrt(n)",
+      "inputs_si": {
+        "load_factor": 4,
+        "baseline_stall_speed_m_s": 30.866666666666667
+      },
+      "assumptions": [
+        "基准速度为1g失速速度；只比较正载荷因数。",
+        "重量、构型、空气密度和最大升力系数保持不变，速度口径一致。",
+        "这是教学关系，不适用于直接确定实际机型的安全速度或操纵限制。"
+      ],
+      "explanation": "在这些假设下，失速速度为1g基准的 2 倍。",
+      "purpose": "教学计算，不提供机型运行性能或真实飞行操作决策。",
+      "references": [
+        {
+          "title": "FAA Pilot’s Handbook of Aeronautical Knowledge Chapter 5",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/phak/07_phak_ch5.pdf"
+        }
+      ],
+      "stall_speed": {
+        "value": 61.733333333333334,
+        "unit": "m/s"
+      },
+      "stall_speed_in_input_unit": {
+        "value": 120,
+        "unit": "kt"
+      }
+    }
+  }
+]

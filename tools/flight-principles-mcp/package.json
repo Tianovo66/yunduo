@@ -1,0 +1,14 @@
+{
+  "name": "yun-duo-flight-principles-mcp",
+  "version": "1.1.0",
+  "private": true,
+  "description": "云朵飞行原理教学计算：无数据库、无外部依赖",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/calculation-server.js",
+    "start:http": "node src/calculation-server.js --http",
+    "test": "node --test",
+    "export": "node scripts/export.mjs"
+  }
+}

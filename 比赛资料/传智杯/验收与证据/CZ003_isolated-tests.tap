@@ -1,0 +1,148 @@
+TAP version 13
+# Subtest: history removes unrelated turns and repeated source footers, preserving the current input verbatim
+ok 1 - history removes unrelated turns and repeated source footers, preserving the current input verbatim
+  ---
+  duration_ms: 5.0598
+  type: 'test'
+  ...
+# Subtest: short follow-ups retain the recent turn, and source questions retain its document name
+ok 2 - short follow-ups retain the recent turn, and source questions retain its document name
+  ---
+  duration_ms: 1.5711
+  type: 'test'
+  ...
+# Subtest: budget fitting drops old complete turns without splitting a live tool exchange or current input
+ok 3 - budget fitting drops old complete turns without splitting a live tool exchange or current input
+  ---
+  duration_ms: 2.913
+  type: 'test'
+  ...
+# Subtest: structured evidence and the latest turn remain intact; available output budget can be used
+ok 4 - structured evidence and the latest turn remain intact; available output budget can be used
+  ---
+  duration_ms: 3.9463
+  type: 'test'
+  ...
+# Subtest: structured trimming preserves the latest full exchange before an enriched current input
+ok 5 - structured trimming preserves the latest full exchange before an enriched current input
+  ---
+  duration_ms: 0.7516
+  type: 'test'
+  ...
+# Subtest: independent numeric evaluator handles power, units-free arithmetic and rejects code or nonfinite values
+ok 6 - independent numeric evaluator handles power, units-free arithmetic and rejects code or nonfinite values
+  ---
+  duration_ms: 6.248
+  type: 'test'
+  ...
+# Subtest: direct model uses given Chat endpoint and strips private reasoning from results
+ok 7 - direct model uses given Chat endpoint and strips private reasoning from results
+  ---
+  duration_ms: 77.2767
+  type: 'test'
+  ...
+# Subtest: 402 and truncated results never become successful answers; usage remains accountable
+ok 8 - 402 and truncated results never become successful answers; usage remains accountable
+  ---
+  duration_ms: 3.5341
+  type: 'test'
+  ...
+# Subtest: malformed structured output receives one format repair and accounts for both calls
+ok 9 - malformed structured output receives one format repair and accounts for both calls
+  ---
+  duration_ms: 2.903
+  type: 'test'
+  ...
+# Subtest: structured parsing accepts whole-object wrappers and rejects unsupported or still-invalid responses
+ok 10 - structured parsing accepts whole-object wrappers and rejects unsupported or still-invalid responses
+  ---
+  duration_ms: 5.1983
+  type: 'test'
+  ...
+# Subtest: stage-specific models are explicit, inherit by default and never silently switch on failure
+ok 11 - stage-specific models are explicit, inherit by default and never silently switch on failure
+  ---
+  duration_ms: 7.0086
+  type: 'test'
+  ...
+# Subtest: refresh reuses unchanged files, serves the old complete index and swaps changes atomically
+ok 12 - refresh reuses unchanged files, serves the old complete index and swaps changes atomically
+  ---
+  duration_ms: 107.8836
+  type: 'test'
+  ...
+# Subtest: failed background refresh is observable and does not discard the last successful index
+ok 13 - failed background refresh is observable and does not discard the last successful index
+  ---
+  duration_ms: 21.9647
+  type: 'test'
+  ...
+# Subtest: Markdown retrieval uses actual content and subject filters; excludes symlink escapes
+ok 14 - Markdown retrieval uses actual content and subject filters; excludes symlink escapes
+  ---
+  duration_ms: 94.8821
+  type: 'test'
+  ...
+# Subtest: a named abbreviation outranks unrelated generic principles
+ok 15 - a named abbreviation outranks unrelated generic principles
+  ---
+  duration_ms: 24.3686
+  type: 'test'
+  ...
+# Subtest: personal records denied without consent; model cannot pass userId
+ok 16 - personal records denied without consent; model cannot pass userId
+  ---
+  duration_ms: 6.1172
+  type: 'test'
+  ...
+# Subtest: practice submission preserves raw student answer and hides token and reference before answer
+ok 17 - practice submission preserves raw student answer and hides token and reference before answer
+  ---
+  duration_ms: 2.0465
+  type: 'test'
+  ...
+# Subtest: invented source quote is rejected rather than shown as knowledge conclusion
+ok 18 - invented source quote is rejected rather than shown as knowledge conclusion
+  ---
+  duration_ms: 1.5102
+  type: 'test'
+  ...
+# Subtest: knowledge search expands an empty model-selected subject to actual mounted sources
+ok 19 - knowledge search expands an empty model-selected subject to actual mounted sources
+  ---
+  duration_ms: 2.1144
+  type: 'test'
+  ...
+# Subtest: explicit answer to an active question is deterministically graded without a model reply
+ok 20 - explicit answer to an active question is deterministically graded without a model reply
+  ---
+  duration_ms: 2.8706
+  type: 'test'
+  ...
+# Subtest: generated exercise → first answer → sync → new evidence; repeat sync remains idempotent
+ok 21 - generated exercise → first answer → sync → new evidence; repeat sync remains idempotent
+  ---
+  duration_ms: 87.9673
+  type: 'test'
+  ...
+# Subtest: model generation failure leaves no fake exercise or personal record
+ok 22 - model generation failure leaves no fake exercise or personal record
+  ---
+  duration_ms: 2.4809
+  type: 'test'
+  ...
+# Subtest: clear concept explanation uses one grounded generation and still verifies the real quote
+ok 23 - clear concept explanation uses one grounded generation and still verifies the real quote
+  ---
+  duration_ms: 1.293
+  type: 'test'
+  ...
+1..23
+# tests 23
+# suites 0
+# pass 23
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 874.2159

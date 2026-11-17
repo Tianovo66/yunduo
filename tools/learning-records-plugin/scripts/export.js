@@ -1,0 +1,12 @@
+import { writeFileSync, mkdirSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { resolve, dirname } from 'node:path';
+import { openApi } from '../src/schema.js';
+const root = resolve(dirname(fileURLToPath(import.meta.url)), '../../..');
+const save = (path, data) => { const target = resolve(root, path); mkdirSync(dirname(target), { recursive: true }); writeFileSync(target, JSON.stringify(data, null, 2) + '\n'); };
+save('tools/learning-records-plugin/openapi.json', openApi());
+save('tools/learning-records-plugin/openapi-demo.json', openApi(undefined, true));
+save('tools/learning-records-plugin/openapi-nuwa.json', openApi(undefined, 'nuwa'));
+save('比赛资料/智能体大赛/交付/平台/女娲/插件配置/学习档案演示_OpenAPI.json', openApi(undefined, true));
+save('比赛资料/智能体大赛/交付/平台/女娲/插件配置/学习档案_飞问登录版_OpenAPI.json', openApi());
+save('比赛资料/智能体大赛/交付/学习档案插件_OpenAPI.json', openApi());

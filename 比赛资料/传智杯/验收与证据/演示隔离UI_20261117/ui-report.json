@@ -1,0 +1,15 @@
+{
+  "scope": "isolated synthetic UI and real application routes",
+  "database_used": false,
+  "model_calls": false,
+  "passed": true,
+  "checks": [
+    "mobile and desktop no horizontal overflow",
+    "preview retry reuses request key",
+    "no answer before submission",
+    "hint retained",
+    "lost response retry writes once",
+    "refresh restores owned plan and feedback",
+    "no browser runtime errors"
+  ]
+}

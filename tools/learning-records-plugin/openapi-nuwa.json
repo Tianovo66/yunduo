@@ -1,0 +1,285 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "飞问真实学习档案",
+    "version": "2.0.0",
+    "description": "真实统计仅由飞问当前登录会话注入Bearer认证头；不能固定学生令牌到共享女娲插件。"
+  },
+  "servers": [
+    {
+      "url": "https://flyaskagent.cn"
+    }
+  ],
+  "paths": {
+    "/plugins/learning-records/granted-summary": {
+      "post": {
+        "operationId": "getMyLearningSummary",
+        "summary": "读取已授权学生的真实学习概览；须先在飞问登录并确认只读授权",
+        "security": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "learning_code"
+                ],
+                "properties": {
+                  "learning_code": {
+                    "type": "string",
+                    "minLength": 32,
+                    "maxLength": 32,
+                    "description": "学生在飞问登录并确认女娲授权后获得的只读授权码；有效5分钟，不能自造或用userId替代。缺失或过期时请学生回到飞问重新授权。"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "data_source": {
+                      "type": "string",
+                      "description": "synthetic_demo为合成演示，flyask_authenticated_api为当前登录用户统计"
+                    },
+                    "is_demo": {
+                      "type": "boolean",
+                      "description": "是否为合成演示；必须向学生说明"
+                    },
+                    "timezone": {
+                      "type": "string",
+                      "enum": [
+                        "Asia/Shanghai"
+                      ]
+                    },
+                    "study_seconds": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "properties": {
+                        "today": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "description": "今日上报作答用时，秒"
+                        },
+                        "rolling_7_days": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "description": "近7日上报作答用时，秒"
+                        },
+                        "all_time": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "description": "累计上报作答用时，秒"
+                        }
+                      },
+                      "required": [
+                        "today",
+                        "rolling_7_days",
+                        "all_time"
+                      ]
+                    },
+                    "today_answer_attempts": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "description": "今日作答次数，可能包含重做"
+                    },
+                    "active_streak_days": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "description": "连续答题天数"
+                    },
+                    "limitations": {
+                      "type": "array",
+                      "description": "统计限制",
+                      "items": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "required": [
+                    "data_source",
+                    "is_demo",
+                    "timezone",
+                    "study_seconds",
+                    "today_answer_attempts",
+                    "active_streak_days",
+                    "limitations"
+                  ]
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "参数不合法；拒绝userId等身份选择参数"
+          },
+          "401": {
+            "description": "需要有效的飞问登录身份"
+          },
+          "403": {
+            "description": "登录被拒绝或来源不允许"
+          },
+          "502": {
+            "description": "上游数据格式错误"
+          },
+          "503": {
+            "description": "飞问统计服务暂不可用"
+          }
+        }
+      }
+    },
+    "/plugins/learning-records/granted-trend": {
+      "post": {
+        "operationId": "getMyLearningTrend",
+        "summary": "读取已授权学生的真实答题趋势；无记录时如实返回，不生成演示数据",
+        "security": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "learning_code"
+                ],
+                "properties": {
+                  "learning_code": {
+                    "type": "string",
+                    "minLength": 32,
+                    "maxLength": 32,
+                    "description": "学生在飞问登录并确认女娲授权后获得的只读授权码；有效5分钟，不能自造或用userId替代。缺失或过期时请学生回到飞问重新授权。"
+                  },
+                  "days": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 30,
+                    "default": 7,
+                    "description": "统计天数，1至30，默认7"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "data_source": {
+                      "type": "string",
+                      "description": "synthetic_demo为合成演示，flyask_authenticated_api为当前登录用户统计"
+                    },
+                    "is_demo": {
+                      "type": "boolean",
+                      "description": "是否为合成演示；必须向学生说明"
+                    },
+                    "timezone": {
+                      "type": "string",
+                      "enum": [
+                        "Asia/Shanghai"
+                      ]
+                    },
+                    "days": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 30
+                    },
+                    "counting_basis": {
+                      "type": "string",
+                      "enum": [
+                        "answer_attempts_including_retries"
+                      ]
+                    },
+                    "trend": {
+                      "type": "array",
+                      "maxItems": 30,
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                          "date": {
+                            "type": "string",
+                            "format": "date"
+                          },
+                          "total": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "description": "作答次数"
+                          },
+                          "correct": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "description": "答对次数"
+                          },
+                          "accuracy_percent": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "maximum": 100,
+                            "nullable": true,
+                            "description": "无作答时null，不是0分"
+                          }
+                        },
+                        "required": [
+                          "date",
+                          "total",
+                          "correct",
+                          "accuracy_percent"
+                        ]
+                      }
+                    },
+                    "limitations": {
+                      "type": "array",
+                      "description": "统计限制",
+                      "items": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "required": [
+                    "data_source",
+                    "is_demo",
+                    "timezone",
+                    "days",
+                    "counting_basis",
+                    "trend",
+                    "limitations"
+                  ]
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "参数不合法；拒绝userId等身份选择参数"
+          },
+          "401": {
+            "description": "需要有效的飞问登录身份"
+          },
+          "403": {
+            "description": "登录被拒绝或来源不允许"
+          },
+          "502": {
+            "description": "上游数据格式错误"
+          },
+          "503": {
+            "description": "飞问统计服务暂不可用"
+          }
+        }
+      }
+    }
+  },
+  "security": []
+}

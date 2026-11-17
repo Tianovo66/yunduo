@@ -1,0 +1,17 @@
+[
+  {
+    "name": "calculate_mach",
+    "arguments": { "true_airspeed": 900, "airspeed_unit": "km/h", "speed_of_sound": 295, "sound_speed_unit": "m/s" },
+    "expected": { "mach_approximately": 0.847457627118644 }
+  },
+  {
+    "name": "calculate_lift",
+    "arguments": { "solve_for": "lift_n", "density_kg_m3": 1.2, "true_airspeed": 180, "airspeed_unit": "km/h", "wing_area_m2": 20, "lift_coefficient": 0.8 },
+    "expected": { "lift_n": 24000 }
+  },
+  {
+    "name": "calculate_stall_speed_ratio",
+    "arguments": { "load_factor": 4, "baseline_stall_speed": 60, "speed_unit": "kt" },
+    "expected": { "ratio": 2, "stall_speed_kt": 120 }
+  }
+]

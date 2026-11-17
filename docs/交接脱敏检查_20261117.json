@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-17",
+  "scope": "current Git candidate files; history not rewritten",
+  "scanned_files": 930,
+  "common_token_private_key_known_local_secret_personal_email_matches": 0,
+  "manual_review": "Remaining credential assignment/URL matches are prior isolated fixtures and field names; generic/example local paths retained. Four archived PNGs visually reviewed, synthetic test identities and data only.",
+  "excluded": "Local .env, credentials, student records, knowledge originals and private output backups remain ignored.",
+  "limitations": "Pattern and selected local-value scan cannot prove absence of all secrets. Git historical author metadata preserved.",
+  "new_product_changes": "No business source/configuration changes in this handoff; plan/docs, read-only evidence tools and browser artifacts."
+}

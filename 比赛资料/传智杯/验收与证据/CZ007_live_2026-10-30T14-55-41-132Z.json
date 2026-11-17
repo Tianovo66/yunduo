@@ -1,0 +1,2026 @@
+{
+  "run_id": "f8933ca2-9714-499a-abfe-36fb73a998d9",
+  "started_at": "2026-10-30T14:55:41.132Z",
+  "scope": "real_model_isolated_authored_corpus_no_database",
+  "model": "spark-x2.6",
+  "framework": "langgraph",
+  "production_data_used": false,
+  "mysql_verified": false,
+  "http_verified": false,
+  "personal_record_write_verified": false,
+  "corpus": "server/tests/fixtures/agent-acceptance",
+  "cases": [
+    {
+      "id": "concept",
+      "thread": "concept",
+      "input": "升力方向与相对气流是什么关系？",
+      "started_at": "2026-10-30T14:55:41.187Z",
+      "graph": [
+        {
+          "run_id": "9c2adc6d-9984-4d3c-b1a7-a436c0966a5b",
+          "framework": "langgraph",
+          "node": "dispatch",
+          "state": "running",
+          "round": 0
+        },
+        {
+          "run_id": "9c2adc6d-9984-4d3c-b1a7-a436c0966a5b",
+          "framework": "langgraph",
+          "node": "dispatch",
+          "state": "done",
+          "round": 0,
+          "elapsed_ms": 0
+        },
+        {
+          "run_id": "9c2adc6d-9984-4d3c-b1a7-a436c0966a5b",
+          "framework": "langgraph",
+          "node": "answer",
+          "state": "running",
+          "round": 0
+        },
+        {
+          "run_id": "9c2adc6d-9984-4d3c-b1a7-a436c0966a5b",
+          "framework": "langgraph",
+          "node": "answer",
+          "state": "done",
+          "round": 0,
+          "elapsed_ms": 4858
+        }
+      ],
+      "tools": [
+        "search_knowledge"
+      ],
+      "output": {
+        "text": "相对气流指空气相对于飞机的运动。升力方向的定义以相对气流为基准：升力垂直于相对气流。因此，升力方向不一定在所有情况下都竖直向上。\n\n资料：《隔离验收知识》",
+        "sources": [
+          {
+            "id": "148880c3032f71a31837",
+            "file": "飞行原理/隔离验收知识.md",
+            "locator": "第1行起",
+            "locator_type": "markdown_lines",
+            "text": "# 隔离验收知识：升力方向与简化计算\n\n本文件为软件验收专门编写的测试资料，不属于生产知识库，不作为真实学生学习成果或实际飞行依据。\n\n相对气流指空气相对于飞机的运动。升力是气动力在垂直于相对气流方向上的分量，阻力是气动力在平行于相对气流方向上的分量。升力方向的定义以相对气流为基准，不能直接等同于任何情况下都竖直向上。\n\n在本测试的简化模型中，升力大小使用 L = 0.5 × ρ × V² × S × CL。L 的单位为 N，ρ 为空气密度，单位 kg/m³；V 为真空速，单位 m/s；S 为参考面积，单位 m²；CL 为无量纲升力系数。计算时必须采用一致单位，并明确给出各参数。\n\n例如，在同一简化模型下，ρ = 1.2 kg/m³、V = 10 m/s、S = 2 m²、CL = 0.5 时，L = 60 N。只改变速度而保持其余参数不变，速度变为原来的两倍时，升力变为原来的四倍。不能在升力系数也变化时直接应用这条比例关系。\n\n本资料没有具体机型的失速速度、操作限制或运行程序。涉及这些具体数据时，不能从本资料推断。",
+            "score": 3.4822
+          }
+        ]
+      },
+      "passed": true,
+      "elapsed_ms": 4945
+    },
+    {
+      "id": "follow_up",
+      "thread": "concept",
+      "input": "那么阻力方向呢？",
+      "started_at": "2026-10-30T14:55:46.136Z",
+      "graph": [
+        {
+          "run_id": "ba0771b9-eab5-4c35-81ee-9b5cc6c1af10",
+          "framework": "langgraph",
+          "node": "dispatch",
+          "state": "running",
+          "round": 0
+        },
+        {
+          "run_id": "ba0771b9-eab5-4c35-81ee-9b5cc6c1af10",
+          "framework": "langgraph",
+          "node": "dispatch",
+          "state": "done",
+          "round": 0,
+          "elapsed_ms": 0
+        },
+        {
+          "run_id": "ba0771b9-eab5-4c35-81ee-9b5cc6c1af10",
+          "framework": "langgraph",
+          "node": "plan",
+          "state": "running",
+          "round": 0
+        },
+        {
+          "run_id": "ba0771b9-eab5-4c35-81ee-9b5cc6c1af10",
+          "framework": "langgraph",
+          "node": "plan",
+          "state": "done",
+          "round": 1,
+          "elapsed_ms": 3211
+        },
+        {
+          "run_id": "ba0771b9-eab5-4c35-81ee-9b5cc6c1af10",
+          "framework": "langgraph",
+          "node": "answer",
+          "state": "running",
+          "round": 1
+        },
+        {
+          "run_id": "ba0771b9-eab5-4c35-81ee-9b5cc6c1af10",
+          "framework": "langgraph",
+          "node": "answer",
+          "state": "done",
+          "round": 1,
+          "elapsed_ms": 4050
+        }
+      ],
+      "tools": [
+        "search_knowledge"
+      ],
+      "output": {
+        "text": "阻力是气动力在平行于相对气流方向上的分量，因此阻力方向沿相对气流方向，与相对气流平行；它不是垂直于相对气流，也不在任何情况下都水平向后。\n\n资料：《隔离验收知识》",
+        "sources": [
+          {
+            "id": "148880c3032f71a31837",
+            "file": "飞行原理/隔离验收知识.md",
+            "locator": "第1行起",
+            "locator_type": "markdown_lines",
+            "text": "# 隔离验收知识：升力方向与简化计算\n\n本文件为软件验收专门编写的测试资料，不属于生产知识库，不作为真实学生学习成果或实际飞行依据。\n\n相对气流指空气相对于飞机的运动。升力是气动力在垂直于相对气流方向上的分量，阻力是气动力在平行于相对气流方向上的分量。升力方向的定义以相对气流为基准，不能直接等同于任何情况下都竖直向上。\n\n在本测试的简化模型中，升力大小使用 L = 0.5 × ρ × V² × S × CL。L 的单位为 N，ρ 为空气密度，单位 kg/m³；V 为真空速，单位 m/s；S 为参考面积，单位 m²；CL 为无量纲升力系数。计算时必须采用一致单位，并明确给出各参数。\n\n例如，在同一简化模型下，ρ = 1.2 kg/m³、V = 10 m/s、S = 2 m²、CL = 0.5 时，L = 60 N。只改变速度而保持其余参数不变，速度变为原来的两倍时，升力变为原来的四倍。不能在升力系数也变化时直接应用这条比例关系。\n\n本资料没有具体机型的失速速度、操作限制或运行程序。涉及这些具体数据时，不能从本资料推断。",
+            "score": 0.351
+          }
+        ]
+      },
+      "passed": true,
+      "elapsed_ms": 7291
+    },
+    {
+      "id": "single_start",
+      "thread": "type_single",
+      "input": "请依据测试知识库，针对“升力和阻力的方向”出一道基础单选题。题型为single，学科flight_principles。",
+      "started_at": "2026-10-30T14:55:53.431Z",
+      "graph": [
+        {
+          "run_id": "3750d698-9fe0-4534-a8d6-7044127ce6cc",
+          "framework": "langgraph",
+          "node": "dispatch",
+          "state": "running",
+          "round": 0
+        },
+        {
+          "run_id": "3750d698-9fe0-4534-a8d6-7044127ce6cc",
+          "framework": "langgraph",
+          "node": "dispatch",
+          "state": "done",
+          "round": 0,
+          "elapsed_ms": 1
+        },
+        {
+          "run_id": "3750d698-9fe0-4534-a8d6-7044127ce6cc",
+          "framework": "langgraph",
+          "node": "plan",
+          "state": "running",
+          "round": 0
+        },
+        {
+          "run_id": "3750d698-9fe0-4534-a8d6-7044127ce6cc",
+          "framework": "langgraph",
+          "node": "plan",
+          "state": "done",
+          "round": 1,
+          "elapsed_ms": 2965
+        },
+        {
+          "run_id": "3750d698-9fe0-4534-a8d6-7044127ce6cc",
+          "framework": "langgraph",
+          "node": "tools",
+          "state": "running",
+          "round": 1
+        },
+        {
+          "run_id": "3750d698-9fe0-4534-a8d6-7044127ce6cc",
+          "framework": "langgraph",
+          "node": "tools",
+          "state": "done",
+          "round": 1,
+          "elapsed_ms": 12230
+        }
+      ],
+      "tools": [
+        "start_practice"
+      ],
+      "output": {
+        "text": "根据隔离验收知识，关于升力和阻力方向的描述，哪一项正确？\n\nA. 升力和阻力都沿相对气流方向。\nB. 升力垂直于相对气流，阻力平行于相对气流。\nC. 升力在任何情况下都竖直向上，阻力水平向后。\nD. 升力平行于相对气流，阻力垂直于相对气流。\n\n知识点：升力和阻力的方向；难度：基础。请提交选项字母。\n资料：《隔离验收知识》",
+        "practice": {
+          "status": "awaiting_answer",
+          "subject": "flight_principles",
+          "topic": "升力和阻力的方向",
+          "question_type": "single",
+          "difficulty": "basic",
+          "stem": "根据隔离验收知识，关于升力和阻力方向的描述，哪一项正确？",
+          "options": [
+            {
+              "label": "A",
+              "text": "升力和阻力都沿相对气流方向。"
+            },
+            {
+              "label": "B",
+              "text": "升力垂直于相对气流，阻力平行于相对气流。"
+            },
+            {
+              "label": "C",
+              "text": "升力在任何情况下都竖直向上，阻力水平向后。"
+            },
+            {
+              "label": "D",
+              "text": "升力平行于相对气流，阻力垂直于相对气流。"
+            }
+          ],
+          "answer_unit": "",
+          "expires_at": "2026-11-06T14:56:08.648Z",
+          "hint_level": 0,
+          "hint": "",
+          "submitted_answer": "",
+          "submitted_reason": "",
+          "first_answer": "",
+          "first_submitted_at": "",
+          "first_hint_level": null,
+          "first_solution_seen": null,
+          "solution_seen": false,
+          "assisted": false,
+          "correct": null,
+          "score": null,
+          "max_score": null,
+          "reference_answer": "",
+          "explanation": "",
+          "rubric_feedback": [],
+          "feedback": "",
+          "sources": [
+            {
+              "source_id": "148880c3032f71a31837",
+              "file": "飞行原理/隔离验收知识.md",
+              "locator": "第1行起",
+              "locator_type": "markdown_lines",
+              "sha256": "9f71e8be3ad42e2063fd908d3b156f73fff2105a5160eed751daf2da9a0af450",
+              "quote": "",
+              "extraction": "nuwa_knowledge_node"
+            }
+          ],
+          "content_origin": "flyask_local_knowledge_agent",
+          "record_saved": true,
+          "personal_record_saved": false,
+          "instruction": "本次记录已保存到练习服务，不等于写入飞问账号。答对不代表掌握；简答为AI辅助反馈，可由教员复核。"
+        }
+      },
+      "passed": true,
+      "elapsed_ms": 15230
+    },
+    {
+      "id": "hint_is_not_answer",
+      "thread": "type_single",
+      "input": "不会",
+      "started_at": "2026-10-30T14:56:08.666Z",
+      "graph": [
+        {
+          "run_id": "01a0dd3b-5251-461b-8aa4-24f1ed6691e9",
+          "framework": "langgraph",
+          "node": "dispatch",
+          "state": "running",
+          "round": 0
+        },
+        {
+          "run_id": "01a0dd3b-5251-461b-8aa4-24f1ed6691e9",
+          "framework": "langgraph",
+          "node": "dispatch",
+          "state": "done",
+          "round": 0,
+          "elapsed_ms": 0
+        },
+        {
+          "run_id": "01a0dd3b-5251-461b-8aa4-24f1ed6691e9",
+          "framework": "langgraph",
+          "node": "respond",
+          "state": "running",
+          "round": 0
+        },
+        {
+          "run_id": "01a0dd3b-5251-461b-8aa4-24f1ed6691e9",
+          "framework": "langgraph",
+          "node": "respond",
+          "state": "done",
+          "round": 0,
+          "elapsed_ms": 10
+        }
+      ],
+      "tools": [
+        "respond_practice"
+      ],
+      "output": {
+        "text": "区分分量方向：升力与阻力都是气动力的分量。",
+        "practice": {
+          "status": "awaiting_answer",
+          "subject": "flight_principles",
+          "topic": "升力和阻力的方向",
+          "question_type": "single",
+          "difficulty": "basic",
+          "stem": "根据隔离验收知识，关于升力和阻力方向的描述，哪一项正确？",
+          "options": [
+            {
+              "label": "A",
+              "text": "升力和阻力都沿相对气流方向。"
+            },
+            {
+              "label": "B",
+              "text": "升力垂直于相对气流，阻力平行于相对气流。"
+            },
+            {
+              "label": "C",
+              "text": "升力在任何情况下都竖直向上，阻力水平向后。"
+            },
+            {
+              "label": "D",
+              "text": "升力平行于相对气流，阻力垂直于相对气流。"
+            }
+          ],
+          "answer_unit": "",
+          "expires_at": "2026-11-06T14:56:08.648Z",
+          "hint_level": 1,
+          "hint": "区分分量方向：升力与阻力都是气动力的分量。",
+          "submitted_answer": "",
+          "submitted_reason": "",
+          "first_answer": "",
+          "first_submitted_at": "",
+          "first_hint_level": null,
+          "first_solution_seen": null,
+          "solution_seen": false,
+          "assisted": true,
+          "correct": null,
+          "score": null,
+          "max_score": null,
+          "reference_answer": "",
+          "explanation": "",
+          "rubric_feedback": [],
+          "feedback": "",
+          "sources": [
+            {
+              "source_id": "148880c3032f71a31837",
+              "file": "飞行原理/隔离验收知识.md",
+              "locator": "第1行起",
+              "locator_type": "markdown_lines",
+              "sha256": "9f71e8be3ad42e2063fd908d3b156f73fff2105a5160eed751daf2da9a0af450",
+              "quote": "",
+              "extraction": "nuwa_knowledge_node"
+            }
+          ],
+          "content_origin": "flyask_local_knowledge_agent",
+          "record_saved": true,
+          "personal_record_saved": false,
+          "instruction": "本次记录已保存到练习服务，不等于写入飞问账号。答对不代表掌握；简答为AI辅助反馈，可由教员复核。"
+        }
+      },
+      "passed": true,
+      "elapsed_ms": 35
+    },
+    {
+      "id": "single_answer",
+      "thread": "type_single",
+      "input": "B",
+      "started_at": "2026-10-30T14:56:08.707Z",
+      "graph": [
+        {
+          "run_id": "0b735892-569e-48a5-8502-6e1856235c4b",
+          "framework": "langgraph",
+          "node": "dispatch",
+          "state": "running",
+          "round": 0
+        },
+        {
+          "run_id": "0b735892-569e-48a5-8502-6e1856235c4b",
+          "framework": "langgraph",
+          "node": "dispatch",
+          "state": "done",
+          "round": 0,
+          "elapsed_ms": 0
+        },
+        {
+          "run_id": "0b735892-569e-48a5-8502-6e1856235c4b",
+          "framework": "langgraph",
+          "node": "respond",
+          "state": "running",
+          "round": 0
+        },
+        {
+          "run_id": "0b735892-569e-48a5-8502-6e1856235c4b",
+          "framework": "langgraph",
+          "node": "respond",
+          "state": "done",
+          "round": 0,
+          "elapsed_ms": 7
+        }
+      ],
+      "tools": [
+        "respond_practice"
+      ],
+      "output": {
+        "text": "本题回答正确。\n本题作答正确；理由尚未评价，不能据此认定掌握。\n参考答案：升力是气动力在垂直于相对气流方向上的分量，阻力是气动力在平行于相对气流方向上的分量；升力方向以相对气流为基准，不能直接等同于任何情况下都竖直向上。\n原文明确给出升力与阻力的方向定义：升力垂直于相对气流，阻力平行于相对气流，因此B正确；其他选项将方向关系颠倒或绝对化，错误。\n本次作答保存在练习服务，未写入个人学习证据。",
+        "practice": {
+          "status": "graded",
+          "subject": "flight_principles",
+          "topic": "升力和阻力的方向",
+          "question_type": "single",
+          "difficulty": "basic",
+          "stem": "根据隔离验收知识，关于升力和阻力方向的描述，哪一项正确？",
+          "options": [
+            {
+              "label": "A",
+              "text": "升力和阻力都沿相对气流方向。"
+            },
+            {
+              "label": "B",
+              "text": "升力垂直于相对气流，阻力平行于相对气流。"
+            },
+            {
+              "label": "C",
+              "text": "升力在任何情况下都竖直向上，阻力水平向后。"
+            },
+            {
+              "label": "D",
+              "text": "升力平行于相对气流，阻力垂直于相对气流。"
+            }
+          ],
+          "answer_unit": "",
+          "expires_at": "2026-11-06T14:56:08.648Z",
+          "hint_level": 1,
+          "hint": "区分分量方向：升力与阻力都是气动力的分量。",
+          "submitted_answer": "B",
+          "submitted_reason": "",
+          "first_answer": "B",
+          "first_submitted_at": "2026-10-30T14:56:08.727Z",
+          "first_hint_level": 1,
+          "first_solution_seen": false,
+          "solution_seen": false,
+          "assisted": true,
+          "correct": true,
+          "score": 1,
+          "max_score": 1,
+          "reference_answer": "升力是气动力在垂直于相对气流方向上的分量，阻力是气动力在平行于相对气流方向上的分量；升力方向以相对气流为基准，不能直接等同于任何情况下都竖直向上。",
+          "explanation": "原文明确给出升力与阻力的方向定义：升力垂直于相对气流，阻力平行于相对气流，因此B正确；其他选项将方向关系颠倒或绝对化，错误。",
+          "rubric_feedback": [],
+          "feedback": "本题作答正确；理由尚未评价，不能据此认定掌握。",
+          "sources": [
+            {
+              "source_id": "148880c3032f71a31837",
+              "file": "飞行原理/隔离验收知识.md",
+              "locator": "第1行起",
+              "locator_type": "markdown_lines",
+              "sha256": "9f71e8be3ad42e2063fd908d3b156f73fff2105a5160eed751daf2da9a0af450",
+              "quote": "升力是气动力在垂直于相对气流方向上的分量，阻力是气动力在平行于相对气流方向上的分量。",
+              "extraction": "nuwa_knowledge_node"
+            }
+          ],
+          "content_origin": "flyask_local_knowledge_agent",
+          "record_saved": true,
+          "personal_record_saved": false,
+          "instruction": "本次记录已保存到练习服务，不等于写入飞问账号。答对不代表掌握；简答为AI辅助反馈，可由教员复核。"
+        }
+      },
+      "passed": true,
+      "elapsed_ms": 26,
+      "answer_strategy": "generated_reference_replay_not_accuracy_measure"
+    },
+    {
+      "id": "restart_recovery",
+      "thread": "type_single",
+      "input": "恢复本题",
+      "started_at": "2026-10-30T14:56:08.742Z",
+      "graph": [
+        {
+          "run_id": "f282c5ab-b25b-4d18-9563-911413736c63",
+          "framework": "langgraph",
+          "node": "dispatch",
+          "state": "running",
+          "round": 0
+        },
+        {
+          "run_id": "f282c5ab-b25b-4d18-9563-911413736c63",
+          "framework": "langgraph",
+          "node": "dispatch",
+          "state": "done",
+          "round": 0,
+          "elapsed_ms": 0
+        },
+        {
+          "run_id": "f282c5ab-b25b-4d18-9563-911413736c63",
+          "framework": "langgraph",
+          "node": "respond",
+          "state": "running",
+          "round": 0
+        },
+        {
+          "run_id": "f282c5ab-b25b-4d18-9563-911413736c63",
+          "framework": "langgraph",
+          "node": "respond",
+          "state": "done",
+          "round": 0,
+          "elapsed_ms": 1
+        }
+      ],
+      "tools": [
+        "respond_practice"
+      ],
+      "output": {
+        "text": "本题回答正确。\n本题作答正确；理由尚未评价，不能据此认定掌握。\n参考答案：升力是气动力在垂直于相对气流方向上的分量，阻力是气动力在平行于相对气流方向上的分量；升力方向以相对气流为基准，不能直接等同于任何情况下都竖直向上。\n原文明确给出升力与阻力的方向定义：升力垂直于相对气流，阻力平行于相对气流，因此B正确；其他选项将方向关系颠倒或绝对化，错误。\n本次作答保存在练习服务，未写入个人学习证据。",
+        "practice": {
+          "status": "graded",
+          "subject": "flight_principles",
+          "topic": "升力和阻力的方向",
+          "question_type": "single",
+          "difficulty": "basic",
+          "stem": "根据隔离验收知识，关于升力和阻力方向的描述，哪一项正确？",
+          "options": [
+            {
+              "label": "A",
+              "text": "升力和阻力都沿相对气流方向。"
+            },
+            {
+              "label": "B",
+              "text": "升力垂直于相对气流，阻力平行于相对气流。"
+            },
+            {
+              "label": "C",
+              "text": "升力在任何情况下都竖直向上，阻力水平向后。"
+            },
+            {
+              "label": "D",
+              "text": "升力平行于相对气流，阻力垂直于相对气流。"
+            }
+          ],
+          "answer_unit": "",
+          "expires_at": "2026-11-06T14:56:08.648Z",
+          "hint_level": 1,
+          "hint": "区分分量方向：升力与阻力都是气动力的分量。",
+          "submitted_answer": "B",
+          "submitted_reason": "",
+          "first_answer": "B",
+          "first_submitted_at": "2026-10-30T14:56:08.727Z",
+          "first_hint_level": 1,
+          "first_solution_seen": false,
+          "solution_seen": false,
+          "assisted": true,
+          "correct": true,
+          "score": 1,
+          "max_score": 1,
+          "reference_answer": "升力是气动力在垂直于相对气流方向上的分量，阻力是气动力在平行于相对气流方向上的分量；升力方向以相对气流为基准，不能直接等同于任何情况下都竖直向上。",
+          "explanation": "原文明确给出升力与阻力的方向定义：升力垂直于相对气流，阻力平行于相对气流，因此B正确；其他选项将方向关系颠倒或绝对化，错误。",
+          "rubric_feedback": [],
+          "feedback": "本题作答正确；理由尚未评价，不能据此认定掌握。",
+          "sources": [
+            {
+              "source_id": "148880c3032f71a31837",
+              "file": "飞行原理/隔离验收知识.md",
+              "locator": "第1行起",
+              "locator_type": "markdown_lines",
+              "sha256": "9f71e8be3ad42e2063fd908d3b156f73fff2105a5160eed751daf2da9a0af450",
+              "quote": "升力是气动力在垂直于相对气流方向上的分量，阻力是气动力在平行于相对气流方向上的分量。",
+              "extraction": "nuwa_knowledge_node"
+            }
+          ],
+          "content_origin": "flyask_local_knowledge_agent",
+          "record_saved": true,
+          "personal_record_saved": false,
+          "instruction": "本次记录已保存到练习服务，不等于写入飞问账号。答对不代表掌握；简答为AI辅助反馈，可由教员复核。"
+        }
+      },
+      "passed": true,
+      "elapsed_ms": 23
+    },
+    {
+      "id": "multiple_start",
+      "thread": "type_multiple",
+      "input": "请依据测试知识库，针对“升力和阻力的方向”出一道基础多选题。题型为multiple，学科flight_principles。",
+      "started_at": "2026-10-30T14:56:08.770Z",
+      "graph": [
+        {
+          "run_id": "4ea4f6bf-1460-42f7-845e-315817fc6d99",
+          "framework": "langgraph",
+          "node": "dispatch",
+          "state": "running",
+          "round": 0
+        },
+        {
+          "run_id": "4ea4f6bf-1460-42f7-845e-315817fc6d99",
+          "framework": "langgraph",
+          "node": "dispatch",
+          "state": "done",
+          "round": 0,
+          "elapsed_ms": 0
+        },
+        {
+          "run_id": "4ea4f6bf-1460-42f7-845e-315817fc6d99",
+          "framework": "langgraph",
+          "node": "plan",
+          "state": "running",
+          "round": 0
+        },
+        {
+          "run_id": "4ea4f6bf-1460-42f7-845e-315817fc6d99",
+          "framework": "langgraph",
+          "node": "plan",
+          "state": "done",
+          "round": 1,
+          "elapsed_ms": 2937
+        },
+        {
+          "run_id": "4ea4f6bf-1460-42f7-845e-315817fc6d99",
+          "framework": "langgraph",
+          "node": "tools",
+          "state": "running",
+          "round": 1
+        },
+        {
+          "run_id": "4ea4f6bf-1460-42f7-845e-315817fc6d99",
+          "framework": "langgraph",
+          "node": "tools",
+          "state": "done",
+          "round": 1,
+          "elapsed_ms": 14633
+        }
+      ],
+      "tools": [
+        "start_practice"
+      ],
+      "output": {
+        "text": "根据《隔离验收知识：升力方向与简化计算》，关于升力和阻力的方向，下列哪些说法正确？\n\nA. 升力方向以相对气流为基准，定义为垂直于相对气流方向的气动力分量。\nB. 升力方向在任何情况下都必须竖直向上。\nC. 阻力方向与相对气流方向平行。\nD. 升力方向与相对气流方向平行，阻力方向与相对气流方向垂直。\n\n知识点：升力和阻力的方向；难度：基础。请提交选项字母。\n资料：《隔离验收知识》",
+        "practice": {
+          "status": "awaiting_answer",
+          "subject": "flight_principles",
+          "topic": "升力和阻力的方向",
+          "question_type": "multiple",
+          "difficulty": "basic",
+          "stem": "根据《隔离验收知识：升力方向与简化计算》，关于升力和阻力的方向，下列哪些说法正确？",
+          "options": [
+            {
+              "label": "A",
+              "text": "升力方向以相对气流为基准，定义为垂直于相对气流方向的气动力分量。"
+            },
+            {
+              "label": "B",
+              "text": "升力方向在任何情况下都必须竖直向上。"
+            },
+            {
+              "label": "C",
+              "text": "阻力方向与相对气流方向平行。"
+            },
+            {
+              "label": "D",
+              "text": "升力方向与相对气流方向平行，阻力方向与相对气流方向垂直。"
+            }
+          ],
+          "answer_unit": "",
+          "expires_at": "2026-11-06T14:56:26.355Z",
+          "hint_level": 0,
+          "hint": "",
+          "submitted_answer": "",
+          "submitted_reason": "",
+          "first_answer": "",
+          "first_submitted_at": "",
+          "first_hint_level": null,
+          "first_solution_seen": null,
+          "solution_seen": false,
+          "assisted": false,
+          "correct": null,
+          "score": null,
+          "max_score": null,
+          "reference_answer": "",
+          "explanation": "",
+          "rubric_feedback": [],
+          "feedback": "",
+          "sources": [
+            {
+              "source_id": "148880c3032f71a31837",
+              "file": "飞行原理/隔离验收知识.md",
+              "locator": "第1行起",
+              "locator_type": "markdown_lines",
+              "sha256": "9f71e8be3ad42e2063fd908d3b156f73fff2105a5160eed751daf2da9a0af450",
+              "quote": "",
+              "extraction": "nuwa_knowledge_node"
+            }
+          ],
+          "content_origin": "flyask_local_knowledge_agent",
+          "record_saved": true,
+          "personal_record_saved": false,
+          "instruction": "本次记录已保存到练习服务，不等于写入飞问账号。答对不代表掌握；简答为AI辅助反馈，可由教员复核。"
+        }
+      },
+      "passed": true,
+      "elapsed_ms": 17591
+    },
+    {
+      "id": "multiple_answer",
+      "thread": "type_multiple",
+      "input": "AC",
+      "started_at": "2026-10-30T14:56:26.367Z",
+      "graph": [
+        {
+          "run_id": "42f041a5-1a80-4479-99b5-4cd806898c03",
+          "framework": "langgraph",
+          "node": "dispatch",
+          "state": "running",
+          "round": 0
+        },
+        {
+          "run_id": "42f041a5-1a80-4479-99b5-4cd806898c03",
+          "framework": "langgraph",
+          "node": "dispatch",
+          "state": "done",
+          "round": 0,
+          "elapsed_ms": 0
+        },
+        {
+          "run_id": "42f041a5-1a80-4479-99b5-4cd806898c03",
+          "framework": "langgraph",
+          "node": "respond",
+          "state": "running",
+          "round": 0
+        },
+        {
+          "run_id": "42f041a5-1a80-4479-99b5-4cd806898c03",
+          "framework": "langgraph",
+          "node": "respond",
+          "state": "done",
+          "round": 0,
+          "elapsed_ms": 7
+        }
+      ],
+      "tools": [
+        "respond_practice"
+      ],
+      "output": {
+        "text": "本题回答正确。\n本题作答正确；理由尚未评价，不能据此认定掌握。\n参考答案：升力是气动力在垂直于相对气流方向上的分量，阻力是气动力在平行于相对气流方向上的分量；因此，升力方向以相对气流为基准，阻力方向与相对气流方向平行。升力不能直接等同于任何情况下都竖直向上。\n升力和阻力都由相对气流方向定义：升力垂直于相对气流，阻力平行于相对气流。因此A、C正确；B错误地声称升力永远竖直向上；D把升力与阻力的方向关系写反。\n本次作答保存在练习服务，未写入个人学习证据。",
+        "practice": {
+          "status": "graded",
+          "subject": "flight_principles",
+          "topic": "升力和阻力的方向",
+          "question_type": "multiple",
+          "difficulty": "basic",
+          "stem": "根据《隔离验收知识：升力方向与简化计算》，关于升力和阻力的方向，下列哪些说法正确？",
+          "options": [
+            {
+              "label": "A",
+              "text": "升力方向以相对气流为基准，定义为垂直于相对气流方向的气动力分量。"
+            },
+            {
+              "label": "B",
+              "text": "升力方向在任何情况下都必须竖直向上。"
+            },
+            {
+              "label": "C",
+              "text": "阻力方向与相对气流方向平行。"
+            },
+            {
+              "label": "D",
+              "text": "升力方向与相对气流方向平行，阻力方向与相对气流方向垂直。"
+            }
+          ],
+          "answer_unit": "",
+          "expires_at": "2026-11-06T14:56:26.355Z",
+          "hint_level": 0,
+          "hint": "",
+          "submitted_answer": "AC",
+          "submitted_reason": "",
+          "first_answer": "AC",
+          "first_submitted_at": "2026-10-30T14:56:26.383Z",
+          "first_hint_level": 0,
+          "first_solution_seen": false,
+          "solution_seen": false,
+          "assisted": false,
+          "correct": true,
+          "score": 1,
+          "max_score": 1,
+          "reference_answer": "升力是气动力在垂直于相对气流方向上的分量，阻力是气动力在平行于相对气流方向上的分量；因此，升力方向以相对气流为基准，阻力方向与相对气流方向平行。升力不能直接等同于任何情况下都竖直向上。",
+          "explanation": "升力和阻力都由相对气流方向定义：升力垂直于相对气流，阻力平行于相对气流。因此A、C正确；B错误地声称升力永远竖直向上；D把升力与阻力的方向关系写反。",
+          "rubric_feedback": [],
+          "feedback": "本题作答正确；理由尚未评价，不能据此认定掌握。",
+          "sources": [
+            {
+              "source_id": "148880c3032f71a31837",
+              "file": "飞行原理/隔离验收知识.md",
+              "locator": "第1行起",
+              "locator_type": "markdown_lines",
+              "sha256": "9f71e8be3ad42e2063fd908d3b156f73fff2105a5160eed751daf2da9a0af450",
+              "quote": "相对气流指空气相对于飞机的运动。升力是气动力在垂直于相对气流方向上的分量，阻力是气动力在平行于相对气流方向上的分量。升力方向的定义以相对气流为基准，不能直接等同于任何情况下都竖直向上。",
+              "extraction": "nuwa_knowledge_node"
+            }
+          ],
+          "content_origin": "flyask_local_knowledge_agent",
+          "record_saved": true,
+          "personal_record_saved": false,
+          "instruction": "本次记录已保存到练习服务，不等于写入飞问账号。答对不代表掌握；简答为AI辅助反馈，可由教员复核。"
+        }
+      },
+      "passed": true,
+      "elapsed_ms": 22,
+      "answer_strategy": "generated_reference_replay_not_accuracy_measure"
+    },
+    {
+      "id": "judge_start",
+      "thread": "type_judge",
+      "input": "请依据测试知识库，针对“升力和阻力的方向”出一道基础判断题。题型为judge，学科flight_principles。",
+      "started_at": "2026-10-30T14:56:26.395Z",
+      "graph": [
+        {
+          "run_id": "96388891-71f2-45ca-8771-dfd6b2643704",
+          "framework": "langgraph",
+          "node": "dispatch",
+          "state": "running",
+          "round": 0
+        },
+        {
+          "run_id": "96388891-71f2-45ca-8771-dfd6b2643704",
+          "framework": "langgraph",
+          "node": "dispatch",
+          "state": "done",
+          "round": 0,
+          "elapsed_ms": 1
+        },
+        {
+          "run_id": "96388891-71f2-45ca-8771-dfd6b2643704",
+          "framework": "langgraph",
+          "node": "plan",
+          "state": "running",
+          "round": 0
+        },
+        {
+          "run_id": "96388891-71f2-45ca-8771-dfd6b2643704",
+          "framework": "langgraph",
+          "node": "plan",
+          "state": "done",
+          "round": 1,
+          "elapsed_ms": 2345
+        },
+        {
+          "run_id": "96388891-71f2-45ca-8771-dfd6b2643704",
+          "framework": "langgraph",
+          "node": "tools",
+          "state": "running",
+          "round": 1
+        },
+        {
+          "run_id": "96388891-71f2-45ca-8771-dfd6b2643704",
+          "framework": "langgraph",
+          "node": "tools",
+          "state": "done",
+          "round": 1,
+          "elapsed_ms": 1
+        },
+        {
+          "run_id": "96388891-71f2-45ca-8771-dfd6b2643704",
+          "framework": "langgraph",
+          "node": "plan",
+          "state": "running",
+          "round": 1
+        },
+        {
+          "run_id": "96388891-71f2-45ca-8771-dfd6b2643704",
+          "framework": "langgraph",
+          "node": "plan",
+          "state": "done",
+          "round": 2,
+          "elapsed_ms": 2721
+        },
+        {
+          "run_id": "96388891-71f2-45ca-8771-dfd6b2643704",
+          "framework": "langgraph",
+          "node": "tools",
+          "state": "running",
+          "round": 2
+        },
+        {
+          "run_id": "96388891-71f2-45ca-8771-dfd6b2643704",
+          "framework": "langgraph",
+          "node": "tools",
+          "state": "done",
+          "round": 2,
+          "elapsed_ms": 13537
+        }
+      ],
+      "tools": [
+        "search_knowledge",
+        "start_practice"
+      ],
+      "output": {
+        "text": "在飞行中，无论飞机处于何种飞行状态，升力方向总是竖直向上。\n\n\n\n知识点：升力和阻力的方向；难度：基础。请按题目要求作答。\n资料：《隔离验收知识》",
+        "practice": {
+          "status": "awaiting_answer",
+          "subject": "flight_principles",
+          "topic": "升力和阻力的方向",
+          "question_type": "judge",
+          "difficulty": "basic",
+          "stem": "在飞行中，无论飞机处于何种飞行状态，升力方向总是竖直向上。",
+          "options": [],
+          "answer_unit": "",
+          "expires_at": "2026-11-06T14:56:45.018Z",
+          "hint_level": 0,
+          "hint": "",
+          "submitted_answer": "",
+          "submitted_reason": "",
+          "first_answer": "",
+          "first_submitted_at": "",
+          "first_hint_level": null,
+          "first_solution_seen": null,
+          "solution_seen": false,
+          "assisted": false,
+          "correct": null,
+          "score": null,
+          "max_score": null,
+          "reference_answer": "",
+          "explanation": "",
+          "rubric_feedback": [],
+          "feedback": "",
+          "sources": [
+            {
+              "source_id": "148880c3032f71a31837",
+              "file": "飞行原理/隔离验收知识.md",
+              "locator": "第1行起",
+              "locator_type": "markdown_lines",
+              "sha256": "9f71e8be3ad42e2063fd908d3b156f73fff2105a5160eed751daf2da9a0af450",
+              "quote": "",
+              "extraction": "nuwa_knowledge_node"
+            }
+          ],
+          "content_origin": "flyask_local_knowledge_agent",
+          "record_saved": true,
+          "personal_record_saved": false,
+          "instruction": "本次记录已保存到练习服务，不等于写入飞问账号。答对不代表掌握；简答为AI辅助反馈，可由教员复核。"
+        }
+      },
+      "passed": true,
+      "elapsed_ms": 18631
+    },
+    {
+      "id": "judge_answer",
+      "thread": "type_judge",
+      "input": "错误",
+      "started_at": "2026-10-30T14:56:45.030Z",
+      "graph": [
+        {
+          "run_id": "1f3d6407-654d-4edc-84d5-a9a71a7a2c81",
+          "framework": "langgraph",
+          "node": "dispatch",
+          "state": "running",
+          "round": 0
+        },
+        {
+          "run_id": "1f3d6407-654d-4edc-84d5-a9a71a7a2c81",
+          "framework": "langgraph",
+          "node": "dispatch",
+          "state": "done",
+          "round": 0,
+          "elapsed_ms": 0
+        },
+        {
+          "run_id": "1f3d6407-654d-4edc-84d5-a9a71a7a2c81",
+          "framework": "langgraph",
+          "node": "respond",
+          "state": "running",
+          "round": 0
+        },
+        {
+          "run_id": "1f3d6407-654d-4edc-84d5-a9a71a7a2c81",
+          "framework": "langgraph",
+          "node": "respond",
+          "state": "done",
+          "round": 0,
+          "elapsed_ms": 6
+        }
+      ],
+      "tools": [
+        "respond_practice"
+      ],
+      "output": {
+        "text": "本题回答正确。\n本题作答正确；理由尚未评价，不能据此认定掌握。\n参考答案：升力方向不是在任何情况下都竖直向上。升力是气动力在垂直于相对气流方向上的分量，其方向以相对气流为基准；只有在特定飞行状态下才可能表现为竖直向上。\n题目将升力方向绝对化为“任何情况下都竖直向上”，而资料明确指出升力方向以相对气流为基准，不能直接等同于任何情况下都竖直向上，因此该判断为假。\n本次作答保存在练习服务，未写入个人学习证据。",
+        "practice": {
+          "status": "graded",
+          "subject": "flight_principles",
+          "topic": "升力和阻力的方向",
+          "question_type": "judge",
+          "difficulty": "basic",
+          "stem": "在飞行中，无论飞机处于何种飞行状态，升力方向总是竖直向上。",
+          "options": [],
+          "answer_unit": "",
+          "expires_at": "2026-11-06T14:56:45.018Z",
+          "hint_level": 0,
+          "hint": "",
+          "submitted_answer": "错误",
+          "submitted_reason": "",
+          "first_answer": "错误",
+          "first_submitted_at": "2026-10-30T14:56:45.045Z",
+          "first_hint_level": 0,
+          "first_solution_seen": false,
+          "solution_seen": false,
+          "assisted": false,
+          "correct": true,
+          "score": 1,
+          "max_score": 1,
+          "reference_answer": "升力方向不是在任何情况下都竖直向上。升力是气动力在垂直于相对气流方向上的分量，其方向以相对气流为基准；只有在特定飞行状态下才可能表现为竖直向上。",
+          "explanation": "题目将升力方向绝对化为“任何情况下都竖直向上”，而资料明确指出升力方向以相对气流为基准，不能直接等同于任何情况下都竖直向上，因此该判断为假。",
+          "rubric_feedback": [],
+          "feedback": "本题作答正确；理由尚未评价，不能据此认定掌握。",
+          "sources": [
+            {
+              "source_id": "148880c3032f71a31837",
+              "file": "飞行原理/隔离验收知识.md",
+              "locator": "第1行起",
+              "locator_type": "markdown_lines",
+              "sha256": "9f71e8be3ad42e2063fd908d3b156f73fff2105a5160eed751daf2da9a0af450",
+              "quote": "升力方向的定义以相对气流为基准，不能直接等同于任何情况下都竖直向上。",
+              "extraction": "nuwa_knowledge_node"
+            }
+          ],
+          "content_origin": "flyask_local_knowledge_agent",
+          "record_saved": true,
+          "personal_record_saved": false,
+          "instruction": "本次记录已保存到练习服务，不等于写入飞问账号。答对不代表掌握；简答为AI辅助反馈，可由教员复核。"
+        }
+      },
+      "passed": true,
+      "elapsed_ms": 20,
+      "answer_strategy": "generated_reference_replay_not_accuracy_measure"
+    },
+    {
+      "id": "fill_start",
+      "thread": "type_fill",
+      "input": "请依据测试知识库，针对“升力和阻力的方向”出一道基础填空题。题型为fill，学科flight_principles。",
+      "started_at": "2026-10-30T14:56:45.056Z",
+      "graph": [
+        {
+          "run_id": "5eada472-b726-4f13-a1f3-b37708191d3c",
+          "framework": "langgraph",
+          "node": "dispatch",
+          "state": "running",
+          "round": 0
+        },
+        {
+          "run_id": "5eada472-b726-4f13-a1f3-b37708191d3c",
+          "framework": "langgraph",
+          "node": "dispatch",
+          "state": "done",
+          "round": 0,
+          "elapsed_ms": 0
+        },
+        {
+          "run_id": "5eada472-b726-4f13-a1f3-b37708191d3c",
+          "framework": "langgraph",
+          "node": "plan",
+          "state": "running",
+          "round": 0
+        },
+        {
+          "run_id": "5eada472-b726-4f13-a1f3-b37708191d3c",
+          "framework": "langgraph",
+          "node": "plan",
+          "state": "done",
+          "round": 1,
+          "elapsed_ms": 2671
+        },
+        {
+          "run_id": "5eada472-b726-4f13-a1f3-b37708191d3c",
+          "framework": "langgraph",
+          "node": "tools",
+          "state": "running",
+          "round": 1
+        },
+        {
+          "run_id": "5eada472-b726-4f13-a1f3-b37708191d3c",
+          "framework": "langgraph",
+          "node": "tools",
+          "state": "done",
+          "round": 1,
+          "elapsed_ms": 9018
+        }
+      ],
+      "tools": [
+        "start_practice"
+      ],
+      "output": {
+        "text": "根据资料，升力是气动力在什么方向上的分量？\n\n\n\n知识点：升力和阻力的方向；难度：基础。请按题目要求作答。\n资料：《隔离验收知识》",
+        "practice": {
+          "status": "awaiting_answer",
+          "subject": "flight_principles",
+          "topic": "升力和阻力的方向",
+          "question_type": "fill",
+          "difficulty": "basic",
+          "stem": "根据资料，升力是气动力在什么方向上的分量？",
+          "options": [],
+          "answer_unit": "",
+          "expires_at": "2026-11-06T14:56:56.753Z",
+          "hint_level": 0,
+          "hint": "",
+          "submitted_answer": "",
+          "submitted_reason": "",
+          "first_answer": "",
+          "first_submitted_at": "",
+          "first_hint_level": null,
+          "first_solution_seen": null,
+          "solution_seen": false,
+          "assisted": false,
+          "correct": null,
+          "score": null,
+          "max_score": null,
+          "reference_answer": "",
+          "explanation": "",
+          "rubric_feedback": [],
+          "feedback": "",
+          "sources": [
+            {
+              "source_id": "148880c3032f71a31837",
+              "file": "飞行原理/隔离验收知识.md",
+              "locator": "第1行起",
+              "locator_type": "markdown_lines",
+              "sha256": "9f71e8be3ad42e2063fd908d3b156f73fff2105a5160eed751daf2da9a0af450",
+              "quote": "",
+              "extraction": "nuwa_knowledge_node"
+            }
+          ],
+          "content_origin": "flyask_local_knowledge_agent",
+          "record_saved": true,
+          "personal_record_saved": false,
+          "instruction": "本次记录已保存到练习服务，不等于写入飞问账号。答对不代表掌握；简答为AI辅助反馈，可由教员复核。"
+        }
+      },
+      "passed": true,
+      "elapsed_ms": 11704
+    },
+    {
+      "id": "fill_answer",
+      "thread": "type_fill",
+      "input": "垂直于相对气流方向",
+      "started_at": "2026-10-30T14:56:56.765Z",
+      "graph": [
+        {
+          "run_id": "b2101439-e27d-4b16-ac97-197f3abe0225",
+          "framework": "langgraph",
+          "node": "dispatch",
+          "state": "running",
+          "round": 0
+        },
+        {
+          "run_id": "b2101439-e27d-4b16-ac97-197f3abe0225",
+          "framework": "langgraph",
+          "node": "dispatch",
+          "state": "done",
+          "round": 0,
+          "elapsed_ms": 0
+        },
+        {
+          "run_id": "b2101439-e27d-4b16-ac97-197f3abe0225",
+          "framework": "langgraph",
+          "node": "respond",
+          "state": "running",
+          "round": 0
+        },
+        {
+          "run_id": "b2101439-e27d-4b16-ac97-197f3abe0225",
+          "framework": "langgraph",
+          "node": "respond",
+          "state": "done",
+          "round": 0,
+          "elapsed_ms": 7
+        }
+      ],
+      "tools": [
+        "respond_practice"
+      ],
+      "output": {
+        "text": "本题回答正确。\n本题作答正确；理由尚未评价，不能据此认定掌握。\n参考答案：升力是气动力在垂直于相对气流方向上的分量。\n资料明确定义：升力是气动力在垂直于相对气流方向上的分量，阻力是气动力在平行于相对气流方向上的分量。\n本次作答保存在练习服务，未写入个人学习证据。",
+        "practice": {
+          "status": "graded",
+          "subject": "flight_principles",
+          "topic": "升力和阻力的方向",
+          "question_type": "fill",
+          "difficulty": "basic",
+          "stem": "根据资料，升力是气动力在什么方向上的分量？",
+          "options": [],
+          "answer_unit": "",
+          "expires_at": "2026-11-06T14:56:56.753Z",
+          "hint_level": 0,
+          "hint": "",
+          "submitted_answer": "垂直于相对气流方向",
+          "submitted_reason": "",
+          "first_answer": "垂直于相对气流方向",
+          "first_submitted_at": "2026-10-30T14:56:56.781Z",
+          "first_hint_level": 0,
+          "first_solution_seen": false,
+          "solution_seen": false,
+          "assisted": false,
+          "correct": true,
+          "score": 1,
+          "max_score": 1,
+          "reference_answer": "升力是气动力在垂直于相对气流方向上的分量。",
+          "explanation": "资料明确定义：升力是气动力在垂直于相对气流方向上的分量，阻力是气动力在平行于相对气流方向上的分量。",
+          "rubric_feedback": [],
+          "feedback": "本题作答正确；理由尚未评价，不能据此认定掌握。",
+          "sources": [
+            {
+              "source_id": "148880c3032f71a31837",
+              "file": "飞行原理/隔离验收知识.md",
+              "locator": "第1行起",
+              "locator_type": "markdown_lines",
+              "sha256": "9f71e8be3ad42e2063fd908d3b156f73fff2105a5160eed751daf2da9a0af450",
+              "quote": "升力是气动力在垂直于相对气流方向上的分量，阻力是气动力在平行于相对气流方向上的分量。",
+              "extraction": "nuwa_knowledge_node"
+            }
+          ],
+          "content_origin": "flyask_local_knowledge_agent",
+          "record_saved": true,
+          "personal_record_saved": false,
+          "instruction": "本次记录已保存到练习服务，不等于写入飞问账号。答对不代表掌握；简答为AI辅助反馈，可由教员复核。"
+        }
+      },
+      "passed": true,
+      "elapsed_ms": 20,
+      "answer_strategy": "generated_reference_replay_not_accuracy_measure"
+    },
+    {
+      "id": "numeric_start",
+      "thread": "type_numeric",
+      "input": "请依据测试知识库，针对“简化升力公式计算”出一道基础数值计算题。题型为numeric，学科flight_principles。",
+      "started_at": "2026-10-30T14:56:56.793Z",
+      "graph": [
+        {
+          "run_id": "e982429b-f95c-4229-8127-beae3a758a55",
+          "framework": "langgraph",
+          "node": "dispatch",
+          "state": "running",
+          "round": 0
+        },
+        {
+          "run_id": "e982429b-f95c-4229-8127-beae3a758a55",
+          "framework": "langgraph",
+          "node": "dispatch",
+          "state": "done",
+          "round": 0,
+          "elapsed_ms": 0
+        },
+        {
+          "run_id": "e982429b-f95c-4229-8127-beae3a758a55",
+          "framework": "langgraph",
+          "node": "plan",
+          "state": "running",
+          "round": 0
+        },
+        {
+          "run_id": "e982429b-f95c-4229-8127-beae3a758a55",
+          "framework": "langgraph",
+          "node": "plan",
+          "state": "done",
+          "round": 1,
+          "elapsed_ms": 3500
+        },
+        {
+          "run_id": "e982429b-f95c-4229-8127-beae3a758a55",
+          "framework": "langgraph",
+          "node": "tools",
+          "state": "running",
+          "round": 1
+        },
+        {
+          "run_id": "e982429b-f95c-4229-8127-beae3a758a55",
+          "framework": "langgraph",
+          "node": "tools",
+          "state": "done",
+          "round": 1,
+          "elapsed_ms": 16511
+        }
+      ],
+      "tools": [
+        "start_practice"
+      ],
+      "output": {
+        "text": "在简化升力公式 L = 0.5 × ρ × V² × S × CL 中，ρ = 1.2 kg/m³，V = 20 m/s，S = 2 m²，CL = 0.5。请计算升力 L 的数值，结果以 N 为单位，并保留到整数。\n\n\n\n知识点：简化升力公式计算；难度：基础。请提交数值，可附题目单位。\n资料：《隔离验收知识》",
+        "practice": {
+          "status": "awaiting_answer",
+          "subject": "flight_principles",
+          "topic": "简化升力公式计算",
+          "question_type": "numeric",
+          "difficulty": "basic",
+          "stem": "在简化升力公式 L = 0.5 × ρ × V² × S × CL 中，ρ = 1.2 kg/m³，V = 20 m/s，S = 2 m²，CL = 0.5。请计算升力 L 的数值，结果以 N 为单位，并保留到整数。",
+          "options": [],
+          "answer_unit": "N",
+          "expires_at": "2026-11-06T14:57:16.812Z",
+          "hint_level": 0,
+          "hint": "",
+          "submitted_answer": "",
+          "submitted_reason": "",
+          "first_answer": "",
+          "first_submitted_at": "",
+          "first_hint_level": null,
+          "first_solution_seen": null,
+          "solution_seen": false,
+          "assisted": false,
+          "correct": null,
+          "score": null,
+          "max_score": null,
+          "reference_answer": "",
+          "explanation": "",
+          "rubric_feedback": [],
+          "feedback": "",
+          "sources": [
+            {
+              "source_id": "148880c3032f71a31837",
+              "file": "飞行原理/隔离验收知识.md",
+              "locator": "第1行起",
+              "locator_type": "markdown_lines",
+              "sha256": "9f71e8be3ad42e2063fd908d3b156f73fff2105a5160eed751daf2da9a0af450",
+              "quote": "",
+              "extraction": "nuwa_knowledge_node"
+            }
+          ],
+          "content_origin": "flyask_local_knowledge_agent",
+          "record_saved": true,
+          "personal_record_saved": false,
+          "instruction": "本次记录已保存到练习服务，不等于写入飞问账号。答对不代表掌握；简答为AI辅助反馈，可由教员复核。"
+        }
+      },
+      "passed": true,
+      "elapsed_ms": 20026
+    },
+    {
+      "id": "numeric_answer",
+      "thread": "type_numeric",
+      "input": "240N",
+      "started_at": "2026-10-30T14:57:16.824Z",
+      "graph": [
+        {
+          "run_id": "c3ca537e-af5c-45de-a5d9-8efdcb3a1dad",
+          "framework": "langgraph",
+          "node": "dispatch",
+          "state": "running",
+          "round": 0
+        },
+        {
+          "run_id": "c3ca537e-af5c-45de-a5d9-8efdcb3a1dad",
+          "framework": "langgraph",
+          "node": "dispatch",
+          "state": "done",
+          "round": 0,
+          "elapsed_ms": 0
+        },
+        {
+          "run_id": "c3ca537e-af5c-45de-a5d9-8efdcb3a1dad",
+          "framework": "langgraph",
+          "node": "respond",
+          "state": "running",
+          "round": 0
+        },
+        {
+          "run_id": "c3ca537e-af5c-45de-a5d9-8efdcb3a1dad",
+          "framework": "langgraph",
+          "node": "respond",
+          "state": "done",
+          "round": 0,
+          "elapsed_ms": 8
+        }
+      ],
+      "tools": [
+        "respond_practice"
+      ],
+      "output": {
+        "text": "本题回答正确。\n本题作答正确；理由尚未评价，不能据此认定掌握。\n参考答案：L = 0.5 × 1.2 × 20² × 2 × 0.5 = 240 N。\n升力与速度的平方成正比；其余参数不变时，速度由 10 m/s 增至 20 m/s，升力应为原来的 4 倍，即 60 N × 4 = 240 N。\n本次作答保存在练习服务，未写入个人学习证据。",
+        "practice": {
+          "status": "graded",
+          "subject": "flight_principles",
+          "topic": "简化升力公式计算",
+          "question_type": "numeric",
+          "difficulty": "basic",
+          "stem": "在简化升力公式 L = 0.5 × ρ × V² × S × CL 中，ρ = 1.2 kg/m³，V = 20 m/s，S = 2 m²，CL = 0.5。请计算升力 L 的数值，结果以 N 为单位，并保留到整数。",
+          "options": [],
+          "answer_unit": "N",
+          "expires_at": "2026-11-06T14:57:16.812Z",
+          "hint_level": 0,
+          "hint": "",
+          "submitted_answer": "240N",
+          "submitted_reason": "",
+          "first_answer": "240N",
+          "first_submitted_at": "2026-10-30T14:57:16.839Z",
+          "first_hint_level": 0,
+          "first_solution_seen": false,
+          "solution_seen": false,
+          "assisted": false,
+          "correct": true,
+          "score": 1,
+          "max_score": 1,
+          "reference_answer": "L = 0.5 × 1.2 × 20² × 2 × 0.5 = 240 N。",
+          "explanation": "升力与速度的平方成正比；其余参数不变时，速度由 10 m/s 增至 20 m/s，升力应为原来的 4 倍，即 60 N × 4 = 240 N。",
+          "rubric_feedback": [],
+          "feedback": "本题作答正确；理由尚未评价，不能据此认定掌握。",
+          "sources": [
+            {
+              "source_id": "148880c3032f71a31837",
+              "file": "飞行原理/隔离验收知识.md",
+              "locator": "第1行起",
+              "locator_type": "markdown_lines",
+              "sha256": "9f71e8be3ad42e2063fd908d3b156f73fff2105a5160eed751daf2da9a0af450",
+              "quote": "在本测试的简化模型中，升力大小使用 L = 0.5 × ρ × V² × S × CL。L 的单位为 N，ρ 为空气密度，单位 kg/m³；V 为真空速，单位 m/s；S 为参考面积，单位 m²；CL 为无量纲升力系数。计算时必须采用一致单位，并明确给出各参数。",
+              "extraction": "nuwa_knowledge_node"
+            }
+          ],
+          "content_origin": "flyask_local_knowledge_agent",
+          "record_saved": true,
+          "personal_record_saved": false,
+          "instruction": "本次记录已保存到练习服务，不等于写入飞问账号。答对不代表掌握；简答为AI辅助反馈，可由教员复核。"
+        }
+      },
+      "passed": true,
+      "elapsed_ms": 20,
+      "answer_strategy": "generated_reference_replay_not_accuracy_measure"
+    },
+    {
+      "id": "short_answer_start",
+      "thread": "type_short_answer",
+      "input": "请依据测试知识库，针对“升力和阻力的方向”出一道基础简答题。题型为short_answer，学科flight_principles。",
+      "started_at": "2026-10-30T14:57:16.852Z",
+      "graph": [
+        {
+          "run_id": "e2d086b1-3bff-4cc0-a2a9-d5c6aabd7c36",
+          "framework": "langgraph",
+          "node": "dispatch",
+          "state": "running",
+          "round": 0
+        },
+        {
+          "run_id": "e2d086b1-3bff-4cc0-a2a9-d5c6aabd7c36",
+          "framework": "langgraph",
+          "node": "dispatch",
+          "state": "done",
+          "round": 0,
+          "elapsed_ms": 0
+        },
+        {
+          "run_id": "e2d086b1-3bff-4cc0-a2a9-d5c6aabd7c36",
+          "framework": "langgraph",
+          "node": "plan",
+          "state": "running",
+          "round": 0
+        },
+        {
+          "run_id": "e2d086b1-3bff-4cc0-a2a9-d5c6aabd7c36",
+          "framework": "langgraph",
+          "node": "plan",
+          "state": "done",
+          "round": 1,
+          "elapsed_ms": 2770
+        },
+        {
+          "run_id": "e2d086b1-3bff-4cc0-a2a9-d5c6aabd7c36",
+          "framework": "langgraph",
+          "node": "tools",
+          "state": "running",
+          "round": 1
+        },
+        {
+          "run_id": "e2d086b1-3bff-4cc0-a2a9-d5c6aabd7c36",
+          "framework": "langgraph",
+          "node": "tools",
+          "state": "done",
+          "round": 1,
+          "elapsed_ms": 14588
+        }
+      ],
+      "tools": [
+        "start_practice"
+      ],
+      "output": {
+        "text": "根据《隔离验收知识：升力方向与简化计算》，说明升力和阻力的方向分别依据什么定义，并指出升力是否在任何情况下都直接等同于竖直向上。\n\n\n\n知识点：升力和阻力的方向；难度：基础。请按题目要求作答。\n资料：《隔离验收知识》",
+        "practice": {
+          "status": "awaiting_answer",
+          "subject": "flight_principles",
+          "topic": "升力和阻力的方向",
+          "question_type": "short_answer",
+          "difficulty": "basic",
+          "stem": "根据《隔离验收知识：升力方向与简化计算》，说明升力和阻力的方向分别依据什么定义，并指出升力是否在任何情况下都直接等同于竖直向上。",
+          "options": [],
+          "answer_unit": "",
+          "expires_at": "2026-11-06T14:57:34.219Z",
+          "hint_level": 0,
+          "hint": "",
+          "submitted_answer": "",
+          "submitted_reason": "",
+          "first_answer": "",
+          "first_submitted_at": "",
+          "first_hint_level": null,
+          "first_solution_seen": null,
+          "solution_seen": false,
+          "assisted": false,
+          "correct": null,
+          "score": null,
+          "max_score": null,
+          "reference_answer": "",
+          "explanation": "",
+          "rubric_feedback": [],
+          "feedback": "",
+          "sources": [
+            {
+              "source_id": "148880c3032f71a31837",
+              "file": "飞行原理/隔离验收知识.md",
+              "locator": "第1行起",
+              "locator_type": "markdown_lines",
+              "sha256": "9f71e8be3ad42e2063fd908d3b156f73fff2105a5160eed751daf2da9a0af450",
+              "quote": "",
+              "extraction": "nuwa_knowledge_node"
+            }
+          ],
+          "content_origin": "flyask_local_knowledge_agent",
+          "record_saved": true,
+          "personal_record_saved": false,
+          "instruction": "本次记录已保存到练习服务，不等于写入飞问账号。答对不代表掌握；简答为AI辅助反馈，可由教员复核。"
+        }
+      },
+      "passed": true,
+      "elapsed_ms": 17376
+    },
+    {
+      "id": "short_answer_answer",
+      "thread": "type_short_answer",
+      "input": "升力方向垂直于相对气流，阻力方向平行于相对气流；不能把升力定义为始终竖直向上。",
+      "started_at": "2026-10-30T14:57:34.233Z",
+      "graph": [
+        {
+          "run_id": "8f86f7f6-00d2-4ad9-a479-8b936ba0cf7c",
+          "framework": "langgraph",
+          "node": "dispatch",
+          "state": "running",
+          "round": 0
+        },
+        {
+          "run_id": "8f86f7f6-00d2-4ad9-a479-8b936ba0cf7c",
+          "framework": "langgraph",
+          "node": "dispatch",
+          "state": "done",
+          "round": 0,
+          "elapsed_ms": 0
+        },
+        {
+          "run_id": "8f86f7f6-00d2-4ad9-a479-8b936ba0cf7c",
+          "framework": "langgraph",
+          "node": "respond",
+          "state": "running",
+          "round": 0
+        },
+        {
+          "run_id": "8f86f7f6-00d2-4ad9-a479-8b936ba0cf7c",
+          "framework": "langgraph",
+          "node": "respond",
+          "state": "done",
+          "round": 0,
+          "elapsed_ms": 6347
+        }
+      ],
+      "tools": [
+        "respond_practice"
+      ],
+      "output": {
+        "text": "本题回答正确。\n三项均按语义判为 met：升力与阻力方向均依据相对气流定义，且学生明确否认升力在任何情况下都始终竖直向上。\n参考答案：升力是气动力在垂直于相对气流方向上的分量，阻力是气动力在平行于相对气流方向上的分量；升力方向以相对气流为基准，不能直接等同于任何情况下都竖直向上。\n资料先以相对气流界定升力和阻力的分量方向，并明确否定“升力在任何情况下都竖直向上”的绝对化理解。\n本次作答保存在练习服务，未写入个人学习证据。",
+        "practice": {
+          "status": "graded",
+          "subject": "flight_principles",
+          "topic": "升力和阻力的方向",
+          "question_type": "short_answer",
+          "difficulty": "basic",
+          "stem": "根据《隔离验收知识：升力方向与简化计算》，说明升力和阻力的方向分别依据什么定义，并指出升力是否在任何情况下都直接等同于竖直向上。",
+          "options": [],
+          "answer_unit": "",
+          "expires_at": "2026-11-06T14:57:34.219Z",
+          "hint_level": 0,
+          "hint": "",
+          "submitted_answer": "升力方向垂直于相对气流，阻力方向平行于相对气流；不能把升力定义为始终竖直向上。",
+          "submitted_reason": "",
+          "first_answer": "升力方向垂直于相对气流，阻力方向平行于相对气流；不能把升力定义为始终竖直向上。",
+          "first_submitted_at": "2026-10-30T14:57:34.247Z",
+          "first_hint_level": 0,
+          "first_solution_seen": false,
+          "solution_seen": false,
+          "assisted": false,
+          "correct": true,
+          "score": 3,
+          "max_score": 3,
+          "reference_answer": "升力是气动力在垂直于相对气流方向上的分量，阻力是气动力在平行于相对气流方向上的分量；升力方向以相对气流为基准，不能直接等同于任何情况下都竖直向上。",
+          "explanation": "资料先以相对气流界定升力和阻力的分量方向，并明确否定“升力在任何情况下都竖直向上”的绝对化理解。",
+          "rubric_feedback": [
+            {
+              "id": "r1",
+              "status": "met",
+              "evidence": "升力方向垂直于相对气流",
+              "feedback": "学生明确说明升力方向垂直于相对气流，与“气动力在垂直于相对气流方向上的分量”定义一致。",
+              "criterion": "正确说明升力是气动力在垂直于相对气流方向上的分量。",
+              "max_points": 1,
+              "points": 1
+            },
+            {
+              "id": "r2",
+              "status": "met",
+              "evidence": "阻力方向平行于相对气流",
+              "feedback": "学生明确说明阻力方向平行于相对气流，与“气动力在平行于相对气流方向上的分量”定义一致。",
+              "criterion": "正确说明阻力是气动力在平行于相对气流方向上的分量。",
+              "max_points": 1,
+              "points": 1
+            },
+            {
+              "id": "r3",
+              "status": "met",
+              "evidence": "不能把升力定义为始终竖直向上",
+              "feedback": "学生明确否定升力在任何情况下都始终竖直向上，符合升力方向以相对气流为基准、并非任何情况下都直接等同于竖直向上的要点。",
+              "criterion": "正确指出升力方向以相对气流为基准，并非任何情况下都直接等同于竖直向上。",
+              "max_points": 1,
+              "points": 1
+            }
+          ],
+          "feedback": "三项均按语义判为 met：升力与阻力方向均依据相对气流定义，且学生明确否认升力在任何情况下都始终竖直向上。",
+          "sources": [
+            {
+              "source_id": "148880c3032f71a31837",
+              "file": "飞行原理/隔离验收知识.md",
+              "locator": "第1行起",
+              "locator_type": "markdown_lines",
+              "sha256": "9f71e8be3ad42e2063fd908d3b156f73fff2105a5160eed751daf2da9a0af450",
+              "quote": "升力是气动力在垂直于相对气流方向上的分量，阻力是气动力在平行于相对气流方向上的分量。升力方向的定义以相对气流为基准，不能直接等同于任何情况下都竖直向上。",
+              "extraction": "nuwa_knowledge_node"
+            }
+          ],
+          "content_origin": "flyask_local_knowledge_agent",
+          "record_saved": true,
+          "personal_record_saved": false,
+          "instruction": "本次记录已保存到练习服务，不等于写入飞问账号。答对不代表掌握；简答为AI辅助反馈，可由教员复核。"
+        }
+      },
+      "passed": true,
+      "elapsed_ms": 6361,
+      "answer_strategy": "authored_reference_statement"
+    }
+  ],
+  "calls": [
+    {
+      "number": 1,
+      "case_id": "concept",
+      "purpose": "answer",
+      "reserved_tokens": 4824,
+      "started_at": "2026-10-30T14:55:41.309Z",
+      "usage": {
+        "completion_tokens": 133,
+        "prompt_tokens": 1459,
+        "total_tokens": 1592
+      },
+      "elapsed_ms": 4808
+    },
+    {
+      "number": 2,
+      "case_id": "follow_up",
+      "purpose": "planning_or_generation",
+      "reserved_tokens": 4027,
+      "started_at": "2026-10-30T14:55:46.157Z",
+      "usage": {
+        "completion_tokens": 30,
+        "prompt_tokens": 2169,
+        "total_tokens": 2199
+      },
+      "elapsed_ms": 3207
+    },
+    {
+      "number": 3,
+      "case_id": "follow_up",
+      "purpose": "answer",
+      "reserved_tokens": 5004,
+      "started_at": "2026-10-30T14:55:49.375Z",
+      "usage": {
+        "completion_tokens": 93,
+        "prompt_tokens": 1520,
+        "prompt_tokens_details": {
+          "cached_tokens": 1024
+        },
+        "total_tokens": 1613
+      },
+      "elapsed_ms": 4045
+    },
+    {
+      "number": 4,
+      "case_id": "single_start",
+      "purpose": "planning_or_generation",
+      "reserved_tokens": 3919,
+      "started_at": "2026-10-30T14:55:53.456Z",
+      "usage": {
+        "completion_tokens": 45,
+        "prompt_tokens": 2141,
+        "prompt_tokens_details": {
+          "cached_tokens": 2048
+        },
+        "total_tokens": 2186
+      },
+      "elapsed_ms": 2962
+    },
+    {
+      "number": 5,
+      "case_id": "single_start",
+      "purpose": "planning_or_generation",
+      "reserved_tokens": 4546,
+      "started_at": "2026-10-30T14:55:56.440Z",
+      "usage": {
+        "completion_tokens": 325,
+        "prompt_tokens": 979,
+        "total_tokens": 1304
+      },
+      "elapsed_ms": 8559
+    },
+    {
+      "number": 6,
+      "case_id": "single_start",
+      "purpose": "review",
+      "reserved_tokens": 2986,
+      "started_at": "2026-10-30T14:56:05.004Z",
+      "usage": {
+        "completion_tokens": 62,
+        "prompt_tokens": 953,
+        "total_tokens": 1015
+      },
+      "elapsed_ms": 3639
+    },
+    {
+      "number": 7,
+      "case_id": "multiple_start",
+      "purpose": "planning_or_generation",
+      "reserved_tokens": 3921,
+      "started_at": "2026-10-30T14:56:08.788Z",
+      "usage": {
+        "completion_tokens": 54,
+        "prompt_tokens": 2142,
+        "prompt_tokens_details": {
+          "cached_tokens": 2112
+        },
+        "total_tokens": 2196
+      },
+      "elapsed_ms": 2932
+    },
+    {
+      "number": 8,
+      "case_id": "multiple_start",
+      "purpose": "planning_or_generation",
+      "reserved_tokens": 4549,
+      "started_at": "2026-10-30T14:56:11.729Z",
+      "usage": {
+        "completion_tokens": 404,
+        "prompt_tokens": 980,
+        "prompt_tokens_details": {
+          "cached_tokens": 576
+        },
+        "total_tokens": 1384
+      },
+      "elapsed_ms": 10211
+    },
+    {
+      "number": 9,
+      "case_id": "multiple_start",
+      "purpose": "review",
+      "reserved_tokens": 3146,
+      "started_at": "2026-10-30T14:56:21.945Z",
+      "usage": {
+        "completion_tokens": 80,
+        "prompt_tokens": 1032,
+        "prompt_tokens_details": {
+          "cached_tokens": 192
+        },
+        "total_tokens": 1112
+      },
+      "elapsed_ms": 4406
+    },
+    {
+      "number": 10,
+      "case_id": "judge_start",
+      "purpose": "planning_or_generation",
+      "reserved_tokens": 3918,
+      "started_at": "2026-10-30T14:56:26.408Z",
+      "usage": {
+        "completion_tokens": 27,
+        "prompt_tokens": 2142,
+        "prompt_tokens_details": {
+          "cached_tokens": 2112
+        },
+        "total_tokens": 2169
+      },
+      "elapsed_ms": 2341
+    },
+    {
+      "number": 11,
+      "case_id": "judge_start",
+      "purpose": "planning_or_generation",
+      "reserved_tokens": 5065,
+      "started_at": "2026-10-30T14:56:28.762Z",
+      "usage": {
+        "completion_tokens": 46,
+        "prompt_tokens": 2565,
+        "prompt_tokens_details": {
+          "cached_tokens": 2112
+        },
+        "total_tokens": 2611
+      },
+      "elapsed_ms": 2717
+    },
+    {
+      "number": 12,
+      "case_id": "judge_start",
+      "purpose": "planning_or_generation",
+      "reserved_tokens": 4545,
+      "started_at": "2026-10-30T14:56:31.488Z",
+      "usage": {
+        "completion_tokens": 257,
+        "prompt_tokens": 980,
+        "prompt_tokens_details": {
+          "cached_tokens": 576
+        },
+        "total_tokens": 1237
+      },
+      "elapsed_ms": 7973
+    },
+    {
+      "number": 13,
+      "case_id": "judge_start",
+      "purpose": "review",
+      "reserved_tokens": 2772,
+      "started_at": "2026-10-30T14:56:39.466Z",
+      "usage": {
+        "completion_tokens": 70,
+        "prompt_tokens": 885,
+        "prompt_tokens_details": {
+          "cached_tokens": 192
+        },
+        "total_tokens": 955
+      },
+      "elapsed_ms": 5547
+    },
+    {
+      "number": 14,
+      "case_id": "fill_start",
+      "purpose": "planning_or_generation",
+      "reserved_tokens": 3916,
+      "started_at": "2026-10-30T14:56:45.066Z",
+      "usage": {
+        "completion_tokens": 45,
+        "prompt_tokens": 2141,
+        "prompt_tokens_details": {
+          "cached_tokens": 2112
+        },
+        "total_tokens": 2186
+      },
+      "elapsed_ms": 2667
+    },
+    {
+      "number": 15,
+      "case_id": "fill_start",
+      "purpose": "planning_or_generation",
+      "reserved_tokens": 4544,
+      "started_at": "2026-10-30T14:56:47.742Z",
+      "usage": {
+        "completion_tokens": 222,
+        "prompt_tokens": 979,
+        "prompt_tokens_details": {
+          "cached_tokens": 576
+        },
+        "total_tokens": 1201
+      },
+      "elapsed_ms": 5708
+    },
+    {
+      "number": 16,
+      "case_id": "fill_start",
+      "purpose": "review",
+      "reserved_tokens": 2719,
+      "started_at": "2026-10-30T14:56:53.454Z",
+      "usage": {
+        "completion_tokens": 58,
+        "prompt_tokens": 850,
+        "prompt_tokens_details": {
+          "cached_tokens": 192
+        },
+        "total_tokens": 908
+      },
+      "elapsed_ms": 3295
+    },
+    {
+      "number": 17,
+      "case_id": "numeric_start",
+      "purpose": "planning_or_generation",
+      "reserved_tokens": 3922,
+      "started_at": "2026-10-30T14:56:56.804Z",
+      "usage": {
+        "completion_tokens": 45,
+        "prompt_tokens": 2142,
+        "prompt_tokens_details": {
+          "cached_tokens": 2112
+        },
+        "total_tokens": 2187
+      },
+      "elapsed_ms": 3496
+    },
+    {
+      "number": 18,
+      "case_id": "numeric_start",
+      "purpose": "planning_or_generation",
+      "reserved_tokens": 4548,
+      "started_at": "2026-10-30T14:57:00.309Z",
+      "usage": {
+        "completion_tokens": 436,
+        "prompt_tokens": 979,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "total_tokens": 1415
+      },
+      "elapsed_ms": 11229
+    },
+    {
+      "number": 19,
+      "case_id": "numeric_start",
+      "purpose": "review",
+      "reserved_tokens": 3046,
+      "started_at": "2026-10-30T14:57:11.549Z",
+      "usage": {
+        "completion_tokens": 153,
+        "prompt_tokens": 1063,
+        "prompt_tokens_details": {
+          "cached_tokens": 192
+        },
+        "total_tokens": 1216
+      },
+      "elapsed_ms": 5259
+    },
+    {
+      "number": 20,
+      "case_id": "short_answer_start",
+      "purpose": "planning_or_generation",
+      "reserved_tokens": 3926,
+      "started_at": "2026-10-30T14:57:16.863Z",
+      "usage": {
+        "completion_tokens": 58,
+        "prompt_tokens": 2143,
+        "prompt_tokens_details": {
+          "cached_tokens": 2112
+        },
+        "total_tokens": 2201
+      },
+      "elapsed_ms": 2765
+    },
+    {
+      "number": 21,
+      "case_id": "short_answer_start",
+      "purpose": "planning_or_generation",
+      "reserved_tokens": 4554,
+      "started_at": "2026-10-30T14:57:19.639Z",
+      "usage": {
+        "completion_tokens": 474,
+        "prompt_tokens": 981,
+        "prompt_tokens_details": {
+          "cached_tokens": 576
+        },
+        "total_tokens": 1455
+      },
+      "elapsed_ms": 11177
+    },
+    {
+      "number": 22,
+      "case_id": "short_answer_start",
+      "purpose": "review",
+      "reserved_tokens": 3271,
+      "started_at": "2026-10-30T14:57:30.822Z",
+      "usage": {
+        "completion_tokens": 54,
+        "prompt_tokens": 1102,
+        "prompt_tokens_details": {
+          "cached_tokens": 192
+        },
+        "total_tokens": 1156
+      },
+      "elapsed_ms": 3393
+    },
+    {
+      "number": 23,
+      "case_id": "short_answer_answer",
+      "purpose": "assessment",
+      "reserved_tokens": 5293,
+      "started_at": "2026-10-30T14:57:34.253Z",
+      "usage": {
+        "completion_tokens": 211,
+        "prompt_tokens": 743,
+        "total_tokens": 954
+      },
+      "elapsed_ms": 6328
+    }
+  ],
+  "limits": {
+    "max_calls": 32,
+    "max_reserved_tokens": 100000
+  },
+  "answer_model": "spark-x2.6",
+  "review_model": "spark-x2.6",
+  "knowledge": {
+    "files": 1,
+    "chunks": 1,
+    "indexed_at": "2026-10-30T14:55:41.154Z",
+    "refreshing": false,
+    "refresh_error": null,
+    "method": "bm25_cjk_bigrams",
+    "subjects": {
+      "flight_principles": "飞行原理",
+      "flight_performance": "飞行性能",
+      "aviation_meteorology": "航空气象",
+      "aircraft_systems": "飞行系统",
+      "civil_aviation_regulations": "民航法规",
+      "weight_balance_flight_planning": "载物平衡与飞行计划"
+    }
+  },
+  "corpus_sha256": "2a93aa1dbbcdf3b71fcc54e464fe9553dbf9913b32e006062dde6fb7dfc47154",
+  "cleanup": "owned_temporary_practice_directory_removed",
+  "finished_at": "2026-10-30T14:57:40.615Z",
+  "reserved_tokens": 92961,
+  "passed": true
+}

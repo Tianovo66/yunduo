@@ -1,0 +1,13 @@
+{
+  "name": "飞问SkyAsk",
+  "description": "民航专业学生刷题系统，支持多端答题、AI答疑与错题管理",
+  "icon": "https://agent.nuwax.com/api/f/s3/icon/20260728/9a3a2294e3904ace965f582490ad923a.svg",
+  "coverImg": "https://agent.nuwax.com/api/f/s3/app-dev/20260729/2c5c4d04f483461d8bb0bcab9bc86dc2.png",
+  "coverImgSourceType": "SYSTEM",
+  "needLogin": true,
+  "proxyConfigs": null,
+  "pageArgConfigs": null,
+  "dataSourcePlugins": null,
+  "dataSourceWorkflows": null,
+  "resourceGroup": null
+}

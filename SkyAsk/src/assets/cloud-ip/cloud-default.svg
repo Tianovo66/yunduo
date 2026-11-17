@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 104" width="240" height="208">
+  <defs>
+    <linearGradient id="bodyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EAF6FD"/>
+    </linearGradient>
+  </defs>
+  <!-- 圆润版云朵轮廓：三团大云絮 + 柔和圆底 -->
+  <path d="M28,80 C12,80 10,63 24,59 C17,45 36,39 46,49 C48,33 73,33 77,51 C91,45 103,56 92,68 C101,74 92,87 80,82 C71,89 51,89 45,82 C37,89 21,87 28,80 Z"
+        fill="url(#bodyGrad)" stroke="#87CEEB" stroke-width="4" stroke-linejoin="round"/>
+  <!-- 暖黄腮红 + 高光点（还原 1.png） -->
+  <g fill="#FFD966" opacity="0.55">
+    <ellipse cx="40" cy="72" rx="7.5" ry="4.6"/>
+    <ellipse cx="80" cy="72" rx="7.5" ry="4.6"/>
+  </g>
+  <g fill="#FFFFFF" opacity="0.85">
+    <circle cx="38" cy="71" r="1.6"/>
+    <circle cx="78" cy="71" r="1.6"/>
+  </g>
+  <!-- 闭合笑眼 + 小微笑（墨黑 #2B3A4A） -->
+  <g fill="none" stroke="#2B3A4A" stroke-width="3.2" stroke-linecap="round">
+    <path d="M35,55 q6,6 12,0"/>
+    <path d="M67,55 q6,6 12,0"/>
+    <path d="M52,67 q8,7 16,0"/>
+  </g>
+</svg>

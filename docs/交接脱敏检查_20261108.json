@@ -1,0 +1,8 @@
+{
+  "date": "2026-11-08",
+  "scope": "current Git candidates, not rewritten history",
+  "scanned_files": 911,
+  "token_private_key_known_local_secret_matches": 0,
+  "review": "Credential assignment and URL matches manually reviewed: isolated/test values, field names, invalid URL fixtures. Personal runtime paths generalized; original evidence unchanged. Local configuration, raw knowledge and private outputs ignored.",
+  "limitations": "Pattern and known local-value scan cannot prove absence of every possible secret; history author metadata retained."
+}

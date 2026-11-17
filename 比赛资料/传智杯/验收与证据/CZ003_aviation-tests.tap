@@ -1,0 +1,49 @@
+Already up to date
+
+Done in 1s using pnpm v11.25.0
+TAP version 13
+# Subtest: six response types handle text and deterministic objective comparison
+ok 1 - six response types handle text and deterministic objective comparison
+  ---
+  duration_ms: 3.8158
+  type: 'test'
+  ...
+# Subtest: source validation rejects invented citations and rubric without source
+ok 2 - source validation rejects invented citations and rubric without source
+  ---
+  duration_ms: 1.2381
+  type: 'test'
+  ...
+# Subtest: semantic scores require exact student evidence and abstain on uncertainty
+ok 3 - semantic scores require exact student evidence and abstain on uncertainty
+  ---
+  duration_ms: 1.1108
+  type: 'test'
+  ...
+# Subtest: short answer lifecycle hides answers, preserves intent and evidence across restart
+ok 4 - short answer lifecycle hides answers, preserves intent and evidence across restart
+  ---
+  duration_ms: 51.2117
+  type: 'test'
+  ...
+# Subtest: missing knowledge, rejected review and invalid evidence cannot create fake grades
+ok 5 - missing knowledge, rejected review and invalid evidence cannot create fake grades
+  ---
+  duration_ms: 24.0725
+  type: 'test'
+  ...
+# Subtest: HTTP unified tools and legacy paths coexist, rejecting identity and malformed text
+ok 6 - HTTP unified tools and legacy paths coexist, rejecting identity and malformed text
+  ---
+  duration_ms: 254.0454
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 720.7742

@@ -1,0 +1,421 @@
+{
+  "method": "字符二元BM25；32条人工编写语义查询；非女娲向量检索验收",
+  "results": [
+    {
+      "query": "为什么空气变热不能直接断定密度一定变小",
+      "expected": "KP-C01-003",
+      "top5": [
+        "KP-C01-003",
+        "KP-C07-015",
+        "KP-C03-011",
+        "KP-C03-012",
+        "KP-C03-013"
+      ],
+      "hit_at_5": true,
+      "hit_at_1": true
+    },
+    {
+      "query": "连续介质模型里流体受到哪些力",
+      "expected": "KP-C01-002",
+      "top5": [
+        "KP-C01-002",
+        "KP-C02-011",
+        "KP-C02-008",
+        "KP-C02-007",
+        "KP-C01-004"
+      ],
+      "hit_at_5": true,
+      "hit_at_1": true
+    },
+    {
+      "query": "静止液体的压力梯度和重力有什么关系",
+      "expected": "KP-C02-001",
+      "top5": [
+        "KP-C02-002",
+        "KP-C02-001",
+        "KP-C01-002",
+        "KP-C03-008",
+        "KP-C07-011"
+      ],
+      "hit_at_5": true,
+      "hit_at_1": false
+    },
+    {
+      "query": "质量守恒如何解释管道变细流速增加",
+      "expected": "KP-C02-007",
+      "top5": [
+        "KP-C02-007",
+        "KP-C04-001",
+        "KP-C04-010",
+        "KP-C04-008",
+        "KP-C04-009"
+      ],
+      "hit_at_5": true,
+      "hit_at_1": true
+    },
+    {
+      "query": "总压静压动压的区别与适用条件",
+      "expected": "KP-C02-008",
+      "top5": [
+        "KP-C02-008",
+        "KP-C07-022",
+        "KP-C02-009",
+        "KP-C07-023",
+        "KP-C06-011"
+      ],
+      "hit_at_5": true,
+      "hit_at_1": true
+    },
+    {
+      "query": "皮托管怎么测出速度",
+      "expected": "KP-C02-009",
+      "top5": [
+        "KP-C02-009",
+        "KP-C09-009",
+        "KP-C08-010",
+        "KP-C07-005",
+        "KP-C08-006"
+      ],
+      "hit_at_5": true,
+      "hit_at_1": true
+    },
+    {
+      "query": "TAS和GS能否互相代替",
+      "expected": "KP-C02-010",
+      "top5": [
+        "KP-C02-010",
+        "KP-C09-002",
+        "KP-C06-008",
+        "KP-C07-005",
+        "KP-C06-007"
+      ],
+      "hit_at_5": true,
+      "hit_at_1": true
+    },
+    {
+      "query": "飞机基本飞行仪表有哪几个",
+      "expected": "KP-C03-002",
+      "top5": [
+        "KP-C03-002",
+        "KP-C08-021",
+        "KP-C08-020",
+        "KP-C08-022",
+        "KP-C02-010"
+      ],
+      "hit_at_5": true,
+      "hit_at_1": true
+    },
+    {
+      "query": "升力系数固定时速度翻倍的升力",
+      "expected": "KP-C03-011",
+      "top5": [
+        "KP-C07-001",
+        "KP-C03-012",
+        "KP-C08-006",
+        "KP-C03-014",
+        "KP-C03-011"
+      ],
+      "hit_at_5": true,
+      "hit_at_1": false
+    },
+    {
+      "query": "平飞时速度翻倍升力是否四倍",
+      "expected": "KP-C07-001",
+      "top5": [
+        "KP-C07-001",
+        "KP-C03-011",
+        "KP-C03-012",
+        "KP-C08-006",
+        "KP-C08-005"
+      ],
+      "hit_at_5": true,
+      "hit_at_1": true
+    },
+    {
+      "query": "迎角变化怎样影响升力系数",
+      "expected": "KP-C03-012",
+      "top5": [
+        "KP-C03-014",
+        "KP-C03-012",
+        "KP-C03-011",
+        "KP-C08-006",
+        "KP-C09-007"
+      ],
+      "hit_at_5": true,
+      "hit_at_1": false
+    },
+    {
+      "query": "翼尖涡为什么产生诱导阻力",
+      "expected": "KP-C03-022",
+      "top5": [
+        "KP-C03-022",
+        "KP-C03-026",
+        "KP-C03-021",
+        "KP-C03-020",
+        "KP-C07-015"
+      ],
+      "hit_at_5": true,
+      "hit_at_1": true
+    },
+    {
+      "query": "最大升阻比和滑翔距离",
+      "expected": "KP-C03-024",
+      "top5": [
+        "KP-C03-024",
+        "KP-C03-025",
+        "KP-C07-013",
+        "KP-C07-012",
+        "KP-C07-032"
+      ],
+      "hit_at_5": true,
+      "hit_at_1": true
+    },
+    {
+      "query": "前缘缝翼如何推迟分离",
+      "expected": "KP-C03-027",
+      "top5": [
+        "KP-C03-027",
+        "KP-C06-007",
+        "KP-C04-014",
+        "KP-C03-014",
+        "KP-C02-011"
+      ],
+      "hit_at_5": true,
+      "hit_at_1": true
+    },
+    {
+      "query": "马赫数应该用真空速还是地速",
+      "expected": "KP-C04-002",
+      "top5": [
+        "KP-C08-027",
+        "KP-C04-002",
+        "KP-C04-005",
+        "KP-C02-010",
+        "KP-C02-009"
+      ],
+      "hit_at_5": true,
+      "hit_at_1": false
+    },
+    {
+      "query": "临界马赫数为何不等于飞机达到声速",
+      "expected": "KP-C04-009",
+      "top5": [
+        "KP-C04-009",
+        "KP-C04-010",
+        "KP-C04-008",
+        "KP-C04-007",
+        "KP-C04-002"
+      ],
+      "hit_at_5": true,
+      "hit_at_1": true
+    },
+    {
+      "query": "高空抖振边界图如何看",
+      "expected": "KP-C04-012",
+      "top5": [
+        "KP-C04-012",
+        "KP-C04-013",
+        "KP-C06-007",
+        "KP-C09-008",
+        "KP-C04-003"
+      ],
+      "hit_at_5": true,
+      "hit_at_1": true
+    },
+    {
+      "query": "轴功率与有效功率决定螺旋桨效率",
+      "expected": "KP-C05-008",
+      "top5": [
+        "KP-C05-008",
+        "KP-C05-003",
+        "KP-C05-004",
+        "KP-C05-006",
+        "KP-C07-008"
+      ],
+      "hit_at_5": true,
+      "hit_at_1": true
+    },
+    {
+      "query": "P-factor为什么有不对称拉力",
+      "expected": "KP-C05-012",
+      "top5": [
+        "KP-C05-012",
+        "KP-C07-017",
+        "KP-C07-015",
+        "KP-C09-003",
+        "KP-C07-021"
+      ],
+      "hit_at_5": true,
+      "hit_at_1": true
+    },
+    {
+      "query": "静稳定和动稳定有哪些区别",
+      "expected": "KP-C06-007",
+      "top5": [
+        "KP-C06-008",
+        "KP-C06-007",
+        "KP-C06-017",
+        "KP-C06-010",
+        "KP-C06-011"
+      ],
+      "hit_at_5": true,
+      "hit_at_1": false
+    },
+    {
+      "query": "荷兰滚为什么会偏航滚转耦合",
+      "expected": "KP-C06-015",
+      "top5": [
+        "KP-C06-015",
+        "KP-C06-013",
+        "KP-C06-014",
+        "KP-C07-015",
+        "KP-C06-023"
+      ],
+      "hit_at_5": true,
+      "hit_at_1": true
+    },
+    {
+      "query": "最小操纵速度VMCA的含义",
+      "expected": "KP-C06-026",
+      "top5": [
+        "KP-C06-026",
+        "KP-C09-004",
+        "KP-C09-005",
+        "KP-C07-003",
+        "KP-C07-034"
+      ],
+      "hit_at_5": true,
+      "hit_at_1": true
+    },
+    {
+      "query": "所需功率最小和所需拉力最小相同吗",
+      "expected": "KP-C07-003",
+      "top5": [
+        "KP-C07-003",
+        "KP-C07-002",
+        "KP-C07-004",
+        "KP-C03-025",
+        "KP-C03-024"
+      ],
+      "hit_at_5": true,
+      "hit_at_1": true
+    },
+    {
+      "query": "航程最长和航时最长是不是同一种速度",
+      "expected": "KP-C07-006",
+      "top5": [
+        "KP-C07-006",
+        "KP-C07-007",
+        "KP-C07-004",
+        "KP-C07-018",
+        "KP-C02-006"
+      ],
+      "hit_at_5": true,
+      "hit_at_1": true
+    },
+    {
+      "query": "Vx与Vy分别代表什么爬升能力",
+      "expected": "KP-C07-010",
+      "top5": [
+        "KP-C07-010",
+        "KP-C08-007",
+        "KP-C07-008",
+        "KP-C07-009",
+        "KP-C07-015"
+      ],
+      "hit_at_5": true,
+      "hit_at_1": true
+    },
+    {
+      "query": "稳定逆风对爬升率与对地梯度的影响",
+      "expected": "KP-C07-014",
+      "top5": [
+        "KP-C07-014",
+        "KP-C07-008",
+        "KP-C08-024",
+        "KP-C07-009",
+        "KP-C08-026"
+      ],
+      "hit_at_5": true,
+      "hit_at_1": true
+    },
+    {
+      "query": "平稳转弯坡度与载荷因数关系",
+      "expected": "KP-C07-017",
+      "top5": [
+        "KP-C07-017",
+        "KP-C08-013",
+        "KP-C08-014",
+        "KP-C07-016",
+        "KP-C09-008"
+      ],
+      "hit_at_5": true,
+      "hit_at_1": true
+    },
+    {
+      "query": "如何用两端数据线性插值查性能表",
+      "expected": "KP-C07-025",
+      "top5": [
+        "KP-C07-024",
+        "KP-C07-025",
+        "KP-C07-030",
+        "KP-C07-031",
+        "KP-C07-032"
+      ],
+      "hit_at_5": true,
+      "hit_at_1": false
+    },
+    {
+      "query": "限制载荷因数与极限载荷因数区别",
+      "expected": "KP-C09-008",
+      "top5": [
+        "KP-C09-008",
+        "KP-C07-017",
+        "KP-C09-007",
+        "KP-C08-013",
+        "KP-C08-014"
+      ],
+      "hit_at_5": true,
+      "hit_at_1": true
+    },
+    {
+      "query": "失速取决于速度还是临界迎角",
+      "expected": "KP-C09-002",
+      "top5": [
+        "KP-C09-002",
+        "KP-C03-014",
+        "KP-C03-027",
+        "KP-C09-003",
+        "KP-C09-001"
+      ],
+      "hit_at_5": true,
+      "hit_at_1": true
+    },
+    {
+      "query": "低空风切变与稳定风有哪些不同",
+      "expected": "KP-C09-010",
+      "top5": [
+        "KP-C09-010",
+        "KP-C07-014",
+        "KP-C09-006",
+        "KP-C06-020",
+        "KP-C06-023"
+      ],
+      "hit_at_5": true,
+      "hit_at_1": true
+    },
+    {
+      "query": "尾流涡旋产生与消散有什么特点",
+      "expected": "KP-C09-011",
+      "top5": [
+        "KP-C09-011",
+        "KP-C09-012",
+        "KP-C07-015",
+        "KP-C03-009",
+        "KP-C03-008"
+      ],
+      "hit_at_5": true,
+      "hit_at_1": true
+    }
+  ]
+}

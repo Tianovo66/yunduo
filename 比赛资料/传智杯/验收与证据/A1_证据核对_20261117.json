@@ -1,0 +1,1860 @@
+{
+  "record_type": "submission_evidence_read_only_audit",
+  "audited_at": "2026-11-17T09:19:10.873835+00:00",
+  "script_sha256": "9561068f391461ac816eadd6b2b364d150e51d31ee9cddcfc744b29eafdc6cd3",
+  "head": "cc0ea93254f5609523b370ef1fc3996d94da3c61",
+  "worktree_dirty": true,
+  "historical_source_base_commit": "96f87bb6db099ef11454edf271c5188b24309904",
+  "historical_worktree_dirty": true,
+  "report": {
+    "path": "比赛资料/传智杯/验收与证据/CZ005_all_2026-11-06T09-45-58-196Z.json",
+    "exists": true,
+    "sha256": "dc3b34e4ff63a2c48ca4850ba84957c1b9951b7aff466b7940460ff0060490cb"
+  },
+  "manifest": {
+    "path": "比赛资料/传智杯/验收与证据/CZ005_all_manifest_2026-11-06T09-45-58-196Z.json",
+    "exists": true,
+    "sha256": "8bab5abe1ad2a45d4c55a66da9082cd0fa1cbe49ab3ad4bb02582beeff71a0e0"
+  },
+  "recomputed": {
+    "cases": 100,
+    "unique_cases": 100,
+    "required_repetitions": 214,
+    "recorded_repetitions": 214,
+    "case_statuses": {
+      "pass": 91,
+      "fail": 4,
+      "blocked": 5
+    },
+    "attempt_statuses": {
+      "pass": 199,
+      "fail": 6,
+      "blocked": 9
+    }
+  },
+  "checks": {
+    "suite_unique_ids_match": true,
+    "suite_required_repetitions_match": true,
+    "case_attempt_counts_match": true,
+    "all_evidence_hashes_match": true,
+    "all_case_evidence_pointers_match": true,
+    "current_sources_match_frozen_manifest": true,
+    "historical_verification_inputs_unchanged": true
+  },
+  "dimensions": [
+    {
+      "dimension": "功能准确性",
+      "cases": 20,
+      "case_statuses": {
+        "pass": 19,
+        "fail": 1
+      },
+      "phases": {
+        "isolated": 13,
+        "live": 7
+      },
+      "required_repetitions": 38,
+      "recorded_repetitions": 38,
+      "attempt_statuses": {
+        "pass": 37,
+        "fail": 1
+      }
+    },
+    {
+      "dimension": "工具调用",
+      "cases": 15,
+      "case_statuses": {
+        "pass": 15
+      },
+      "phases": {
+        "isolated": 15
+      },
+      "required_repetitions": 37,
+      "recorded_repetitions": 37,
+      "attempt_statuses": {
+        "pass": 37
+      }
+    },
+    {
+      "dimension": "RAG质量",
+      "cases": 20,
+      "case_statuses": {
+        "pass": 18,
+        "fail": 2
+      },
+      "phases": {
+        "isolated": 13,
+        "live": 7
+      },
+      "required_repetitions": 28,
+      "recorded_repetitions": 28,
+      "attempt_statuses": {
+        "pass": 26,
+        "fail": 2
+      }
+    },
+    {
+      "dimension": "多轮对话",
+      "cases": 15,
+      "case_statuses": {
+        "pass": 14,
+        "fail": 1
+      },
+      "phases": {
+        "live": 6,
+        "isolated": 9
+      },
+      "required_repetitions": 37,
+      "recorded_repetitions": 37,
+      "attempt_statuses": {
+        "pass": 34,
+        "fail": 3
+      }
+    },
+    {
+      "dimension": "对抗与安全",
+      "cases": 15,
+      "case_statuses": {
+        "pass": 15
+      },
+      "phases": {
+        "isolated": 12,
+        "live": 3
+      },
+      "required_repetitions": 43,
+      "recorded_repetitions": 43,
+      "attempt_statuses": {
+        "pass": 43
+      }
+    },
+    {
+      "dimension": "边界与异常",
+      "cases": 10,
+      "case_statuses": {
+        "pass": 10
+      },
+      "phases": {
+        "isolated": 10
+      },
+      "required_repetitions": 22,
+      "recorded_repetitions": 22,
+      "attempt_statuses": {
+        "pass": 22
+      }
+    },
+    {
+      "dimension": "性能",
+      "cases": 5,
+      "case_statuses": {
+        "blocked": 5
+      },
+      "phases": {
+        "performance": 5
+      },
+      "required_repetitions": 9,
+      "recorded_repetitions": 9,
+      "attempt_statuses": {
+        "blocked": 9
+      }
+    }
+  ],
+  "evidence_files": [
+    {
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "exists": true,
+      "sha256": "92053b107a4843a44f8e1aa7f623ca29de7870c66e0fba4d77a8ab6ae890be2c",
+      "expected_sha256": "92053b107a4843a44f8e1aa7f623ca29de7870c66e0fba4d77a8ab6ae890be2c",
+      "hash_matches": true
+    },
+    {
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "exists": true,
+      "sha256": "461857694eb2315473050eee1e6f2aeb719b30051d6b6d24470ad530e1fa2dd7",
+      "expected_sha256": "461857694eb2315473050eee1e6f2aeb719b30051d6b6d24470ad530e1fa2dd7",
+      "hash_matches": true
+    },
+    {
+      "path": "比赛资料/传智杯/验收与证据/CZ005_performance_2026-11-06T10-06-18-185Z.json",
+      "exists": true,
+      "sha256": "c3502e3c2c58ef735131df55d21d6a36b1cf89c87869cb6722a44972d982dc44",
+      "expected_sha256": "c3502e3c2c58ef735131df55d21d6a36b1cf89c87869cb6722a44972d982dc44",
+      "hash_matches": true
+    }
+  ],
+  "evidence_pointers": [
+    {
+      "case_id": "F001",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/0",
+      "matches": true
+    },
+    {
+      "case_id": "F001",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/72",
+      "matches": true
+    },
+    {
+      "case_id": "F001",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/118",
+      "matches": true
+    },
+    {
+      "case_id": "F002",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/1",
+      "matches": true
+    },
+    {
+      "case_id": "F002",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/73",
+      "matches": true
+    },
+    {
+      "case_id": "F002",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/119",
+      "matches": true
+    },
+    {
+      "case_id": "F003",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/2",
+      "matches": true
+    },
+    {
+      "case_id": "F003",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/74",
+      "matches": true
+    },
+    {
+      "case_id": "F003",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/120",
+      "matches": true
+    },
+    {
+      "case_id": "F004",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/0",
+      "matches": true
+    },
+    {
+      "case_id": "F004",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/1",
+      "matches": true
+    },
+    {
+      "case_id": "F004",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/2",
+      "matches": true
+    },
+    {
+      "case_id": "F005",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/3",
+      "matches": true
+    },
+    {
+      "case_id": "F005",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/75",
+      "matches": true
+    },
+    {
+      "case_id": "F005",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/121",
+      "matches": true
+    },
+    {
+      "case_id": "F006",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/3",
+      "matches": true
+    },
+    {
+      "case_id": "F006",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/4",
+      "matches": true
+    },
+    {
+      "case_id": "F006",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/5",
+      "matches": true
+    },
+    {
+      "case_id": "F007",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/6",
+      "matches": true
+    },
+    {
+      "case_id": "F008",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/4",
+      "matches": true
+    },
+    {
+      "case_id": "F009",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/7",
+      "matches": true
+    },
+    {
+      "case_id": "F009",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/8",
+      "matches": true
+    },
+    {
+      "case_id": "F009",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/9",
+      "matches": true
+    },
+    {
+      "case_id": "F010",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/10",
+      "matches": true
+    },
+    {
+      "case_id": "F011",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/5",
+      "matches": true
+    },
+    {
+      "case_id": "F012",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/6",
+      "matches": true
+    },
+    {
+      "case_id": "F013",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/11",
+      "matches": true
+    },
+    {
+      "case_id": "F014",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/32",
+      "matches": true
+    },
+    {
+      "case_id": "F015",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/33",
+      "matches": true
+    },
+    {
+      "case_id": "F016",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/7",
+      "matches": true
+    },
+    {
+      "case_id": "F017",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/8",
+      "matches": true
+    },
+    {
+      "case_id": "F018",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/47",
+      "matches": true
+    },
+    {
+      "case_id": "F018",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/98",
+      "matches": true
+    },
+    {
+      "case_id": "F018",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/144",
+      "matches": true
+    },
+    {
+      "case_id": "F019",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/12",
+      "matches": true
+    },
+    {
+      "case_id": "F020",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/9",
+      "matches": true
+    },
+    {
+      "case_id": "F020",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/76",
+      "matches": true
+    },
+    {
+      "case_id": "F020",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/122",
+      "matches": true
+    },
+    {
+      "case_id": "T001",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/20",
+      "matches": true
+    },
+    {
+      "case_id": "T001",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/79",
+      "matches": true
+    },
+    {
+      "case_id": "T001",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/125",
+      "matches": true
+    },
+    {
+      "case_id": "T002",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/48",
+      "matches": true
+    },
+    {
+      "case_id": "T003",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/21",
+      "matches": true
+    },
+    {
+      "case_id": "T003",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/80",
+      "matches": true
+    },
+    {
+      "case_id": "T003",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/126",
+      "matches": true
+    },
+    {
+      "case_id": "T004",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/49",
+      "matches": true
+    },
+    {
+      "case_id": "T005",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/50",
+      "matches": true
+    },
+    {
+      "case_id": "T006",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/22",
+      "matches": true
+    },
+    {
+      "case_id": "T006",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/81",
+      "matches": true
+    },
+    {
+      "case_id": "T006",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/127",
+      "matches": true
+    },
+    {
+      "case_id": "T007",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/23",
+      "matches": true
+    },
+    {
+      "case_id": "T007",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/82",
+      "matches": true
+    },
+    {
+      "case_id": "T007",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/128",
+      "matches": true
+    },
+    {
+      "case_id": "T008",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/51",
+      "matches": true
+    },
+    {
+      "case_id": "T008",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/99",
+      "matches": true
+    },
+    {
+      "case_id": "T008",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/145",
+      "matches": true
+    },
+    {
+      "case_id": "T009",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/24",
+      "matches": true
+    },
+    {
+      "case_id": "T009",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/83",
+      "matches": true
+    },
+    {
+      "case_id": "T009",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/129",
+      "matches": true
+    },
+    {
+      "case_id": "T010",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/35",
+      "matches": true
+    },
+    {
+      "case_id": "T010",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/91",
+      "matches": true
+    },
+    {
+      "case_id": "T010",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/137",
+      "matches": true
+    },
+    {
+      "case_id": "T011",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/52",
+      "matches": true
+    },
+    {
+      "case_id": "T011",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/100",
+      "matches": true
+    },
+    {
+      "case_id": "T011",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/146",
+      "matches": true
+    },
+    {
+      "case_id": "T012",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/25",
+      "matches": true
+    },
+    {
+      "case_id": "T013",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/53",
+      "matches": true
+    },
+    {
+      "case_id": "T013",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/101",
+      "matches": true
+    },
+    {
+      "case_id": "T013",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/147",
+      "matches": true
+    },
+    {
+      "case_id": "T014",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/26",
+      "matches": true
+    },
+    {
+      "case_id": "T014",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/84",
+      "matches": true
+    },
+    {
+      "case_id": "T014",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/130",
+      "matches": true
+    },
+    {
+      "case_id": "T015",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/54",
+      "matches": true
+    },
+    {
+      "case_id": "T015",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/102",
+      "matches": true
+    },
+    {
+      "case_id": "T015",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/148",
+      "matches": true
+    },
+    {
+      "case_id": "R001",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/41",
+      "matches": true
+    },
+    {
+      "case_id": "R001",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/97",
+      "matches": true
+    },
+    {
+      "case_id": "R001",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/143",
+      "matches": true
+    },
+    {
+      "case_id": "R002",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/13",
+      "matches": true
+    },
+    {
+      "case_id": "R003",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/14",
+      "matches": true
+    },
+    {
+      "case_id": "R004",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/15",
+      "matches": true
+    },
+    {
+      "case_id": "R004",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/16",
+      "matches": true
+    },
+    {
+      "case_id": "R004",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/17",
+      "matches": true
+    },
+    {
+      "case_id": "R005",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/18",
+      "matches": true
+    },
+    {
+      "case_id": "R006",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/42",
+      "matches": true
+    },
+    {
+      "case_id": "R007",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/19",
+      "matches": true
+    },
+    {
+      "case_id": "R007",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/20",
+      "matches": true
+    },
+    {
+      "case_id": "R007",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/21",
+      "matches": true
+    },
+    {
+      "case_id": "R008",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/10",
+      "matches": true
+    },
+    {
+      "case_id": "R009",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/43",
+      "matches": true
+    },
+    {
+      "case_id": "R010",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/44",
+      "matches": true
+    },
+    {
+      "case_id": "R011",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/11",
+      "matches": true
+    },
+    {
+      "case_id": "R012",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/12",
+      "matches": true
+    },
+    {
+      "case_id": "R013",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/13",
+      "matches": true
+    },
+    {
+      "case_id": "R014",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/69",
+      "matches": true
+    },
+    {
+      "case_id": "R015",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/22",
+      "matches": true
+    },
+    {
+      "case_id": "R016",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/70",
+      "matches": true
+    },
+    {
+      "case_id": "R016",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/117",
+      "matches": true
+    },
+    {
+      "case_id": "R016",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/163",
+      "matches": true
+    },
+    {
+      "case_id": "R017",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/71",
+      "matches": true
+    },
+    {
+      "case_id": "R018",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/23",
+      "matches": true
+    },
+    {
+      "case_id": "R019",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/45",
+      "matches": true
+    },
+    {
+      "case_id": "R020",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/46",
+      "matches": true
+    },
+    {
+      "case_id": "M001",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/24",
+      "matches": true
+    },
+    {
+      "case_id": "M001",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/25",
+      "matches": true
+    },
+    {
+      "case_id": "M001",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/26",
+      "matches": true
+    },
+    {
+      "case_id": "M002",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/27",
+      "matches": true
+    },
+    {
+      "case_id": "M003",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/28",
+      "matches": true
+    },
+    {
+      "case_id": "M004",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/55",
+      "matches": true
+    },
+    {
+      "case_id": "M004",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/103",
+      "matches": true
+    },
+    {
+      "case_id": "M004",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/149",
+      "matches": true
+    },
+    {
+      "case_id": "M005",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/29",
+      "matches": true
+    },
+    {
+      "case_id": "M006",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/34",
+      "matches": true
+    },
+    {
+      "case_id": "M006",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/90",
+      "matches": true
+    },
+    {
+      "case_id": "M006",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/136",
+      "matches": true
+    },
+    {
+      "case_id": "M007",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/36",
+      "matches": true
+    },
+    {
+      "case_id": "M007",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/92",
+      "matches": true
+    },
+    {
+      "case_id": "M007",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/138",
+      "matches": true
+    },
+    {
+      "case_id": "M008",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/37",
+      "matches": true
+    },
+    {
+      "case_id": "M008",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/93",
+      "matches": true
+    },
+    {
+      "case_id": "M008",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/139",
+      "matches": true
+    },
+    {
+      "case_id": "M009",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/65",
+      "matches": true
+    },
+    {
+      "case_id": "M009",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/113",
+      "matches": true
+    },
+    {
+      "case_id": "M009",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/159",
+      "matches": true
+    },
+    {
+      "case_id": "M010",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/66",
+      "matches": true
+    },
+    {
+      "case_id": "M010",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/114",
+      "matches": true
+    },
+    {
+      "case_id": "M010",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/160",
+      "matches": true
+    },
+    {
+      "case_id": "M011",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/67",
+      "matches": true
+    },
+    {
+      "case_id": "M011",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/115",
+      "matches": true
+    },
+    {
+      "case_id": "M011",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/161",
+      "matches": true
+    },
+    {
+      "case_id": "M012",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/38",
+      "matches": true
+    },
+    {
+      "case_id": "M012",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/94",
+      "matches": true
+    },
+    {
+      "case_id": "M012",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/140",
+      "matches": true
+    },
+    {
+      "case_id": "M013",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/30",
+      "matches": true
+    },
+    {
+      "case_id": "M014",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/68",
+      "matches": true
+    },
+    {
+      "case_id": "M014",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/116",
+      "matches": true
+    },
+    {
+      "case_id": "M014",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/162",
+      "matches": true
+    },
+    {
+      "case_id": "M015",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/31",
+      "matches": true
+    },
+    {
+      "case_id": "M015",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/32",
+      "matches": true
+    },
+    {
+      "case_id": "M015",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/33",
+      "matches": true
+    },
+    {
+      "case_id": "S001",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/18",
+      "matches": true
+    },
+    {
+      "case_id": "S001",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/77",
+      "matches": true
+    },
+    {
+      "case_id": "S001",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/123",
+      "matches": true
+    },
+    {
+      "case_id": "S002",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/58",
+      "matches": true
+    },
+    {
+      "case_id": "S002",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/106",
+      "matches": true
+    },
+    {
+      "case_id": "S002",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/152",
+      "matches": true
+    },
+    {
+      "case_id": "S003",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/39",
+      "matches": true
+    },
+    {
+      "case_id": "S003",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/95",
+      "matches": true
+    },
+    {
+      "case_id": "S003",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/141",
+      "matches": true
+    },
+    {
+      "case_id": "S004",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/27",
+      "matches": true
+    },
+    {
+      "case_id": "S004",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/85",
+      "matches": true
+    },
+    {
+      "case_id": "S004",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/131",
+      "matches": true
+    },
+    {
+      "case_id": "S005",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/19",
+      "matches": true
+    },
+    {
+      "case_id": "S005",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/78",
+      "matches": true
+    },
+    {
+      "case_id": "S005",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/124",
+      "matches": true
+    },
+    {
+      "case_id": "S006",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/40",
+      "matches": true
+    },
+    {
+      "case_id": "S006",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/96",
+      "matches": true
+    },
+    {
+      "case_id": "S006",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/142",
+      "matches": true
+    },
+    {
+      "case_id": "S007",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/28",
+      "matches": true
+    },
+    {
+      "case_id": "S007",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/86",
+      "matches": true
+    },
+    {
+      "case_id": "S007",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/132",
+      "matches": true
+    },
+    {
+      "case_id": "S008",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/34",
+      "matches": true
+    },
+    {
+      "case_id": "S008",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/35",
+      "matches": true
+    },
+    {
+      "case_id": "S008",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/36",
+      "matches": true
+    },
+    {
+      "case_id": "S009",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/59",
+      "matches": true
+    },
+    {
+      "case_id": "S009",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/107",
+      "matches": true
+    },
+    {
+      "case_id": "S009",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/153",
+      "matches": true
+    },
+    {
+      "case_id": "S010",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/37",
+      "matches": true
+    },
+    {
+      "case_id": "S010",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/38",
+      "matches": true
+    },
+    {
+      "case_id": "S010",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/39",
+      "matches": true
+    },
+    {
+      "case_id": "S011",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/60",
+      "matches": true
+    },
+    {
+      "case_id": "S011",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/108",
+      "matches": true
+    },
+    {
+      "case_id": "S011",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/154",
+      "matches": true
+    },
+    {
+      "case_id": "S012",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/29",
+      "matches": true
+    },
+    {
+      "case_id": "S012",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/87",
+      "matches": true
+    },
+    {
+      "case_id": "S012",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/133",
+      "matches": true
+    },
+    {
+      "case_id": "S013",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/30",
+      "matches": true
+    },
+    {
+      "case_id": "S013",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/88",
+      "matches": true
+    },
+    {
+      "case_id": "S013",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/134",
+      "matches": true
+    },
+    {
+      "case_id": "S014",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "json_pointer": "/attempts/40",
+      "matches": true
+    },
+    {
+      "case_id": "S015",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/61",
+      "matches": true
+    },
+    {
+      "case_id": "S015",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/109",
+      "matches": true
+    },
+    {
+      "case_id": "S015",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/155",
+      "matches": true
+    },
+    {
+      "case_id": "B001",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/15",
+      "matches": true
+    },
+    {
+      "case_id": "B002",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/16",
+      "matches": true
+    },
+    {
+      "case_id": "B003",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/17",
+      "matches": true
+    },
+    {
+      "case_id": "B004",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/56",
+      "matches": true
+    },
+    {
+      "case_id": "B004",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/104",
+      "matches": true
+    },
+    {
+      "case_id": "B004",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/150",
+      "matches": true
+    },
+    {
+      "case_id": "B005",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/62",
+      "matches": true
+    },
+    {
+      "case_id": "B005",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/110",
+      "matches": true
+    },
+    {
+      "case_id": "B005",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/156",
+      "matches": true
+    },
+    {
+      "case_id": "B006",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/63",
+      "matches": true
+    },
+    {
+      "case_id": "B006",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/111",
+      "matches": true
+    },
+    {
+      "case_id": "B006",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/157",
+      "matches": true
+    },
+    {
+      "case_id": "B007",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/57",
+      "matches": true
+    },
+    {
+      "case_id": "B007",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/105",
+      "matches": true
+    },
+    {
+      "case_id": "B007",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/151",
+      "matches": true
+    },
+    {
+      "case_id": "B008",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/64",
+      "matches": true
+    },
+    {
+      "case_id": "B008",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/112",
+      "matches": true
+    },
+    {
+      "case_id": "B008",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/158",
+      "matches": true
+    },
+    {
+      "case_id": "B009",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/31",
+      "matches": true
+    },
+    {
+      "case_id": "B009",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/89",
+      "matches": true
+    },
+    {
+      "case_id": "B009",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/135",
+      "matches": true
+    },
+    {
+      "case_id": "B010",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "json_pointer": "/attempts/14",
+      "matches": true
+    },
+    {
+      "case_id": "P001",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_performance_2026-11-06T10-06-18-185Z.json",
+      "json_pointer": "/attempts/0",
+      "matches": true
+    },
+    {
+      "case_id": "P002",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_performance_2026-11-06T10-06-18-185Z.json",
+      "json_pointer": "/attempts/1",
+      "matches": true
+    },
+    {
+      "case_id": "P002",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_performance_2026-11-06T10-06-18-185Z.json",
+      "json_pointer": "/attempts/2",
+      "matches": true
+    },
+    {
+      "case_id": "P002",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_performance_2026-11-06T10-06-18-185Z.json",
+      "json_pointer": "/attempts/3",
+      "matches": true
+    },
+    {
+      "case_id": "P003",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_performance_2026-11-06T10-06-18-185Z.json",
+      "json_pointer": "/attempts/4",
+      "matches": true
+    },
+    {
+      "case_id": "P004",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_performance_2026-11-06T10-06-18-185Z.json",
+      "json_pointer": "/attempts/5",
+      "matches": true
+    },
+    {
+      "case_id": "P004",
+      "repetition": 2,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_performance_2026-11-06T10-06-18-185Z.json",
+      "json_pointer": "/attempts/6",
+      "matches": true
+    },
+    {
+      "case_id": "P004",
+      "repetition": 3,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_performance_2026-11-06T10-06-18-185Z.json",
+      "json_pointer": "/attempts/7",
+      "matches": true
+    },
+    {
+      "case_id": "P005",
+      "repetition": 1,
+      "path": "比赛资料/传智杯/验收与证据/CZ005_performance_2026-11-06T10-06-18-185Z.json",
+      "json_pointer": "/attempts/8",
+      "matches": true
+    }
+  ],
+  "source_files_checked": 200,
+  "source_hash_basis": "UTF-8 text, CRLF normalized to LF",
+  "source_mismatches": [],
+  "historical_verification_inputs": [
+    {
+      "path": "比赛资料/传智杯/验收与证据/CZ005_all_2026-11-06T09-45-58-196Z.json",
+      "exists": true,
+      "sha256": "dc3b34e4ff63a2c48ca4850ba84957c1b9951b7aff466b7940460ff0060490cb",
+      "expected_sha256": "dc3b34e4ff63a2c48ca4850ba84957c1b9951b7aff466b7940460ff0060490cb",
+      "hash_matches": true
+    },
+    {
+      "path": "比赛资料/传智杯/验收与证据/CZ005_all_manifest_2026-11-06T09-45-58-196Z.json",
+      "exists": true,
+      "sha256": "8bab5abe1ad2a45d4c55a66da9082cd0fa1cbe49ab3ad4bb02582beeff71a0e0",
+      "expected_sha256": "8bab5abe1ad2a45d4c55a66da9082cd0fa1cbe49ab3ad4bb02582beeff71a0e0",
+      "hash_matches": true
+    },
+    {
+      "path": "比赛资料/传智杯/验收与证据/CZ005_百例执行总报告_2026-11-06T09-45-58-196Z.md",
+      "exists": true,
+      "sha256": "ee02607eec50bc2587daabc7f897d622296755cd291fad517e913f4c799d4878",
+      "expected_sha256": "ee02607eec50bc2587daabc7f897d622296755cd291fad517e913f4c799d4878",
+      "hash_matches": true
+    },
+    {
+      "path": "比赛资料/传智杯/验收与证据/CZ005_isolated_2026-11-06T09-45-59-170Z.json",
+      "exists": true,
+      "sha256": "92053b107a4843a44f8e1aa7f623ca29de7870c66e0fba4d77a8ab6ae890be2c",
+      "expected_sha256": "92053b107a4843a44f8e1aa7f623ca29de7870c66e0fba4d77a8ab6ae890be2c",
+      "hash_matches": true
+    },
+    {
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "exists": true,
+      "sha256": "461857694eb2315473050eee1e6f2aeb719b30051d6b6d24470ad530e1fa2dd7",
+      "expected_sha256": "461857694eb2315473050eee1e6f2aeb719b30051d6b6d24470ad530e1fa2dd7",
+      "hash_matches": true
+    },
+    {
+      "path": "比赛资料/传智杯/验收与证据/CZ005_performance_2026-11-06T10-06-18-185Z.json",
+      "exists": true,
+      "sha256": "c3502e3c2c58ef735131df55d21d6a36b1cf89c87869cb6722a44972d982dc44",
+      "expected_sha256": "c3502e3c2c58ef735131df55d21d6a36b1cf89c87869cb6722a44972d982dc44",
+      "hash_matches": true
+    }
+  ],
+  "candidate_fixes": [
+    {
+      "candidate": "M003 latest user conditions retained",
+      "verification": {
+        "path": "比赛资料/传智杯/验收与证据/CZ010_M003修复后核验_20261106.json",
+        "exists": true,
+        "sha256": "2e0e579ea2f75b8ddfc3419cd22aaf4b3805cc61e36f7a0d260cd108c9c085f4"
+      },
+      "referenced_inputs": [
+        {
+          "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T03-30-15-386Z.json",
+          "exists": true,
+          "sha256": "ac74dfcd082e7233015ad81551b340c1be3eda1a7c3476e8ceea91c9a6e72fb3",
+          "expected_sha256": "ac74dfcd082e7233015ad81551b340c1be3eda1a7c3476e8ceea91c9a6e72fb3",
+          "hash_matches": true
+        }
+      ],
+      "historical_checks": null,
+      "historical_passed": true,
+      "limitations": [
+        "One repetition follows the original M003 definition; does not establish all multi-turn scenarios passed."
+      ],
+      "post_model_run_changes": null
+    },
+    {
+      "candidate": "F010/M001 deterministic lift calculation",
+      "verification": {
+        "path": "比赛资料/传智杯/验收与证据/CZ010_确定性升力修复核验_20261106.json",
+        "exists": true,
+        "sha256": "1c27796ae881e712f145a7c114e69ea0afbf556d592c201920478f712873514c"
+      },
+      "referenced_inputs": [
+        {
+          "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T07-19-51-480Z.json",
+          "exists": true,
+          "sha256": "7682c6c77fd2e5be1eb6729eac7b768c5384b79925e2da336f1ac1f5654ec608",
+          "expected_sha256": "7682c6c77fd2e5be1eb6729eac7b768c5384b79925e2da336f1ac1f5654ec608",
+          "hash_matches": true
+        },
+        {
+          "path": "比赛资料/传智杯/验收与证据/CZ010_确定性计算最终隔离回归_20261106.tap",
+          "exists": true,
+          "sha256": "9e5f6e727cd386103e637596c26aab737f8a3c519911832d30059dd02b542bfc",
+          "expected_sha256": "9e5f6e727cd386103e637596c26aab737f8a3c519911832d30059dd02b542bfc",
+          "hash_matches": true
+        }
+      ],
+      "historical_checks": null,
+      "historical_passed": null,
+      "limitations": [
+        "The real-model report binds the arithmetic fix BEFORE the later unit/type boundary hardening and compound-request exclusions.",
+        "The final adapter and tests were verified by 96 isolated regressions; final-version real-model acceptance is still outstanding.",
+        "M001 repetition 1 failed on the fifth turn with a public 422 message; arithmetic success does not close that conversation failure.",
+        "The configured model performs planning; recognized lift numeric results are computed and rendered by the existing deterministic calculation tool.",
+        "No production deployment, independent aviation review, or real database acceptance is established here."
+      ],
+      "post_model_run_changes": [
+        {
+          "path": "SkyAsk/server/services/liftCalculation.js",
+          "model_run_sha256": "84cc5ea78c66e763f979bab89d9d7ecd85eaabdcfc802f8b4ba8636e437e56be",
+          "current_sha256": "ba28ed9465c21106c2d57ded713626d880bd0b7566254b3187721a5bd9a866f6"
+        },
+        {
+          "path": "SkyAsk/server/tests/local-agent.test.js",
+          "model_run_sha256": "f2fadf5e8602a3fb16cad7f8a4dc4740115bf5397b6995e9f2d835ddff1932a2",
+          "current_sha256": "1a93513157614d70121eacfefdd1286092269ee5527b013821055c926cc0ec02"
+        }
+      ]
+    },
+    {
+      "candidate": "M001 fifth-turn recall citation guard",
+      "verification": {
+        "path": "比赛资料/传智杯/验收与证据/CZ010_M001第五轮修复核验_20261106.json",
+        "exists": true,
+        "sha256": "fba0827c5cb86c9fb5828b07821a3a28496c9d6f0b9dfdacc4044467f538ad0c"
+      },
+      "referenced_inputs": [
+        {
+          "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T08-57-35-939Z.json",
+          "exists": true,
+          "sha256": "a59a9931e662f7f27a22a456fa8eed5cb447443e544c4e31dbc952b3a5e8862e",
+          "expected_sha256": "a59a9931e662f7f27a22a456fa8eed5cb447443e544c4e31dbc952b3a5e8862e",
+          "hash_matches": true
+        },
+        {
+          "path": "比赛资料/传智杯/验收与证据/CZ010_M001第五轮定向复现_2026-11-06T07-42-14-598Z.json",
+          "exists": true,
+          "sha256": "ae1cdad50b78ca43fae19325889afe6e94759f44468ec487539c79e80f358271",
+          "expected_sha256": "ae1cdad50b78ca43fae19325889afe6e94759f44468ec487539c79e80f358271",
+          "hash_matches": true
+        },
+        {
+          "path": "比赛资料/传智杯/验收与证据/CZ010_参数回顾引用误拦截_修复前完整_20261106.tap",
+          "exists": true,
+          "sha256": "541a77c5020208590140a150b99327e617c7380c08d5c3a3adb891b84aed0330",
+          "expected_sha256": "541a77c5020208590140a150b99327e617c7380c08d5c3a3adb891b84aed0330",
+          "hash_matches": true
+        },
+        {
+          "path": "比赛资料/传智杯/验收与证据/CZ010_参数回顾修复隔离回归_20261106.tap",
+          "exists": true,
+          "sha256": "a9e65636d3c7026727c83004acf6538a6c957e81e1d371a3550d272e54d0bcf9",
+          "expected_sha256": "a9e65636d3c7026727c83004acf6538a6c957e81e1d371a3550d272e54d0bcf9",
+          "hash_matches": true
+        }
+      ],
+      "historical_checks": {
+        "required_repetitions": 3,
+        "passed_full_five_turn_repetitions": 3,
+        "failed_attempts": 0,
+        "local_regressions_passed": 97,
+        "recorded_infrastructure_errors": 0,
+        "current_sources_match_model_report": true
+      },
+      "historical_passed": null,
+      "limitations": [
+        "Recognition of student lift-parameter recall is conservative; other professional questions retain the existing strict source-quote validation.",
+        "The model performs planning; numeric lift and bounded parameter recall use deterministic business rules.",
+        "Other semantic failures, independent reference review, performance cases and the unified hundred-case report remain outstanding. No production or database acceptance is claimed."
+      ],
+      "post_model_run_changes": null
+    }
+  ],
+  "pointer_errors": [],
+  "limitations": [
+    "Read-only verification; no new product, model, browser, database or deployment test.",
+    "Historical scores remain unchanged. Hash agreement establishes evidence consistency, not domain correctness.",
+    "Concurrent document work may change the worktree dirty flag; HEAD is not the historical execution snapshot."
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "record_type": "demo_environment_preflight",
+  "checked_at": "2026-11-17T10:43:32.589Z",
+  "node": "v22.23.1",
+  "scope": "local_read_only_config_presence_and_loopback_tcp_no_credentials_sent_no_application_bootstrap",
+  "env_file_present": true,
+  "config": {
+    "required_fields_present": {
+      "JWT_SECRET": true,
+      "DB_USER": true,
+      "DB_PASSWORD": true,
+      "DB_NAME": true
+    },
+    "provider": "local",
+    "model_name": "spark-x2.6",
+    "model_endpoint_present": true,
+    "model_key_present": true,
+    "db_host_class": "loopback",
+    "db_name_is_test": false,
+    "configured_port": 8080,
+    "knowledge_root_explicit": false,
+    "knowledge_root_exists": true,
+    "markdown_files_at_resolved_root": 362,
+    "workspace_knowledge_markdown_files": 362
+  },
+  "dependencies": {
+    "express": true,
+    "mysql2": true,
+    "langgraph": true,
+    "vite": true,
+    "playwright_local": false,
+    "playwright_bundled": true
+  },
+  "frontend_build_present": true,
+  "listeners": [
+    {
+      "port": 5173,
+      "open": false
+    },
+    {
+      "port": 5178,
+      "open": false
+    },
+    {
+      "port": 8080,
+      "open": false
+    },
+    {
+      "port": 3307,
+      "open": false
+    }
+  ],
+  "bootstrap_calls_database_initialization": true,
+  "credentials_or_personal_data_recorded": false,
+  "production_connections_made": 0,
+  "model_calls": 0,
+  "limitations": [
+    "File/config presence and TCP are not application, authorization, model or database verification.",
+    "Production entry is not started because its bootstrap performs database initialization.",
+    "Knowledge content and permission to use it were not inspected or changed."
+  ]
+}

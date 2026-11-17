@@ -1,0 +1,6 @@
+packages:
+  - '.'
+allowBuilds:
+  # Only a historical SQLite import helper uses this optional development module.
+  # Production and current tests use MySQL; do not run native install scripts.
+  better-sqlite3: false

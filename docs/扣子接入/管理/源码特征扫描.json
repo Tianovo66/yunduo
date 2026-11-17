@@ -1,0 +1,3206 @@
+[
+    {
+        "path":  "tools/learning-diagnosis-mcp\\openapi.json",
+        "lines":  99,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "tools/learning-diagnosis-mcp\\README.md",
+        "lines":  47,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  4
+                         }
+                     ]
+    },
+    {
+        "path":  "tools/learning-diagnosis-mcp\\package.json",
+        "lines":  13,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "tools/learning-diagnosis-mcp\\女娲配置.json",
+        "lines":  10,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  1
+                         }
+                     ]
+    },
+    {
+        "path":  "tools/learning-diagnosis-mcp\\src\\server.js",
+        "lines":  12,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\vite-env.d.ts",
+        "lines":  2,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\独立部署验收.md",
+        "lines":  34,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\测试记录.md",
+        "lines":  51,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  3
+                         }
+                     ]
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\学习诊断接入.md",
+        "lines":  35,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\女娲配置.json",
+        "lines":  10,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  1
+                         }
+                     ]
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\女娲部署说明.md",
+        "lines":  107,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  6
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\utils\\weatherClient.js",
+        "lines":  65,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\utils\\tokenBudget.js",
+        "lines":  27,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\utils\\selfChecks.js",
+        "lines":  153,
+        "features":  [
+                         {
+                             "category":  "学习证据与评分",
+                             "matches":  8
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\utils\\selfCheckPractice.js",
+        "lines":  13,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\utils\\selfCheckContext.js",
+        "lines":  15,
+        "features":  [
+                         {
+                             "category":  "学习证据与评分",
+                             "matches":  1
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\utils\\securityPolicy.js",
+        "lines":  24,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\utils\\scoring.js",
+        "lines":  489,
+        "features":  [
+                         {
+                             "category":  "学习证据与评分",
+                             "matches":  14
+                         },
+                         {
+                             "category":  "模型与协议",
+                             "matches":  8
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\utils\\nuwaClient.js",
+        "lines":  189,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  2
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\utils\\learningRecords.js",
+        "lines":  46,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\utils\\growth.js",
+        "lines":  95,
+        "features":  [
+                         {
+                             "category":  "数据库与记录",
+                             "matches":  11
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\utils\\dateTime.js",
+        "lines":  88,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\router\\index.tsx",
+        "lines":  125,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\openapi.json",
+        "lines":  307,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\utils\\chatEvents.js",
+        "lines":  23,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\utils\\asyncHandler.js",
+        "lines":  41,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\utils\\aiSystemPrompt.js",
+        "lines":  22,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\test\\transport.test.js",
+        "lines":  154,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  57
+                         }
+                     ]
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\test\\diagnosis.test.js",
+        "lines":  34,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  10
+                         }
+                     ]
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\test\\services.test.js",
+        "lines":  51,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  11
+                         }
+                     ]
+    },
+    {
+        "path":  "agent/src\\index.ts",
+        "lines":  423,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  16
+                         }
+                     ]
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\src\\tools.js",
+        "lines":  76,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\src\\server.js",
+        "lines":  52,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  2
+                         }
+                     ]
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\src\\protocol.js",
+        "lines":  49,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  1
+                         }
+                     ]
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\src\\http.js",
+        "lines":  131,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  5
+                         }
+                     ]
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\src\\diagnosis.js",
+        "lines":  71,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\src\\calculations.js",
+        "lines":  127,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\src\\calculation-server.js",
+        "lines":  10,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\utils\\aiConnection.js",
+        "lines":  50,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  2
+                         }
+                     ]
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\test\\calculations.test.js",
+        "lines":  80,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  19
+                         }
+                     ]
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\examples\\mcp-streamable-http.example.json",
+        "lines":  11,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\examples\\mcp-remote.example.json",
+        "lines":  11,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  1
+                         }
+                     ]
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\examples\\mcp-local.json",
+        "lines":  9,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\examples\\demo-results.json",
+        "lines":  119,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\examples\\calls.json",
+        "lines":  18,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\surfaces\\stream-events.ts",
+        "lines":  35,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\surfaces\\stateful-flow.ts",
+        "lines":  256,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\surfaces\\map-stream-chunk.ts",
+        "lines":  159,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\surfaces\\flow-types.ts",
+        "lines":  23,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\surfaces\\dispatch-surface-event.ts",
+        "lines":  75,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\scripts\\export.mjs",
+        "lines":  15,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\README.md",
+        "lines":  157,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  16
+                         }
+                     ]
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\package.json",
+        "lines":  15,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\app\\flow-tools.ts",
+        "lines":  77,
+        "features":  [
+                         {
+                             "category":  "工程待办",
+                             "matches":  2
+                         }
+                     ]
+    },
+    {
+        "path":  "agent/src\\app\\default-flow.ts",
+        "lines":  39,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "tools/original-practice-plugin\\verify-live.py",
+        "lines":  57,
+        "features":  [
+                         {
+                             "category":  "学习证据与评分",
+                             "matches":  2
+                         },
+                         {
+                             "category":  "模型与协议",
+                             "matches":  11
+                         }
+                     ]
+    },
+    {
+        "path":  "agent/src\\core\\index.ts",
+        "lines":  24,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\app\\topology.ts",
+        "lines":  73,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\app\\tool-bindings.ts",
+        "lines":  18,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\app\\task.tool.ts",
+        "lines":  275,
+        "features":  [
+                         {
+                             "category":  "工程待办",
+                             "matches":  5
+                         }
+                     ]
+    },
+    {
+        "path":  "agent/src\\app\\state.ts",
+        "lines":  27,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\core\\flow-types.ts",
+        "lines":  282,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  1
+                         }
+                     ]
+    },
+    {
+        "path":  "tools/learning-records-plugin\\verify-live.py",
+        "lines":  61,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  15
+                         }
+                     ]
+    },
+    {
+        "path":  "tools/learning-records-plugin\\verify-formal.cjs",
+        "lines":  83,
+        "features":  [
+                         {
+                             "category":  "个人身份选择",
+                             "matches":  1
+                         },
+                         {
+                             "category":  "数据库与记录",
+                             "matches":  2
+                         },
+                         {
+                             "category":  "模型与协议",
+                             "matches":  33
+                         }
+                     ]
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\deploy\\verify-split.py",
+        "lines":  46,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  15
+                         }
+                     ]
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\deploy\\verify-service.py",
+        "lines":  31,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  7
+                         }
+                     ]
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\deploy\\verify-domain-plugin.py",
+        "lines":  7,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\deploy\\install-split.py",
+        "lines":  148,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  7
+                         }
+                     ]
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\deploy\\configure-https.py",
+        "lines":  114,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  4
+                         }
+                     ]
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\deploy\\configure-domain.py",
+        "lines":  67,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  3
+                         }
+                     ]
+    },
+    {
+        "path":  "tools/flight-principles-mcp\\deploy\\check-domain.py",
+        "lines":  15,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\app\\graph.ts",
+        "lines":  121,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\index.js",
+        "lines":  210,
+        "features":  [
+                         {
+                             "category":  "个人身份选择",
+                             "matches":  1
+                         },
+                         {
+                             "category":  "学习证据与评分",
+                             "matches":  2
+                         }
+                     ]
+    },
+    {
+        "path":  "agent/src\\runtime\\version.ts",
+        "lines":  41,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\runtime\\session-trace.ts",
+        "lines":  350,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\app\\flows\\index.ts",
+        "lines":  121,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\runtime\\logger.ts",
+        "lines":  353,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\runtime\\index.ts",
+        "lines":  79,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  3
+                         }
+                     ]
+    },
+    {
+        "path":  "agent/src\\app\\nodes\\think.ts",
+        "lines":  201,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\app\\nodes\\respond.ts",
+        "lines":  29,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\app\\nodes\\index.ts",
+        "lines":  15,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\routes\\exam.js",
+        "lines":  32,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\routes\\community.js",
+        "lines":  51,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\routes\\auth.js",
+        "lines":  85,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\routes\\aiAttachments.js",
+        "lines":  58,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\routes\\ai.js",
+        "lines":  39,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\routes\\admin.js",
+        "lines":  202,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\pnpm-workspace.yaml",
+        "lines":  7,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\package.json",
+        "lines":  41,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\routes\\weather.js",
+        "lines":  74,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\routes\\upload.js",
+        "lines":  36,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\routes\\stats.js",
+        "lines":  15,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\routes\\selfChecks.js",
+        "lines":  23,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\routes\\questions.js",
+        "lines":  53,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\routes\\mistakes.js",
+        "lines":  40,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\routes\\learning.js",
+        "lines":  71,
+        "features":  [
+                         {
+                             "category":  "数据库与记录",
+                             "matches":  7
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\routes\\knowledge.js",
+        "lines":  29,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\routes\\grading.js",
+        "lines":  32,
+        "features":  [
+                         {
+                             "category":  "学习证据与评分",
+                             "matches":  1
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\routes\\feedback.js",
+        "lines":  31,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\routes\\favorites.js",
+        "lines":  25,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\ai-client.test.js",
+        "lines":  74,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  32
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\ai-chat-session.test.js",
+        "lines":  105,
+        "features":  [
+                         {
+                             "category":  "学习证据与评分",
+                             "matches":  1
+                         },
+                         {
+                             "category":  "模型与协议",
+                             "matches":  30
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\SettingsPage.tsx",
+        "lines":  226,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\week1-regression.js",
+        "lines":  304,
+        "features":  [
+                         {
+                             "category":  "数据库与记录",
+                             "matches":  5
+                         },
+                         {
+                             "category":  "模型与协议",
+                             "matches":  1
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\SelfCheckPage.tsx",
+        "lines":  162,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\web-session-flow.test.js",
+        "lines":  159,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\QuestionListPage.tsx",
+        "lines":  370,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\weakness-due.test.js",
+        "lines":  224,
+        "features":  [
+                         {
+                             "category":  "数据库与记录",
+                             "matches":  5
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\QuestionDetailPage.tsx",
+        "lines":  560,
+        "features":  [
+                         {
+                             "category":  "学习证据与评分",
+                             "matches":  3
+                         },
+                         {
+                             "category":  "数据库与记录",
+                             "matches":  1
+                         },
+                         {
+                             "category":  "模型与协议",
+                             "matches":  7
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\ProfilePage.tsx",
+        "lines":  195,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\self-checks.test.js",
+        "lines":  154,
+        "features":  [
+                         {
+                             "category":  "个人身份选择",
+                             "matches":  1
+                         },
+                         {
+                             "category":  "学习证据与评分",
+                             "matches":  2
+                         },
+                         {
+                             "category":  "模型与协议",
+                             "matches":  55
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\self-check-storage.test.js",
+        "lines":  52,
+        "features":  [
+                         {
+                             "category":  "学习证据与评分",
+                             "matches":  3
+                         },
+                         {
+                             "category":  "数据库与记录",
+                             "matches":  2
+                         },
+                         {
+                             "category":  "模型与协议",
+                             "matches":  25
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\security-http.test.js",
+        "lines":  60,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  22
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\security-budgets.test.js",
+        "lines":  93,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  27
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\security-auth.test.js",
+        "lines":  81,
+        "features":  [
+                         {
+                             "category":  "个人身份选择",
+                             "matches":  2
+                         },
+                         {
+                             "category":  "模型与协议",
+                             "matches":  24
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\scoring-types.test.js",
+        "lines":  277,
+        "features":  [
+                         {
+                             "category":  "学习证据与评分",
+                             "matches":  40
+                         },
+                         {
+                             "category":  "模型与协议",
+                             "matches":  6
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\scoring-authority.test.js",
+        "lines":  394,
+        "features":  [
+                         {
+                             "category":  "数据库与记录",
+                             "matches":  5
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\run-all.js",
+        "lines":  189,
+        "features":  [
+                         {
+                             "category":  "学习证据与评分",
+                             "matches":  1
+                         },
+                         {
+                             "category":  "模型与协议",
+                             "matches":  8
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\learning-records.test.js",
+        "lines":  32,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  17
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\ghost-answer.test.js",
+        "lines":  176,
+        "features":  [
+                         {
+                             "category":  "学习证据与评分",
+                             "matches":  1
+                         },
+                         {
+                             "category":  "数据库与记录",
+                             "matches":  8
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\db-helper.js",
+        "lines":  28,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\chat-attachments.test.js",
+        "lines":  86,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  32
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\api-e2e.test.js",
+        "lines":  652,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  95
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\ai-streaming.test.js",
+        "lines":  79,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  20
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\ai-live-smoke.js",
+        "lines":  43,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\ai-live-integration.js",
+        "lines":  68,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  18
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\tests\\ai-guardrail.test.js",
+        "lines":  77,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\CloudChatPage.tsx",
+        "lines":  496,
+        "features":  [
+                         {
+                             "category":  "个人身份选择",
+                             "matches":  4
+                         },
+                         {
+                             "category":  "模型与协议",
+                             "matches":  7
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\AIChatPage.tsx",
+        "lines":  277,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  2
+                         }
+                     ]
+    },
+    {
+        "path":  "agent/src\\surfaces\\cli\\sessions.ts",
+        "lines":  67,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\surfaces\\cli\\run.ts",
+        "lines":  161,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\surfaces\\acp\\session-diagnostics.ts",
+        "lines":  268,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  6
+                         }
+                     ]
+    },
+    {
+        "path":  "agent/src\\surfaces\\acp\\session-config.ts",
+        "lines":  367,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\surfaces\\acp\\server.ts",
+        "lines":  801,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  6
+                         }
+                     ]
+    },
+    {
+        "path":  "agent/src\\surfaces\\acp\\plan-coordinator.ts",
+        "lines":  59,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\surfaces\\acp\\emit-tool-call.ts",
+        "lines":  199,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\db\\selfChecks.js",
+        "lines":  45,
+        "features":  [
+                         {
+                             "category":  "学习证据与评分",
+                             "matches":  1
+                         },
+                         {
+                             "category":  "数据库与记录",
+                             "matches":  11
+                         }
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\index.ts",
+        "lines":  13,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\surfaces\\cli\\capabilities.ts",
+        "lines":  101,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\runtime\\services\\llm-resilience.ts",
+        "lines":  354,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\runtime\\services\\file-checkpoint-saver.ts",
+        "lines":  311,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  1
+                         }
+                     ]
+    },
+    {
+        "path":  "agent/src\\runtime\\preview-text.ts",
+        "lines":  9,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "tools/original-practice-plugin\\test\\template-coverage.test.js",
+        "lines":  55,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  14
+                         }
+                     ]
+    },
+    {
+        "path":  "tools/original-practice-plugin\\test\\practice.test.js",
+        "lines":  61,
+        "features":  [
+                         {
+                             "category":  "个人身份选择",
+                             "matches":  2
+                         },
+                         {
+                             "category":  "学习证据与评分",
+                             "matches":  2
+                         },
+                         {
+                             "category":  "模型与协议",
+                             "matches":  26
+                         }
+                     ]
+    },
+    {
+        "path":  "tools/original-practice-plugin\\test\\aviation.test.js",
+        "lines":  101,
+        "features":  [
+                         {
+                             "category":  "个人身份选择",
+                             "matches":  1
+                         },
+                         {
+                             "category":  "学习证据与评分",
+                             "matches":  4
+                         },
+                         {
+                             "category":  "模型与协议",
+                             "matches":  64
+                         }
+                     ]
+    },
+    {
+        "path":  "agent/src\\runtime\\fs\\sandbox.ts",
+        "lines":  95,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\runtime\\fs\\ripgrep.ts",
+        "lines":  172,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\runtime\\fs\\path-utils.ts",
+        "lines":  171,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\runtime\\flow-runtime.ts",
+        "lines":  51,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\runtime\\flow-config.ts",
+        "lines":  62,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "tools/learning-records-plugin\\test\\server.test.js",
+        "lines":  59,
+        "features":  [
+                         {
+                             "category":  "个人身份选择",
+                             "matches":  1
+                         },
+                         {
+                             "category":  "模型与协议",
+                             "matches":  17
+                         }
+                     ]
+    },
+    {
+        "path":  "tools/learning-records-plugin\\test\\grants.test.js",
+        "lines":  48,
+        "features":  [
+                         {
+                             "category":  "个人身份选择",
+                             "matches":  1
+                         },
+                         {
+                             "category":  "模型与协议",
+                             "matches":  20
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\db\\seeds\\sample-questions.js",
+        "lines":  443,
+        "features":  [
+                         {
+                             "category":  "学习证据与评分",
+                             "matches":  2
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\db\\seeds\\import_homework_answers.js",
+        "lines":  264,
+        "features":  [
+                         {
+                             "category":  "数据库与记录",
+                             "matches":  1
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\db\\seeds\\extract_docx.py",
+        "lines":  44,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\db\\securityBudgets.js",
+        "lines":  73,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\db\\schema.js",
+        "lines":  499,
+        "features":  [
+                         {
+                             "category":  "学习证据与评分",
+                             "matches":  1
+                         },
+                         {
+                             "category":  "数据库与记录",
+                             "matches":  19
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\db\\queries.js",
+        "lines":  1128,
+        "features":  [
+                         {
+                             "category":  "学习证据与评分",
+                             "matches":  1
+                         },
+                         {
+                             "category":  "数据库与记录",
+                             "matches":  17
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\db\\pool.js",
+        "lines":  161,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\db\\learningQueries.js",
+        "lines":  669,
+        "features":  [
+                         {
+                             "category":  "学习证据与评分",
+                             "matches":  7
+                         },
+                         {
+                             "category":  "数据库与记录",
+                             "matches":  30
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\db\\init.js",
+        "lines":  64,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\db\\import-sqlite.js",
+        "lines":  219,
+        "features":  [
+                         {
+                             "category":  "数据库与记录",
+                             "matches":  11
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\db\\adminQueries.js",
+        "lines":  488,
+        "features":  [
+                         {
+                             "category":  "数据库与记录",
+                             "matches":  7
+                         }
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\deepagents-acp\\types.ts",
+        "lines":  464,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  11
+                         }
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\deepagents-acp\\session-config-option.ts",
+        "lines":  120,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  1
+                         }
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\deepagents-acp\\server.ts",
+        "lines":  1677,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  11
+                         },
+                         {
+                             "category":  "工程待办",
+                             "matches":  7
+                         }
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\deepagents-acp\\logger.ts",
+        "lines":  301,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\deepagents-acp\\index.ts",
+        "lines":  93,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  5
+                         },
+                         {
+                             "category":  "工程待办",
+                             "matches":  1
+                         }
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\deepagents-acp\\cli.ts",
+        "lines":  316,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  2
+                         }
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\deepagents-acp\\adapter.ts",
+        "lines":  257,
+        "features":  [
+                         {
+                             "category":  "工程待办",
+                             "matches":  11
+                         }
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\deepagents-acp\\acp-tool-presentation.ts",
+        "lines":  313,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\deepagents-acp\\acp-filesystem-backend.ts",
+        "lines":  96,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\compaction.ts",
+        "lines":  175,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\runtime\\platform-tools\\types.ts",
+        "lines":  31,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\runtime\\platform-tools\\schema-to-zod.ts",
+        "lines":  67,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\runtime\\platform-tools\\descriptor.ts",
+        "lines":  63,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\runtime\\platform-tools\\create-platform-structured-tool.ts",
+        "lines":  162,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  11
+                         }
+                     ]
+    },
+    {
+        "path":  "agent/src\\runtime\\perf-trace.ts",
+        "lines":  119,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\runtime\\paths.ts",
+        "lines":  24,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\runtime\\package-root.ts",
+        "lines":  53,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\profile\\PostsPage.tsx",
+        "lines":  112,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\profile\\FeedbackPage.tsx",
+        "lines":  98,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\profile\\AccountPage.tsx",
+        "lines":  216,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\profile\\AboutPage.tsx",
+        "lines":  62,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\NuwaAgentPage.tsx",
+        "lines":  105,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  1
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\NotFound.tsx",
+        "lines":  24,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\MistakesPage.tsx",
+        "lines":  600,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\LoginPage.tsx",
+        "lines":  192,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\services\\chatAttachments.js",
+        "lines":  82,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\admin\\AdminTaxonomyPage.tsx",
+        "lines":  320,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\services\\attachmentWorker.js",
+        "lines":  31,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\admin\\AdminQuestionsPage.tsx",
+        "lines":  321,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\services\\agentTools.js",
+        "lines":  346,
+        "features":  [
+                         {
+                             "category":  "学习证据与评分",
+                             "matches":  11
+                         },
+                         {
+                             "category":  "数据库与记录",
+                             "matches":  4
+                         },
+                         {
+                             "category":  "模型与协议",
+                             "matches":  2
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\admin\\AdminQuestionEditPage.tsx",
+        "lines":  814,
+        "features":  [
+                         {
+                             "category":  "学习证据与评分",
+                             "matches":  2
+                         },
+                         {
+                             "category":  "模型与协议",
+                             "matches":  2
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\admin\\AdminOverviewPage.tsx",
+        "lines":  202,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\admin\\AdminLayout.tsx",
+        "lines":  133,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\admin\\AdminImportPage.tsx",
+        "lines":  313,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\main.tsx",
+        "lines":  11,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\scripts\\token-probe.js",
+        "lines":  54,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\scripts\\set-role.js",
+        "lines":  127,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\scripts\\security-mysql-check.js",
+        "lines":  40,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  10
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\scripts\\security-live-check.js",
+        "lines":  46,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  19
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\scripts\\db-probe.js",
+        "lines":  115,
+        "features":  [
+                         {
+                             "category":  "数据库与记录",
+                             "matches":  2
+                         }
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\tools\\todo.tool.ts",
+        "lines":  59,
+        "features":  [
+                         {
+                             "category":  "工程待办",
+                             "matches":  20
+                         }
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\tools\\skill.tool.ts",
+        "lines":  110,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  1
+                         }
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\tools\\search.tool.ts",
+        "lines":  150,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\tools\\json-utils.tool.ts",
+        "lines":  107,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\tools\\index.ts",
+        "lines":  21,
+        "features":  [
+                         {
+                             "category":  "工程待办",
+                             "matches":  2
+                         }
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\tools\\http-request.tool.ts",
+        "lines":  267,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  5
+                         }
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\tools\\fs.tool.ts",
+        "lines":  70,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\tools\\demo.tool.ts",
+        "lines":  51,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\tools\\bash.tool.ts",
+        "lines":  118,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\tools\\bash-guard.ts",
+        "lines":  36,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\runtime\\context\\runtime-context.ts",
+        "lines":  715,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  33
+                         }
+                     ]
+    },
+    {
+        "path":  "agent/src\\runtime\\context\\prompt.ts",
+        "lines":  206,
+        "features":  [
+                         {
+                             "category":  "工程待办",
+                             "matches":  1
+                         }
+                     ]
+    },
+    {
+        "path":  "agent/src\\runtime\\context\\model.ts",
+        "lines":  103,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\runtime\\context\\helpers.ts",
+        "lines":  31,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  3
+                         }
+                     ]
+    },
+    {
+        "path":  "agent/src\\runtime\\context\\harness-profile.ts",
+        "lines":  26,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\runtime\\context\\discovery.ts",
+        "lines":  363,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  3
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\middleware\\serviceAuth.js",
+        "lines":  17,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\middleware\\requireAdmin.js",
+        "lines":  37,
+        "features":  [
+                         {
+                             "category":  "个人身份选择",
+                             "matches":  1
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\middleware\\rateLimit.js",
+        "lines":  77,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\middleware\\fileValidator.js",
+        "lines":  74,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\middleware\\cookieParser.js",
+        "lines":  26,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\middleware\\browserSecurity.js",
+        "lines":  13,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\middleware\\auth.js",
+        "lines":  62,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\middleware\\aiBudget.js",
+        "lines":  25,
+        "features":  [
+                         {
+                             "category":  "个人身份选择",
+                             "matches":  1
+                         }
+                     ]
+    },
+    {
+        "path":  "agent/src\\runtime\\mcp\\verify-mcp-tool-list.ts",
+        "lines":  39,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\runtime\\mcp\\tool-schema-cache.ts",
+        "lines":  435,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  1
+                         }
+                     ]
+    },
+    {
+        "path":  "agent/src\\runtime\\mcp\\sanitize-mcp-name.ts",
+        "lines":  75,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\runtime\\mcp\\infer-mcp-transport.ts",
+        "lines":  91,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  26
+                         }
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\messages\\index.ts",
+        "lines":  28,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\messages\\sanitize-tool-calls.ts",
+        "lines":  105,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\messages\\coerce-text-content.ts",
+        "lines":  364,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\messages\\repair-checkpoint.ts",
+        "lines":  114,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\App.tsx",
+        "lines":  23,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "tools/learning-records-plugin\\src\\server.js",
+        "lines":  115,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  1
+                         }
+                     ]
+    },
+    {
+        "path":  "tools/learning-records-plugin\\src\\schema.js",
+        "lines":  54,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "tools/learning-records-plugin\\src\\grants.js",
+        "lines":  25,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\runtime\\config\\deep-merge.ts",
+        "lines":  33,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\runtime\\config\\config-sources.ts",
+        "lines":  505,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\runtime\\config\\config-schema.ts",
+        "lines":  277,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  1
+                         }
+                     ]
+    },
+    {
+        "path":  "agent/src\\runtime\\config\\config-paths.ts",
+        "lines":  76,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\runtime\\config\\config-merge.ts",
+        "lines":  62,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\runtime\\config\\config-loader.ts",
+        "lines":  169,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\mcp\\server.js",
+        "lines":  58,
+        "features":  [
+                         {
+                             "category":  "个人身份选择",
+                             "matches":  1
+                         },
+                         {
+                             "category":  "模型与协议",
+                             "matches":  1
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\mcp\\common.js",
+        "lines":  240,
+        "features":  [
+                         {
+                             "category":  "个人身份选择",
+                             "matches":  16
+                         },
+                         {
+                             "category":  "模型与协议",
+                             "matches":  4
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\mcp\\sse-server.js",
+        "lines":  185,
+        "features":  [
+                         {
+                             "category":  "个人身份选择",
+                             "matches":  1
+                         },
+                         {
+                             "category":  "模型与协议",
+                             "matches":  24
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\FavoritesPage.tsx",
+        "lines":  172,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\DailyQuizPage.tsx",
+        "lines":  606,
+        "features":  [
+                         {
+                             "category":  "学习证据与评分",
+                             "matches":  3
+                         },
+                         {
+                             "category":  "数据库与记录",
+                             "matches":  1
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\CommunityPage.tsx",
+        "lines":  348,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\GrowthPage.tsx",
+        "lines":  312,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  2
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\HomePage.tsx",
+        "lines":  301,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "tools/original-practice-plugin\\openapi-aviation.json",
+        "lines":  1484,
+        "features":  [
+                         {
+                             "category":  "学习证据与评分",
+                             "matches":  12
+                         },
+                         {
+                             "category":  "模型与协议",
+                             "matches":  22
+                         }
+                     ]
+    },
+    {
+        "path":  "tools/original-practice-plugin\\deploy.py",
+        "lines":  135,
+        "features":  [
+                         {
+                             "category":  "学习证据与评分",
+                             "matches":  1
+                         },
+                         {
+                             "category":  "模型与协议",
+                             "matches":  5
+                         }
+                     ]
+    },
+    {
+        "path":  "tools/original-practice-plugin\\deploy-v2.py",
+        "lines":  69,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  7
+                         }
+                     ]
+    },
+    {
+        "path":  "tools/original-practice-plugin\\package.json",
+        "lines":  2,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "tools/original-practice-plugin\\openapi.json",
+        "lines":  403,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "tools/original-practice-plugin\\README.md",
+        "lines":  44,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\controllers\\uploadController.js",
+        "lines":  46,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\controllers\\statsController.js",
+        "lines":  30,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\controllers\\questionController.js",
+        "lines":  139,
+        "features":  [
+                         {
+                             "category":  "学习证据与评分",
+                             "matches":  5
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\controllers\\mistakeController.js",
+        "lines":  44,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\controllers\\learningRecordsController.js",
+        "lines":  22,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\controllers\\learningController.js",
+        "lines":  259,
+        "features":  [
+                         {
+                             "category":  "学习证据与评分",
+                             "matches":  9
+                         },
+                         {
+                             "category":  "数据库与记录",
+                             "matches":  15
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\controllers\\favoriteController.js",
+        "lines":  42,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\controllers\\examController.js",
+        "lines":  132,
+        "features":  [
+                         {
+                             "category":  "学习证据与评分",
+                             "matches":  5
+                         },
+                         {
+                             "category":  "数据库与记录",
+                             "matches":  1
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\controllers\\communityController.js",
+        "lines":  96,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\controllers\\authController.js",
+        "lines":  262,
+        "features":  [
+                         {
+                             "category":  "个人身份选择",
+                             "matches":  4
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\controllers\\aiController.js",
+        "lines":  205,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  1
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\controllers\\adminQuestionController.js",
+        "lines":  548,
+        "features":  [
+                         {
+                             "category":  "学习证据与评分",
+                             "matches":  3
+                         },
+                         {
+                             "category":  "数据库与记录",
+                             "matches":  4
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\lib\\utils.ts",
+        "lines":  120,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  1
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\lib\\types.ts",
+        "lines":  496,
+        "features":  [
+                         {
+                             "category":  "个人身份选择",
+                             "matches":  1
+                         },
+                         {
+                             "category":  "学习证据与评分",
+                             "matches":  4
+                         },
+                         {
+                             "category":  "模型与协议",
+                             "matches":  2
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\lib\\services.ts",
+        "lines":  639,
+        "features":  [
+                         {
+                             "category":  "数据库与记录",
+                             "matches":  3
+                         },
+                         {
+                             "category":  "模型与协议",
+                             "matches":  6
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\lib\\self-checks.ts",
+        "lines":  32,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\lib\\quiz.ts",
+        "lines":  184,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\lib\\questionTypes.ts",
+        "lines":  83,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\lib\\nuwa-agents.ts",
+        "lines":  9,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\lib\\legalDocs.ts",
+        "lines":  166,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\lib\\growthLevels.ts",
+        "lines":  37,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\lib\\cloudAssets.ts",
+        "lines":  69,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  21
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\lib\\chinaRegions.ts",
+        "lines":  13,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\lib\\chat-stream.ts",
+        "lines":  43,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  3
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\lib\\chat-response.ts",
+        "lines":  26,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  2
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\lib\\auth-context.tsx",
+        "lines":  125,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\lib\\api.ts",
+        "lines":  307,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  1
+                         }
+                     ]
+    },
+    {
+        "path":  "tools/learning-records-plugin\\openapi.json",
+        "lines":  783,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "tools/learning-records-plugin\\openapi-nuwa.json",
+        "lines":  286,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "tools/learning-records-plugin\\openapi-demo.json",
+        "lines":  108,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "tools/learning-records-plugin\\deploy.py",
+        "lines":  104,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  4
+                         }
+                     ]
+    },
+    {
+        "path":  "tools/learning-records-plugin\\deploy-formal.py",
+        "lines":  72,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  4
+                         }
+                     ]
+    },
+    {
+        "path":  "tools/learning-records-plugin\\README.md",
+        "lines":  15,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "tools/learning-records-plugin\\prepare-formal.py",
+        "lines":  33,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "tools/learning-records-plugin\\package.json",
+        "lines":  9,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "tools/learning-records-plugin\\remote-ai-routes.before.js",
+        "lines":  37,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "tools/learning-records-plugin\\remote-aiController.before.js",
+        "lines":  160,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  1
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\pages\\legal\\LegalPage.tsx",
+        "lines":  51,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "tools/original-practice-plugin\\src\\course.js",
+        "lines":  57,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "tools/original-practice-plugin\\src\\aviation.js",
+        "lines":  166,
+        "features":  [
+                         {
+                             "category":  "学习证据与评分",
+                             "matches":  5
+                         },
+                         {
+                             "category":  "模型与协议",
+                             "matches":  18
+                         }
+                     ]
+    },
+    {
+        "path":  "tools/original-practice-plugin\\src\\aviation-schema.js",
+        "lines":  46,
+        "features":  [
+                         {
+                             "category":  "学习证据与评分",
+                             "matches":  2
+                         },
+                         {
+                             "category":  "模型与协议",
+                             "matches":  8
+                         }
+                     ]
+    },
+    {
+        "path":  "tools/original-practice-plugin\\src\\practice.js",
+        "lines":  126,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "tools/original-practice-plugin\\src\\schema.js",
+        "lines":  35,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "tools/original-practice-plugin\\src\\server.js",
+        "lines":  67,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  3
+                         }
+                     ]
+    },
+    {
+        "path":  "tools/original-practice-plugin\\src\\semantic.js",
+        "lines":  23,
+        "features":  [
+                         {
+                             "category":  "学习证据与评分",
+                             "matches":  1
+                         },
+                         {
+                             "category":  "模型与协议",
+                             "matches":  1
+                         }
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\mcp\\mcp-access.ts",
+        "lines":  324,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  13
+                         }
+                     ]
+    },
+    {
+        "path":  "tools/learning-records-plugin\\scripts\\export.js",
+        "lines":  13,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\constants\\questionTypes.js",
+        "lines":  77,
+        "features":  [
+                         {
+                             "category":  "学习证据与评分",
+                             "matches":  1
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ChatComposer.tsx",
+        "lines":  231,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  2
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ChatActivity.tsx",
+        "lines":  17,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\BottomNav.tsx",
+        "lines":  45,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\AiUsage.tsx",
+        "lines":  32,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "tools/original-practice-plugin\\scripts\\export.js",
+        "lines":  17,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\CheckinCalendar.tsx",
+        "lines":  223,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ChatMarkdown.tsx",
+        "lines":  28,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ChatEntrySwitch.tsx",
+        "lines":  25,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\CloudIcons.tsx",
+        "lines":  254,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\CloudIP.tsx",
+        "lines":  235,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\nodes\\mcp-retrieval.ts",
+        "lines":  93,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\nodes\\llm.ts",
+        "lines":  235,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\nodes\\llm-router.ts",
+        "lines":  108,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\nodes\\index.ts",
+        "lines":  70,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\nodes\\hitl.ts",
+        "lines":  136,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\nodes\\fanout.ts",
+        "lines":  25,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\nodes\\emit.ts",
+        "lines":  90,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\nodes\\approval-finalize.ts",
+        "lines":  52,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ErrorBoundary.tsx",
+        "lines":  49,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\nodes\\stream-text-delta.ts",
+        "lines":  31,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\nodes\\prepare.ts",
+        "lines":  37,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\nodes\\platform-tool.ts",
+        "lines":  105,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\nodes\\model-resolver.ts",
+        "lines":  32,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\nodes\\tool-result-normalize.ts",
+        "lines":  217,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  1
+                         }
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\nodes\\subgraph.ts",
+        "lines":  35,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "agent/src\\libs\\nodes\\tools.ts",
+        "lines":  234,
+        "features":  [
+                         {
+                             "category":  "工程待办",
+                             "matches":  1
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\hooks\\useConfirm.tsx",
+        "lines":  95,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\hooks\\useToast.tsx",
+        "lines":  58,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\LearningRecordsAuthorization.tsx",
+        "lines":  58,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  4
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\config\\logger.js",
+        "lines":  26,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\config\\env.js",
+        "lines":  139,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\config\\cache.js",
+        "lines":  58,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  6
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\config\\response.js",
+        "lines":  42,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/server\\config\\validators.js",
+        "lines":  80,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\MainLayout.tsx",
+        "lines":  7,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\WeatherChip.tsx",
+        "lines":  280,
+        "features":  [
+                         {
+                             "category":  "模型与协议",
+                             "matches":  2
+                         }
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\WheelPicker.tsx",
+        "lines":  96,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\input.tsx",
+        "lines":  25,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\form.tsx",
+        "lines":  170,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\dropdown-menu.tsx",
+        "lines":  199,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\dialog.tsx",
+        "lines":  121,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\collapsible.tsx",
+        "lines":  10,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\checkbox.tsx",
+        "lines":  29,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\card.tsx",
+        "lines":  103,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\button.tsx",
+        "lines":  56,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\avatar.tsx",
+        "lines":  49,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\aspect-ratio.tsx",
+        "lines":  19,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\alert-dialog.tsx",
+        "lines":  140,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\accordion.tsx",
+        "lines":  57,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\scroll-area.tsx",
+        "lines":  47,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\radio-group.tsx",
+        "lines":  43,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\progress.tsx",
+        "lines":  27,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\popover.tsx",
+        "lines":  30,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\navigation-menu.tsx",
+        "lines":  129,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\menubar.tsx",
+        "lines":  232,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\label.tsx",
+        "lines":  25,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\switch.tsx",
+        "lines":  28,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\slider.tsx",
+        "lines":  27,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\separator.tsx",
+        "lines":  30,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\select.tsx",
+        "lines":  159,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\textarea.tsx",
+        "lines":  24,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\tabs.tsx",
+        "lines":  54,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\toggle-group.tsx",
+        "lines":  62,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\toggle.tsx",
+        "lines":  44,
+        "features":  [
+
+                     ]
+    },
+    {
+        "path":  "SkyAsk/src\\components\\ui\\tooltip.tsx",
+        "lines":  29,
+        "features":  [
+
+                     ]
+    }
+]

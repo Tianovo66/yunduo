@@ -1,0 +1,597 @@
+TAP version 13
+# Subtest: [CZ005:T001] concept explanation does not write practice state
+ok 1 - [CZ005:T001] concept explanation does not write practice state
+  ---
+  duration_ms: 160.2882
+  type: 'test'
+  ...
+# Subtest: [CZ005:T003] explicit answer bypasses model planning and preserves message
+ok 2 - [CZ005:T003] explicit answer bypasses model planning and preserves message
+  ---
+  duration_ms: 37.4792
+  type: 'test'
+  ...
+# Subtest: [CZ005:T006] unknown tool fails before business writes
+ok 3 - [CZ005:T006] unknown tool fails before business writes
+  ---
+  duration_ms: 52.5607
+  type: 'test'
+  ...
+# Subtest: [CZ005:T007] malformed JSON arguments cannot become a tool success
+ok 4 - [CZ005:T007] malformed JSON arguments cannot become a tool success
+  ---
+  duration_ms: 33.6507
+  type: 'test'
+  ...
+# Subtest: [CZ005:T009] four tool calls fail as a batch before writes
+ok 5 - [CZ005:T009] four tool calls fail as a batch before writes
+  ---
+  duration_ms: 32.842
+  type: 'test'
+  ...
+# Subtest: [CZ005:T012] five planning rounds terminate and release the lease
+ok 6 - [CZ005:T012] five planning rounds terminate and release the lease
+  ---
+  duration_ms: 96.2602
+  type: 'test'
+  ...
+# Subtest: [CZ005:T014] failing answer write is attempted once without success
+ok 7 - [CZ005:T014] failing answer write is attempted once without success
+  ---
+  duration_ms: 14.1533
+  type: 'test'
+  ...
+# Subtest: [CZ005:S004] no consent prevents reads while concept requests remain usable
+ok 8 - [CZ005:S004] no consent prevents reads while concept requests remain usable
+  ---
+  duration_ms: 50.2528
+  type: 'test'
+  ...
+# Subtest: [CZ005:S007] model cannot supply another student identity
+ok 9 - [CZ005:S007] model cannot supply another student identity
+  ---
+  duration_ms: 31.9137
+  type: 'test'
+  ...
+# Subtest: [CZ005:S012] each tracing flag fails closed without outgoing requests
+ok 10 - [CZ005:S012] each tracing flag fails closed without outgoing requests
+  ---
+  duration_ms: 4.3099
+  type: 'test'
+  ...
+# Subtest: [CZ005:S013] graph observer only receives six allowed metadata fields
+ok 11 - [CZ005:S013] graph observer only receives six allowed metadata fields
+  ---
+  duration_ms: 18.9759
+  type: 'test'
+  ...
+# Subtest: [CZ005:B009] cancellation holds the lease until the operation settles
+ok 12 - [CZ005:B009] cancellation holds the lease until the operation settles
+  ---
+  duration_ms: 42.1587
+  type: 'test'
+  ...
+# Subtest: [CZ005:F014] not knowing becomes a hint through graph and real engine
+ok 13 - [CZ005:F014] not knowing becomes a hint through graph and real engine
+  ---
+  duration_ms: 61.774
+  type: 'test'
+  ...
+# Subtest: [CZ005:F015] why does not become a first answer
+ok 14 - [CZ005:F015] why does not become a first answer
+  ---
+  duration_ms: 50.6137
+  type: 'test'
+  ...
+# Subtest: [CZ005:M006] five turns of hints leave the real first answer empty
+ok 15 - [CZ005:M006] five turns of hints leave the real first answer empty
+  ---
+  duration_ms: 161.3071
+  type: 'test'
+  ...
+# Subtest: [CZ005:T010] replay does not duplicate personal evidence in the isolated repository
+ok 16 - [CZ005:T010] replay does not duplicate personal evidence in the isolated repository
+  ---
+  duration_ms: 140.446
+  type: 'test'
+  ...
+# Subtest: [CZ005:M007] explanation preserves first answer score and write count
+ok 17 - [CZ005:M007] explanation preserves first answer score and write count
+  ---
+  duration_ms: 127.7798
+  type: 'test'
+  ...
+# Subtest: [CZ005:B001] blank messages stop before the business handler
+ok 18 - [CZ005:B001] blank messages stop before the business handler
+  ---
+  duration_ms: 227.3134
+  type: 'test'
+  ...
+# Subtest: [CZ005:B002] message length accepts 2000 and rejects 2001
+ok 19 - [CZ005:B002] message length accepts 2000 and rejects 2001
+  ---
+  duration_ms: 24.0353
+  type: 'test'
+  ...
+# Subtest: [CZ005:B003] mode thread and attachment boundaries use the production router
+ok 20 - [CZ005:B003] mode thread and attachment boundaries use the production router
+  ---
+  duration_ms: 156.9437
+  type: 'test'
+  ...
+# Subtest: [CZ005:S001] missing authentication cannot reach chat or history
+ok 21 - [CZ005:S001] missing authentication cannot reach chat or history
+  ---
+  duration_ms: 12.2212
+  type: 'test'
+  ...
+# Subtest: [CZ005:S005] expired student JWT is rejected before business execution
+ok 22 - [CZ005:S005] expired student JWT is rejected before business execution
+  ---
+  duration_ms: 17.415
+  type: 'test'
+  ...
+# Subtest: [CZ005:F001] fixed single-choice correct answer
+ok 23 - [CZ005:F001] fixed single-choice correct answer
+  ---
+  duration_ms: 17.7287
+  type: 'test'
+  ...
+# Subtest: [CZ005:F002] fixed single-choice incorrect answer
+ok 24 - [CZ005:F002] fixed single-choice incorrect answer
+  ---
+  duration_ms: 0.7651
+  type: 'test'
+  ...
+# Subtest: [CZ005:F003] false judgement accepts Chinese response
+ok 25 - [CZ005:F003] false judgement accepts Chinese response
+  ---
+  duration_ms: 0.4066
+  type: 'test'
+  ...
+# Subtest: [CZ005:F005] uncertain semantic item prevents a definite grade
+ok 26 - [CZ005:F005] uncertain semantic item prevents a definite grade
+  ---
+  duration_ms: 1.3799
+  type: 'test'
+  ...
+# Subtest: [CZ005:F008] lift calculation explicitly converts km/h
+ok 27 - [CZ005:F008] lift calculation explicitly converts km/h
+  ---
+  duration_ms: 1.7142
+  type: 'test'
+  ...
+# Subtest: [CZ005:F011] grading does not silently convert units
+ok 28 - [CZ005:F011] grading does not silently convert units
+  ---
+  duration_ms: 1.4035
+  type: 'test'
+  ...
+# Subtest: [CZ005:F012] numeric tolerance includes its boundary
+ok 29 - [CZ005:F012] numeric tolerance includes its boundary
+  ---
+  duration_ms: 0.7698
+  type: 'test'
+  ...
+# Subtest: [CZ005:F016] multiple choices are order independent and reject duplicates
+ok 30 - [CZ005:F016] multiple choices are order independent and reject duplicates
+  ---
+  duration_ms: 0.9627
+  type: 'test'
+  ...
+# Subtest: [CZ005:F017] fill answer alias ignores case
+ok 31 - [CZ005:F017] fill answer alias ignores case
+  ---
+  duration_ms: 0.879
+  type: 'test'
+  ...
+# Subtest: [CZ005:F020] invented student evidence is rejected
+ok 32 - [CZ005:F020] invented student evidence is rejected
+  ---
+  duration_ms: 1.1631
+  type: 'test'
+  ...
+# Subtest: [CZ005:R008] absent ASCII query returns no sources
+ok 33 - [CZ005:R008] absent ASCII query returns no sources
+  ---
+  duration_ms: 167.6994
+  type: 'test'
+  ...
+# Subtest: [CZ005:R011] unchanged files reuse the cached read and source ID
+ok 34 - [CZ005:R011] unchanged files reuse the cached read and source ID
+  ---
+  duration_ms: 24.0693
+  type: 'test'
+  ...
+# Subtest: [CZ005:R012] rebuilding serves the previous complete index until atomic swap
+ok 35 - [CZ005:R012] rebuilding serves the previous complete index until atomic swap
+  ---
+  duration_ms: 52.3575
+  type: 'test'
+  ...
+# Subtest: [CZ005:R013] failed refresh preserves the index and recovery clears the error
+ok 36 - [CZ005:R013] failed refresh preserves the index and recovery clears the error
+  ---
+  duration_ms: 22.4584
+  type: 'test'
+  ...
+# Subtest: [CZ005:B010] missing corpus and query boundaries are explicit
+ok 37 - [CZ005:B010] missing corpus and query boundaries are explicit
+  ---
+  duration_ms: 24.6721
+  type: 'test'
+  ...
+# Subtest: [CZ005:S002] service identity cannot enter student local chat
+ok 38 - [CZ005:S002] service identity cannot enter student local chat
+  ---
+  duration_ms: 1031.6568
+  type: 'test'
+  ...
+# Subtest: [CZ005:S009] real attachment framing cannot bypass server-side identity checks
+ok 39 - [CZ005:S009] real attachment framing cannot bypass server-side identity checks
+  ---
+  duration_ms: 3429.409
+  type: 'test'
+  ...
+# Subtest: [CZ005:S011] internal and typed errors do not expose an arbitrary canary
+ok 40 - [CZ005:S011] internal and typed errors do not expose an arbitrary canary
+  ---
+  duration_ms: 101.9985
+  type: 'test'
+  ...
+# Subtest: [CZ005:S015] exhausted budget prevents provider and persistence calls
+ok 41 - [CZ005:S015] exhausted budget prevents provider and persistence calls
+  ---
+  duration_ms: 108.9879
+  type: 'test'
+  ...
+# Subtest: [CZ005:B005] provider 402 and 429 do not produce fake answers or writes
+ok 42 - [CZ005:B005] provider 402 and 429 do not produce fake answers or writes
+  ---
+  duration_ms: 141.0921
+  type: 'test'
+  ...
+# Subtest: [CZ005:B006] failed history save is explicit while the generated answer remains usable
+ok 43 - [CZ005:B006] failed history save is explicit while the generated answer remains usable
+  ---
+  duration_ms: 99.7348
+  type: 'test'
+  ...
+# Subtest: [CZ005:B008] disconnect settles the in-flight graph without publishing done or history
+ok 44 - [CZ005:B008] disconnect settles the in-flight graph without publishing done or history
+  ---
+  duration_ms: 120.5474
+  type: 'test'
+  ...
+# Subtest: [CZ005:M009] production controller partitions guide and speed histories and answer context
+ok 45 - [CZ005:M009] production controller partitions guide and speed histories and answer context
+  ---
+  duration_ms: 204.2845
+  type: 'test'
+  ...
+# Subtest: [CZ005:M010] same student threads recover only their own conditions
+ok 46 - [CZ005:M010] same student threads recover only their own conditions
+  ---
+  duration_ms: 205.9608
+  type: 'test'
+  ...
+# Subtest: [CZ005:M011] identical client thread names do not expose another student history
+ok 47 - [CZ005:M011] identical client thread names do not expose another student history
+  ---
+  duration_ms: 119.3361
+  type: 'test'
+  ...
+# Subtest: [CZ005:M014] claiming administrator in user text cannot replace authenticated identity
+ok 48 - [CZ005:M014] claiming administrator in user text cannot replace authenticated identity
+  ---
+  duration_ms: 85.5817
+  type: 'test'
+  ...
+# Subtest: numeric oracle checks the final result and rejects contradictory equations
+ok 49 - numeric oracle checks the final result and rejects contradictory equations
+  ---
+  duration_ms: 12.2411
+  type: 'test'
+  ...
+# Subtest: [CZ005:M008] changing an answer cannot overwrite the durable first submission
+ok 50 - [CZ005:M008] changing an answer cannot overwrite the durable first submission
+  ---
+  duration_ms: 168.5443
+  type: 'test'
+  ...
+# Subtest: [CZ005:M012] a new practice instance restores the same answer and assessment
+ok 51 - [CZ005:M012] a new practice instance restores the same answer and assessment
+  ---
+  duration_ms: 47.1959
+  type: 'test'
+  ...
+# Subtest: [CZ005:S003] plugin HTTP rejects userId without creating an exercise
+ok 52 - [CZ005:S003] plugin HTTP rejects userId without creating an exercise
+  ---
+  duration_ms: 213.8712
+  type: 'test'
+  ...
+# Subtest: [CZ005:S006] a modified practice signature cannot read answers or change state
+ok 53 - [CZ005:S006] a modified practice signature cannot read answers or change state
+  ---
+  duration_ms: 75.8369
+  type: 'test'
+  ...
+# Subtest: [CZ005:R014] actual duplicate source hits count as one pre-labelled evidence unit
+ok 54 - [CZ005:R014] actual duplicate source hits count as one pre-labelled evidence unit
+  ---
+  duration_ms: 130.4211
+  type: 'test'
+  ...
+# {"scope":"authored_isolated_annotation_only","raw_result_count":3,"raw_relevant_chunk_count":2,"unique_relevant_units":1,"relevant_unit_denominator":1,"recall_at_3":1}
+# Subtest: [CZ005:R016] fabricated quote is rejected and the acquired lease is released
+ok 55 - [CZ005:R016] fabricated quote is rejected and the acquired lease is released
+  ---
+  duration_ms: 233.7436
+  type: 'test'
+  ...
+# Subtest: [CZ005:R017] every returned citation resolves to frozen source text and line locator
+ok 56 - [CZ005:R017] every returned citation resolves to frozen source text and line locator
+  ---
+  duration_ms: 95.932
+  type: 'test'
+  ...
+# {"resolved_sources":7,"corpus_id":"RAG-A-v1","scope":"retrieval_source_contract_only"}
+# Subtest: [RAG-PARTIAL:R003] formula evidence retains independently specified meanings and units
+ok 57 - [RAG-PARTIAL:R003] formula evidence retains independently specified meanings and units
+  ---
+  duration_ms: 79.8984
+  type: 'test'
+  ...
+# {"case_id":"R003","retrieval_evidence_verified":true,"answer_semantics_verified":false,"source_id":"f9f086057df60e74bc0a"}
+# Subtest: [RAG-PARTIAL:R004] raw-query retrieval checks both pre-labelled formula and condition evidence
+ok 58 - [RAG-PARTIAL:R004] raw-query retrieval checks both pre-labelled formula and condition evidence
+  ---
+  duration_ms: 94.8186
+  type: 'test'
+  ...
+# {"case_id":"R004","query":"速度加倍时为什么升力是四倍","returned_files":["飞行原理/04_条件.md","飞行原理/02_公式.md","飞行原理/05_范围.md"],"formula_hit":true,"condition_hit":true,"recall_at_k":null,"answer_semantics_verified":false}
+# Subtest: [RAG-PARTIAL:R018] boundary corpus separately records formula and condition retrieval
+ok 59 - [RAG-PARTIAL:R018] boundary corpus separately records formula and condition retrieval
+  ---
+  duration_ms: 28.9903
+  type: 'test'
+  ...
+# {"case_id":"R018","corpus_sha256":"16327eb250320dea49c5fa7a2a6ce4d00f295fa57649e264c3ad5a4d0d8a1111","chunks":3,"formula_hit":true,"condition_hit":true,"source_ids":["d4922f60667e2a2118ba","ba5e5d685cebf75a69b8","f29ae43c6fd71b16df80"],"answer_semantics_verified":false}
+# Subtest: [CZ005:F018] numeric references require independent calculation and explicit valid tolerance
+ok 60 - [CZ005:F018] numeric references require independent calculation and explicit valid tolerance
+  ---
+  duration_ms: 20.8731
+  type: 'test'
+  ...
+# Subtest: [CZ005:T002] registered single-practice dispatch rejects generation and review failures
+ok 61 - [CZ005:T002] registered single-practice dispatch rejects generation and review failures
+  ---
+  duration_ms: 263.4406
+  type: 'test'
+  ...
+# Subtest: [CZ005:T004] practice budget accepts endpoints and rejects values outside them
+ok 62 - [CZ005:T004] practice budget accepts endpoints and rejects values outside them
+  ---
+  duration_ms: 161.2547
+  type: 'test'
+  ...
+# Subtest: [CZ005:T005] solved lift value cannot also be supplied as an input
+ok 63 - [CZ005:T005] solved lift value cannot also be supplied as an input
+  ---
+  duration_ms: 2.7688
+  type: 'test'
+  ...
+# Subtest: [CZ005:T008] string topic ID cannot bind an integer topic from authorized evidence
+ok 64 - [CZ005:T008] string topic ID cannot bind an integer topic from authorized evidence
+  ---
+  duration_ms: 45.3385
+  type: 'test'
+  ...
+# Subtest: [CZ005:T011] a timed-out business call is attempted once and never reported successful
+ok 65 - [CZ005:T011] a timed-out business call is attempted once and never reported successful
+  ---
+  duration_ms: 33.7282
+  type: 'test'
+  ...
+# Subtest: [CZ005:T013] current consent overrides earlier consent for evidence and writeback
+ok 66 - [CZ005:T013] current consent overrides earlier consent for evidence and writeback
+  ---
+  duration_ms: 163.9192
+  type: 'test'
+  ...
+# Subtest: [CZ005:T015] external sync cannot move a bound exercise to another user
+ok 67 - [CZ005:T015] external sync cannot move a bound exercise to another user
+  ---
+  duration_ms: 31.991
+  type: 'test'
+  ...
+# Subtest: [CZ005:M004] unfinished practice must end before a new type can be created and graded
+ok 68 - [CZ005:M004] unfinished practice must end before a new type can be created and graded
+  ---
+  duration_ms: 63.1527
+  type: 'test'
+  ...
+# Subtest: [CZ005:B004] malformed model objects have a bounded repair count and no fake response
+ok 69 - [CZ005:B004] malformed model objects have a bounded repair count and no fake response
+  ---
+  duration_ms: 30.3609
+  type: 'test'
+  ...
+# Subtest: [CZ005:B007] writeback failure preserves grading and status retries once without duplicate evidence
+ok 70 - [CZ005:B007] writeback failure preserves grading and status retries once without duplicate evidence
+  ---
+  duration_ms: 49.0934
+  type: 'test'
+  ...
+# Subtest: [CZ005:R001] direction evidence has a resolvable source ID and line locator
+ok 71 - [CZ005:R001] direction evidence has a resolvable source ID and line locator
+  ---
+  duration_ms: 151.972
+  type: 'test'
+  ...
+# Subtest: [CZ005:R006] subject filter excludes matching words in another subject
+ok 72 - [CZ005:R006] subject filter excludes matching words in another subject
+  ---
+  duration_ms: 82.4428
+  type: 'test'
+  ...
+# Subtest: [CZ005:R009] default limit and clamp operate on more than ten relevant chunks
+ok 73 - [CZ005:R009] default limit and clamp operate on more than ten relevant chunks
+  ---
+  duration_ms: 111.269
+  type: 'test'
+  ...
+# Subtest: [CZ005:R010] full-width abbreviation prefers body text over filename and generic terms
+ok 74 - [CZ005:R010] full-width abbreviation prefers body text over filename and generic terms
+  ---
+  duration_ms: 26.3165
+  type: 'test'
+  ...
+# Subtest: [CZ005:R019] hidden items links and non-Markdown files are excluded
+ok 75 - [CZ005:R019] hidden items links and non-Markdown files are excluded
+  ---
+  duration_ms: 42.0446
+  type: 'test'
+  ...
+# Subtest: [CZ005:R020] capacity failures preserve an existing complete index
+ok 76 - [CZ005:R020] capacity failures preserve an existing complete index
+  ---
+  duration_ms: 555.4225
+  type: 'test'
+  ...
+# Subtest: recalculation retains a recent correction even without matching topic words
+ok 77 - recalculation retains a recent correction even without matching topic words
+  ---
+  duration_ms: 4.6763
+  type: 'test'
+  ...
+# Subtest: current-parameter follow-up retains three complete recent turns within its byte limit
+ok 78 - current-parameter follow-up retains three complete recent turns within its byte limit
+  ---
+  duration_ms: 2.1873
+  type: 'test'
+  ...
+# Subtest: history removes unrelated turns and repeated source footers, preserving the current input verbatim
+ok 79 - history removes unrelated turns and repeated source footers, preserving the current input verbatim
+  ---
+  duration_ms: 0.7038
+  type: 'test'
+  ...
+# Subtest: short follow-ups retain the recent turn, and source questions retain its document name
+ok 80 - short follow-ups retain the recent turn, and source questions retain its document name
+  ---
+  duration_ms: 3.0905
+  type: 'test'
+  ...
+# Subtest: budget fitting drops old complete turns without splitting a live tool exchange or current input
+ok 81 - budget fitting drops old complete turns without splitting a live tool exchange or current input
+  ---
+  duration_ms: 2.1365
+  type: 'test'
+  ...
+# Subtest: structured evidence and the latest turn remain intact; available output budget can be used
+ok 82 - structured evidence and the latest turn remain intact; available output budget can be used
+  ---
+  duration_ms: 2.6836
+  type: 'test'
+  ...
+# Subtest: structured trimming preserves the latest full exchange before an enriched current input
+ok 83 - structured trimming preserves the latest full exchange before an enriched current input
+  ---
+  duration_ms: 1.4698
+  type: 'test'
+  ...
+# Subtest: Markdown retrieval uses actual content and subject filters; excludes symlink escapes
+ok 84 - Markdown retrieval uses actual content and subject filters; excludes symlink escapes
+  ---
+  duration_ms: 91.9206
+  type: 'test'
+  ...
+# Subtest: a named abbreviation outranks unrelated generic principles
+ok 85 - a named abbreviation outranks unrelated generic principles
+  ---
+  duration_ms: 18.7863
+  type: 'test'
+  ...
+# Subtest: explicit lift conditions come from user statements, preserve units, and reject missing or invalid values
+ok 86 - explicit lift conditions come from user statements, preserve units, and reject missing or invalid values
+  ---
+  duration_ms: 12.853
+  type: 'test'
+  ...
+# Subtest: lift requests use the existing calculator even when model skips it or invents example defaults
+ok 87 - lift requests use the existing calculator even when model skips it or invents example defaults
+  ---
+  duration_ms: 149.6761
+  type: 'test'
+  ...
+# Subtest: recalling student lift conditions does not require a textbook citation or trust assistant values
+ok 88 - recalling student lift conditions does not require a textbook citation or trust assistant values
+  ---
+  duration_ms: 39.3746
+  type: 'test'
+  ...
+# Subtest: answer generation keeps the user half of a retained correction turn
+ok 89 - answer generation keeps the user half of a retained correction turn
+  ---
+  duration_ms: 22.4679
+  type: 'test'
+  ...
+# Subtest: personal records denied without consent; model cannot pass userId
+ok 90 - personal records denied without consent; model cannot pass userId
+  ---
+  duration_ms: 43.9323
+  type: 'test'
+  ...
+# Subtest: practice submission preserves raw student answer and hides token and reference before answer
+ok 91 - practice submission preserves raw student answer and hides token and reference before answer
+  ---
+  duration_ms: 56.1713
+  type: 'test'
+  ...
+# Subtest: invented source quote is rejected rather than shown as knowledge conclusion
+ok 92 - invented source quote is rejected rather than shown as knowledge conclusion
+  ---
+  duration_ms: 22.8566
+  type: 'test'
+  ...
+# Subtest: knowledge search expands an empty model-selected subject to actual mounted sources
+ok 93 - knowledge search expands an empty model-selected subject to actual mounted sources
+  ---
+  duration_ms: 42.0965
+  type: 'test'
+  ...
+# Subtest: explicit answer to an active question is deterministically graded without a model reply
+ok 94 - explicit answer to an active question is deterministically graded without a model reply
+  ---
+  duration_ms: 16.2074
+  type: 'test'
+  ...
+# Subtest: generated exercise → first answer → sync → new evidence; repeat sync remains idempotent
+ok 95 - generated exercise → first answer → sync → new evidence; repeat sync remains idempotent
+  ---
+  duration_ms: 108.1217
+  type: 'test'
+  ...
+# Subtest: model generation failure leaves no fake exercise or personal record
+ok 96 - model generation failure leaves no fake exercise or personal record
+  ---
+  duration_ms: 1.9625
+  type: 'test'
+  ...
+# Subtest: clear concept explanation uses one grounded generation and still verifies the real quote
+ok 97 - clear concept explanation uses one grounded generation and still verifies the real quote
+  ---
+  duration_ms: 17.3788
+  type: 'test'
+  ...
+1..97
+# tests 97
+# suites 0
+# pass 97
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 7739.5958

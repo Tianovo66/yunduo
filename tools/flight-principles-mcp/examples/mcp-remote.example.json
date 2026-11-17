@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "yun-duo-flight-principles": {
+      "url": "https://YOUR_DEPLOYED_HOST/sse",
+      "headers": {
+        "Authorization": "Bearer REPLACE_WITH_YOUR_MCP_TOKEN"
+      }
+    }
+  }
+}
