@@ -55,7 +55,12 @@ async function batch(caseId,count,concurrency,budget=count,{mixed=true}={}){
  return {...summary(records,performance.now()-started),planned_requests:count,not_sent_requests:count-records.length,
   concurrency,peak_client_inflight:peak,unique_users:new Set(records.map(r=>r.user)).size,unique_threads:new Set(records.map(r=>r.thread)).size,state_validation:validation,active_leases:h.state.active,model_requests:h.state.modelRequests,stop_reason:stopReason};
 }
-function diagnostic(t,caseId,data){t.diagnostic('CZ005_MEASUREMENT '+JSON.stringify({case_id:caseId,measurement_status:'measured_no_product_slo',gate,
+const {evaluateSlo}=require('./helpers/performance-slo.cjs');
+function diagnostic(t,caseId,data){
+ // Verdict is emitted next to the raw records so the independent verifier can
+ // recompute it from those records and compare, instead of trusting this line.
+ const slo_evaluation=evaluateSlo(caseId,data,gate.product_slo);
+ t.diagnostic('CZ005_MEASUREMENT '+JSON.stringify({case_id:caseId,measurement_status:gate.product_slo?'measured_against_frozen_product_slo':'measured_no_product_slo',slo_evaluation,gate,
  runtime_scope:'real_loopback_HTTP_controller_graph_scripted_provider_inmemory_history',client_and_server_same_process:true,
  actual_provider_usage:null,provider_cost:null,usage_note:'scripted provider reports synthetic tokens; not billing evidence',...data}));}
 test('[CZ005:P001] separate first request warmup and thirty hot requests',async t=>{

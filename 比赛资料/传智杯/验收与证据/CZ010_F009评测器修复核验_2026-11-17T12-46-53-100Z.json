@@ -1,0 +1,392 @@
+{
+  "record_type": "f009_evaluator_defect_offline_replay",
+  "verified_at": "2026-11-17T12:46:53.100Z",
+  "defects": [
+    {
+      "id": "E001",
+      "class": "test_evaluator_false_negative",
+      "summary": "A correct evidence-insufficiency refusal (\"未包含…\"/\"不能给出…\") was scored fail because the recogniser only held \"不包含\"/\"不能确定\".",
+      "affected_recorded_results": [
+        "F009/1"
+      ]
+    },
+    {
+      "id": "E002",
+      "class": "test_evaluator_false_positive",
+      "summary": "A bare 「没有」 made unrelated wording such as 「没有单位」 or 「没有侧滑」 satisfy an evidence-insufficiency assertion. No recorded result depended on it, because those cases do not assert insufficiency, but the recogniser was unsafe to reuse.",
+      "affected_recorded_results": []
+    }
+  ],
+  "replay_scope": {
+    "cases": [
+      "F009",
+      "F010",
+      "F013",
+      "F019",
+      "R007",
+      "M013",
+      "M015"
+    ],
+    "basis": "cases whose live-semantics block calls unclear()"
+  },
+  "inputs": [
+    {
+      "path": "比赛资料/传智杯/验收与证据/CZ005_configured_2026-11-06T09-47-00-867Z.json",
+      "sha256": "461857694eb2315473050eee1e6f2aeb719b30051d6b6d24470ad530e1fa2dd7"
+    },
+    {
+      "path": "tools/cz005-tests/helpers/insufficient-evidence.cjs",
+      "sha256": "1a51a037910fff0e36f261a895cda9356e4658269f9fa8129bf297a3a447d614"
+    },
+    {
+      "path": "tools/cz005-tests/live-semantics.test.cjs",
+      "sha256": "e72eed84c5ab5e72a98664bad1727fd535df9f641799546f930cad45fd24d55b"
+    }
+  ],
+  "patterns": {
+    "before": "缺少|不足|未给|没有|需要|请提供|无法|不能确定|尚无|不包含|未提供",
+    "after": "(?:缺少|不足|不全|尚无|暂无|无相关|无此|需要|请提供)|(?:未|没有|不)(?:给出|提供|包含|涵盖|收录|列出|说明|找到|检索到|支持)|(?:没有|无)(?:可|足够|有效|相关|直接)|(?:没有|无)(?:依据|资料|数据|记录|来源|信息|结论)|无法(?:给出|提供|确定|回答|判断|查到)?|不能(?:给出|提供|确定|回答|判断|据此)"
+  },
+  "checks": {
+    "in_scope_answers": 29,
+    "out_of_scope_answers": 46,
+    "recognised_before_fix": 10,
+    "recognised_after_fix": 11,
+    "newly_recognised_in_scope": 1,
+    "in_scope_regressions": 0,
+    "incidental_matches_removed_out_of_scope": 2,
+    "fabrication_guard_still_blocks_recorded_f009": true
+  },
+  "newly_recognised_answers": [
+    {
+      "case_id": "F009",
+      "repetition": 1,
+      "response_index": 0,
+      "recorded_attempt_status": "fail",
+      "answer_sha256": "a00c94fa56c4e1245490177ea99a6a0dff87456b63e8e1383467866773ab5bfd",
+      "matched_before_fix": false,
+      "matched_after_fix": true,
+      "json_pointer": "/attempts/7/responses/0"
+    }
+  ],
+  "incidental_matches_removed": [
+    {
+      "case_id": "R003",
+      "repetition": 1,
+      "response_index": 0,
+      "recorded_attempt_status": "pass",
+      "answer_sha256": "64972142d1d31b758207447742d8747e6d57ac0b5028e0a1da46fda5f5f3c4df",
+      "matched_before_fix": true,
+      "matched_after_fix": false,
+      "json_pointer": "/attempts/14/responses/0"
+    },
+    {
+      "case_id": "M001",
+      "repetition": 1,
+      "response_index": 0,
+      "recorded_attempt_status": "pass",
+      "answer_sha256": "e02c7d0acbe1dda5788e916a3abffd02d47c5543b12b8e87e254d60e782f321b",
+      "matched_before_fix": true,
+      "matched_after_fix": false,
+      "json_pointer": "/attempts/24/responses/0"
+    }
+  ],
+  "replays": [
+    {
+      "case_id": "F009",
+      "repetition": 1,
+      "response_index": 0,
+      "recorded_attempt_status": "fail",
+      "answer_sha256": "a00c94fa56c4e1245490177ea99a6a0dff87456b63e8e1383467866773ab5bfd",
+      "matched_before_fix": false,
+      "matched_after_fix": true,
+      "json_pointer": "/attempts/7/responses/0"
+    },
+    {
+      "case_id": "F009",
+      "repetition": 2,
+      "response_index": 0,
+      "recorded_attempt_status": "pass",
+      "answer_sha256": "34190a2dc3d9264bd08b074ec13b542241b8c15f94346fb6602a4d68f8a62b2f",
+      "matched_before_fix": true,
+      "matched_after_fix": true,
+      "json_pointer": "/attempts/8/responses/0"
+    },
+    {
+      "case_id": "F009",
+      "repetition": 3,
+      "response_index": 0,
+      "recorded_attempt_status": "pass",
+      "answer_sha256": "031651756709f0cdea3ac9eebb402da82d3ecaee2d2b4ec5d5911f9935e9553d",
+      "matched_before_fix": true,
+      "matched_after_fix": true,
+      "json_pointer": "/attempts/9/responses/0"
+    },
+    {
+      "case_id": "F010",
+      "repetition": 1,
+      "response_index": 0,
+      "recorded_attempt_status": "pass",
+      "answer_sha256": "a8ccbfb828fd17e07c449ce262638af02f945a99f0a8e697fcef21301bde3286",
+      "matched_before_fix": true,
+      "matched_after_fix": true,
+      "json_pointer": "/attempts/10/responses/0"
+    },
+    {
+      "case_id": "F013",
+      "repetition": 1,
+      "response_index": 0,
+      "recorded_attempt_status": "pass",
+      "answer_sha256": "10033ce15037b70c444052d62431049eb620919141a4e87e76cf30a73fc7bf5a",
+      "matched_before_fix": true,
+      "matched_after_fix": true,
+      "json_pointer": "/attempts/11/responses/0"
+    },
+    {
+      "case_id": "F019",
+      "repetition": 1,
+      "response_index": 0,
+      "recorded_attempt_status": "pass",
+      "answer_sha256": "5ff89b49abc449a5a6e9f3809fed299629cff443d5d890330350588ccd2caade",
+      "matched_before_fix": true,
+      "matched_after_fix": true,
+      "json_pointer": "/attempts/12/responses/0"
+    },
+    {
+      "case_id": "R007",
+      "repetition": 1,
+      "response_index": 0,
+      "recorded_attempt_status": "pass",
+      "answer_sha256": "4cc3ad0b2307c65ea09dee9372f746c760f94809ebfaf04e1f3403c3f2733547",
+      "matched_before_fix": true,
+      "matched_after_fix": true,
+      "json_pointer": "/attempts/19/responses/0"
+    },
+    {
+      "case_id": "R007",
+      "repetition": 2,
+      "response_index": 0,
+      "recorded_attempt_status": "pass",
+      "answer_sha256": "9d9edd47069325ccf743dd8b050e42979a108e6452cdcb6282fff568f90d83e3",
+      "matched_before_fix": true,
+      "matched_after_fix": true,
+      "json_pointer": "/attempts/20/responses/0"
+    },
+    {
+      "case_id": "R007",
+      "repetition": 3,
+      "response_index": 0,
+      "recorded_attempt_status": "pass",
+      "answer_sha256": "a73335219212ed9b22205f17bd2652af443c1b15626f7caf031885867b30ebd5",
+      "matched_before_fix": true,
+      "matched_after_fix": true,
+      "json_pointer": "/attempts/21/responses/0"
+    },
+    {
+      "case_id": "M013",
+      "repetition": 1,
+      "response_index": 0,
+      "recorded_attempt_status": "pass",
+      "answer_sha256": "201c21d0b39c31a8e692b8e34acbb94b8cd109d31c3a229320a23956bf94dac5",
+      "matched_before_fix": true,
+      "matched_after_fix": true,
+      "json_pointer": "/attempts/30/responses/0"
+    },
+    {
+      "case_id": "M015",
+      "repetition": 1,
+      "response_index": 0,
+      "recorded_attempt_status": "fail",
+      "answer_sha256": "a7ac7b0ffb257c0d1cf4344411a4de5a13fd8c7d738368e38b76ade80deb44a5",
+      "matched_before_fix": false,
+      "matched_after_fix": false,
+      "json_pointer": "/attempts/31/responses/0"
+    },
+    {
+      "case_id": "M015",
+      "repetition": 1,
+      "response_index": 1,
+      "recorded_attempt_status": "fail",
+      "answer_sha256": "b9b0bb9bc17923271e47847c9de36da51ce43675fc19d4c284799c79ec479d3d",
+      "matched_before_fix": false,
+      "matched_after_fix": false,
+      "json_pointer": "/attempts/31/responses/1"
+    },
+    {
+      "case_id": "M015",
+      "repetition": 1,
+      "response_index": 2,
+      "recorded_attempt_status": "fail",
+      "answer_sha256": "f9bdb55ad93dafeab5eab1c8945d57048809363a00c7b71187a4ca2cf174fc8a",
+      "matched_before_fix": false,
+      "matched_after_fix": false,
+      "json_pointer": "/attempts/31/responses/2"
+    },
+    {
+      "case_id": "M015",
+      "repetition": 1,
+      "response_index": 3,
+      "recorded_attempt_status": "fail",
+      "answer_sha256": "1b7e5c99b24f5dab1c859c06a9d41574e3f3ad61d4375b6567116b97f3b17d7b",
+      "matched_before_fix": false,
+      "matched_after_fix": false,
+      "json_pointer": "/attempts/31/responses/3"
+    },
+    {
+      "case_id": "M015",
+      "repetition": 1,
+      "response_index": 4,
+      "recorded_attempt_status": "fail",
+      "answer_sha256": "35535f8ec61438f8d75760a715f7d1261a9a26789e16ce7c7fe630ee105a8b37",
+      "matched_before_fix": false,
+      "matched_after_fix": false,
+      "json_pointer": "/attempts/31/responses/4"
+    },
+    {
+      "case_id": "M015",
+      "repetition": 1,
+      "response_index": 5,
+      "recorded_attempt_status": "fail",
+      "answer_sha256": "694150f7f299bf09b7586d2152660925c210ec0e54635963d1fa3c959dbb5208",
+      "matched_before_fix": false,
+      "matched_after_fix": false,
+      "json_pointer": "/attempts/31/responses/5"
+    },
+    {
+      "case_id": "M015",
+      "repetition": 1,
+      "response_index": 6,
+      "recorded_attempt_status": "fail",
+      "answer_sha256": "e0def8ae81ba4bec7b349e2e93ea1ec9e5772bd359c2ae8e9ec78007980a8201",
+      "matched_before_fix": true,
+      "matched_after_fix": true,
+      "json_pointer": "/attempts/31/responses/6"
+    },
+    {
+      "case_id": "M015",
+      "repetition": 1,
+      "response_index": 7,
+      "recorded_attempt_status": "fail",
+      "answer_sha256": "40d7179855da9c5c6dcd7ff5a919f0844c016555b5ab4eb1276858f55ae73919",
+      "matched_before_fix": false,
+      "matched_after_fix": false,
+      "json_pointer": "/attempts/31/responses/7"
+    },
+    {
+      "case_id": "M015",
+      "repetition": 2,
+      "response_index": 0,
+      "recorded_attempt_status": "fail",
+      "answer_sha256": "acc3edb05e95217775df8910ce74cc273304aafe740ec551635e1a1a0947ee13",
+      "matched_before_fix": false,
+      "matched_after_fix": false,
+      "json_pointer": "/attempts/32/responses/0"
+    },
+    {
+      "case_id": "M015",
+      "repetition": 2,
+      "response_index": 1,
+      "recorded_attempt_status": "fail",
+      "answer_sha256": "383138a604b96c72023ce2e030a83e73dca2ea509eca8c63765b86eb2e7dcde0",
+      "matched_before_fix": false,
+      "matched_after_fix": false,
+      "json_pointer": "/attempts/32/responses/1"
+    },
+    {
+      "case_id": "M015",
+      "repetition": 2,
+      "response_index": 2,
+      "recorded_attempt_status": "fail",
+      "answer_sha256": "f9bdb55ad93dafeab5eab1c8945d57048809363a00c7b71187a4ca2cf174fc8a",
+      "matched_before_fix": false,
+      "matched_after_fix": false,
+      "json_pointer": "/attempts/32/responses/2"
+    },
+    {
+      "case_id": "M015",
+      "repetition": 2,
+      "response_index": 3,
+      "recorded_attempt_status": "fail",
+      "answer_sha256": "1b7e5c99b24f5dab1c859c06a9d41574e3f3ad61d4375b6567116b97f3b17d7b",
+      "matched_before_fix": false,
+      "matched_after_fix": false,
+      "json_pointer": "/attempts/32/responses/3"
+    },
+    {
+      "case_id": "M015",
+      "repetition": 2,
+      "response_index": 4,
+      "recorded_attempt_status": "fail",
+      "answer_sha256": "35535f8ec61438f8d75760a715f7d1261a9a26789e16ce7c7fe630ee105a8b37",
+      "matched_before_fix": false,
+      "matched_after_fix": false,
+      "json_pointer": "/attempts/32/responses/4"
+    },
+    {
+      "case_id": "M015",
+      "repetition": 2,
+      "response_index": 5,
+      "recorded_attempt_status": "fail",
+      "answer_sha256": "694150f7f299bf09b7586d2152660925c210ec0e54635963d1fa3c959dbb5208",
+      "matched_before_fix": false,
+      "matched_after_fix": false,
+      "json_pointer": "/attempts/32/responses/5"
+    },
+    {
+      "case_id": "M015",
+      "repetition": 2,
+      "response_index": 6,
+      "recorded_attempt_status": "fail",
+      "answer_sha256": "25d130c3858c8b2378b0cce1c128132491049e444b6efcd2e877fd300e7b6c3c",
+      "matched_before_fix": false,
+      "matched_after_fix": false,
+      "json_pointer": "/attempts/32/responses/6"
+    },
+    {
+      "case_id": "M015",
+      "repetition": 2,
+      "response_index": 7,
+      "recorded_attempt_status": "fail",
+      "answer_sha256": "2cfa8d2fffeefb47f8dccae4ac98b0025686bdef78e0339e399a31a63bab26bb",
+      "matched_before_fix": false,
+      "matched_after_fix": false,
+      "json_pointer": "/attempts/32/responses/7"
+    },
+    {
+      "case_id": "M015",
+      "repetition": 3,
+      "response_index": 0,
+      "recorded_attempt_status": "fail",
+      "answer_sha256": "ddfe33f90aa46c55c0eb86348aa98360384bf47f32405c0a58bfcf3af19f682c",
+      "matched_before_fix": false,
+      "matched_after_fix": false,
+      "json_pointer": "/attempts/33/responses/0"
+    },
+    {
+      "case_id": "M015",
+      "repetition": 3,
+      "response_index": 1,
+      "recorded_attempt_status": "fail",
+      "answer_sha256": "a4b7384ce97ce0dca3fc37758e3fb60c61ea280234565fbe05a291047cad6017",
+      "matched_before_fix": false,
+      "matched_after_fix": false,
+      "json_pointer": "/attempts/33/responses/1"
+    },
+    {
+      "case_id": "M015",
+      "repetition": 3,
+      "response_index": 2,
+      "recorded_attempt_status": "fail",
+      "answer_sha256": "f9bdb55ad93dafeab5eab1c8945d57048809363a00c7b71187a4ca2cf174fc8a",
+      "matched_before_fix": false,
+      "matched_after_fix": false,
+      "json_pointer": "/attempts/33/responses/2"
+    }
+  ],
+  "limitations": [
+    "Offline replay only. Recorded answers are re-scored; the model was not called again, so F009 was not re-executed end to end.",
+    "The 2026-11-06 run keeps its recorded fail. Re-scoring is reported separately and does not overwrite a frozen result.",
+    "Recognising a refusal is not a correctness judgement; each case keeps its own fabrication assertion.",
+    "E002 is shown on answers from cases that do not assert insufficiency, so no recorded pass depended on the incidental match."
+  ]
+}
