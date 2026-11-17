@@ -1,0 +1,194 @@
+{
+  "record_type": "secret_scan_baseline",
+  "reviewed_at": "2026-11-17",
+  "scanner": "tools/audit_handoff.py",
+  "scanned_files": 944,
+  "accepted_findings": 49,
+  "method": "逐条人工复核后固化。新增命中（新文件或新类型）会被 build_submission_package.py 判为未复核并拒绝打包。",
+  "conclusion": "未发现真实密钥、真实学生数据或未授权知识原件。",
+  "accepted": [
+    {
+      "path": "SkyAsk/docs/女娲智能体嵌入接入_20261018.md",
+      "kinds": [
+        "local_user"
+      ],
+      "reason": "文档正文举例说明\"不能提交本地地址\"，非实际地址"
+    },
+    {
+      "path": "SkyAsk/server/tests/ai-client.test.js",
+      "kinds": [
+        "credential_assignment",
+        "credential_url"
+      ],
+      "reason": "测试夹具：离线假密钥与测试账号口令，不对应任何真实凭据"
+    },
+    {
+      "path": "SkyAsk/server/tests/api-e2e.test.js",
+      "kinds": [
+        "credential_assignment"
+      ],
+      "reason": "测试夹具：离线假密钥与测试账号口令，不对应任何真实凭据"
+    },
+    {
+      "path": "SkyAsk/server/tests/direct-model.test.js",
+      "kinds": [
+        "credential_assignment"
+      ],
+      "reason": "测试夹具：离线假密钥与测试账号口令，不对应任何真实凭据"
+    },
+    {
+      "path": "SkyAsk/server/tests/ghost-answer.test.js",
+      "kinds": [
+        "credential_assignment"
+      ],
+      "reason": "测试夹具：离线假密钥与测试账号口令，不对应任何真实凭据"
+    },
+    {
+      "path": "SkyAsk/server/tests/local-agent-http.test.js",
+      "kinds": [
+        "credential_assignment"
+      ],
+      "reason": "测试夹具：离线假密钥与测试账号口令，不对应任何真实凭据"
+    },
+    {
+      "path": "SkyAsk/server/tests/native-chat-http.test.js",
+      "kinds": [
+        "credential_assignment"
+      ],
+      "reason": "测试夹具：离线假密钥与测试账号口令，不对应任何真实凭据"
+    },
+    {
+      "path": "SkyAsk/server/tests/native-config.test.js",
+      "kinds": [
+        "credential_assignment"
+      ],
+      "reason": "测试夹具：离线假密钥与测试账号口令，不对应任何真实凭据"
+    },
+    {
+      "path": "SkyAsk/server/tests/nuwa-published-agent.test.js",
+      "kinds": [
+        "credential_assignment"
+      ],
+      "reason": "测试夹具：离线假密钥与测试账号口令，不对应任何真实凭据"
+    },
+    {
+      "path": "SkyAsk/server/tests/published-chat.test.js",
+      "kinds": [
+        "credential_assignment"
+      ],
+      "reason": "测试夹具：离线假密钥与测试账号口令，不对应任何真实凭据"
+    },
+    {
+      "path": "SkyAsk/server/tests/scoring-authority.test.js",
+      "kinds": [
+        "credential_assignment"
+      ],
+      "reason": "测试夹具：离线假密钥与测试账号口令，不对应任何真实凭据"
+    },
+    {
+      "path": "SkyAsk/server/tests/security-auth.test.js",
+      "kinds": [
+        "credential_assignment"
+      ],
+      "reason": "测试夹具：离线假密钥与测试账号口令，不对应任何真实凭据"
+    },
+    {
+      "path": "SkyAsk/server/tests/security-http.test.js",
+      "kinds": [
+        "credential_assignment"
+      ],
+      "reason": "测试夹具：离线假密钥与测试账号口令，不对应任何真实凭据"
+    },
+    {
+      "path": "SkyAsk/server/tests/weakness-due.test.js",
+      "kinds": [
+        "credential_assignment"
+      ],
+      "reason": "测试夹具：离线假密钥与测试账号口令，不对应任何真实凭据"
+    },
+    {
+      "path": "SkyAsk/server/tests/week1-regression.js",
+      "kinds": [
+        "credential_assignment"
+      ],
+      "reason": "测试夹具：离线假密钥与测试账号口令，不对应任何真实凭据"
+    },
+    {
+      "path": "SkyAsk/src/pages/LoginPage.tsx",
+      "kinds": [
+        "credential_assignment"
+      ],
+      "reason": "前端表单字段名，非凭据值"
+    },
+    {
+      "path": "agent/src/app/task.tool.ts",
+      "kinds": [
+        "credential_assignment"
+      ],
+      "reason": "注释与测试夹具，非凭据值"
+    },
+    {
+      "path": "agent/src/runtime/fs/path-utils.ts",
+      "kinds": [
+        "local_user"
+      ],
+      "reason": "注释与测试夹具，非凭据值"
+    },
+    {
+      "path": "agent/tests/coerce-text-content.test.ts",
+      "kinds": [
+        "credential_assignment"
+      ],
+      "reason": "注释与测试夹具，非凭据值"
+    },
+    {
+      "path": "agent/tests/config-sources.test.ts",
+      "kinds": [
+        "credential_assignment"
+      ],
+      "reason": "注释与测试夹具，非凭据值"
+    },
+    {
+      "path": "agent/tests/model-url.test.ts",
+      "kinds": [
+        "credential_assignment"
+      ],
+      "reason": "注释与测试夹具，非凭据值"
+    },
+    {
+      "path": "tools/audit_handoff.py",
+      "kinds": [
+        "local_user"
+      ],
+      "reason": "扫描器自身的正则定义，自匹配"
+    },
+    {
+      "path": "tools/coze-learning-bridge/test/bridge.test.js",
+      "kinds": [
+        "credential_url"
+      ],
+      "reason": "反向测试：断言含账号密码的上游 URL 必须被拒绝"
+    },
+    {
+      "path": "tools/cz005-tests/helpers/isolated-chat.cjs",
+      "kinds": [
+        "credential_assignment"
+      ],
+      "reason": "隔离夹具：脚本模型的占位密钥"
+    },
+    {
+      "path": "tools/knowledge-curation/organize_workspace_20261017.py",
+      "kinds": [
+        "local_user"
+      ],
+      "reason": "本地路径登记，用户名已为占位符 LOCAL_USER；该目录不进交付包"
+    },
+    {
+      "path": "tools/learning-records-plugin/test/server.test.js",
+      "kinds": [
+        "credential_url"
+      ],
+      "reason": "反向测试：断言含账号密码的上游 URL 必须被拒绝"
+    }
+  ]
+}
